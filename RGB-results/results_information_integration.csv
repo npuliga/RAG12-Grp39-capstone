@@ -1,0 +1,6 @@
+Model,Accuracy (%)
+llama-3.1-8b-instant,58.00
+openai/gpt-oss-20b,32.00
+qwen/qwen3-32b,62.00
+llama-3.3-70b-versatile,61.00
+openai/gpt-oss-120b,36.00

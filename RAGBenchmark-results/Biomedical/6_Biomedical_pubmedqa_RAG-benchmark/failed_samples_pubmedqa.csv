@@ -1,0 +1,850 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+Comparison of visibility of circumscribed masses on Digital Breast Tomosynthesis (DBT) and 2D mammography: are circumscribed masses better visualized and assured of being benign on DBT?,"The current recommendation from the UK National Health Service Breast Screening Programme is that digital breast tomosynthesis (DBT) can be used for further assessment of possible screen-detected soft-tissue abnormalities in place of spot compression views and when used should be performed in two projections. The aim of the study was to assess whether two-view DBT is necessary if the abnormality is seen only in one view on initial full-field digital mammography (FFDM).
+
+---
+
+This study evaluated digital breast tomosynthesis (DBT) as an alternative to conventional diagnostic mammography in the workup of noncalcified findings recalled from screening mammography in a simulated clinical setting that incorporated comparison mammograms and breast ultrasound results.
+
+---
+
+For DBT, 83% were superior and 17% were equivalent in visibility of the masses to that of 2D, and superiority of DBT was significantly enhanced in the high breast density group compared with the low breast density group (91% vs 68%, respectively, p = 0.016). Three lesions were only detected on DBT. There was no significant difference in the superiority of DBT for lesion visibility between malignant and benign masses. The halo sign was detected in 58% lesions on DBT and in 4% on 2D (p<0.001).
+
+---
+
+Seventy-one (19 malignant and 52 benign) mammographic well-circumscribed masses were included. Visibility of the masses and halo signs on DBT images were retrospectively compared with 2D mammograms. The effects of mammographic breast density on mass visibility were also evaluated.
+
+---
+
+To compare the visibility of circumscribed masses on digital breast tomosynthesis (DBT) images and 2D mammograms and determine the usefulness of DBT for differentiation between benign and malignant circumscribed masses.","Based on the context documents, the visibility of circumscribed masses on Digital Breast Tomosynthesis (DBT) compared to 2D mammography is as follows:
+
+Document 2 states that for DBT, 83% were superior and 17% were equivalent in visibility of the masses to that of 2D. This suggests that circumscribed masses are generally better visualized on DBT.
+
+Document 2 also mentions that the superiority of DBT was significantly enhanced in the high breast density group compared with the low breast density group (91% vs 68%, respectively, p = 0.016). This implies that DBT may be particularly useful for visualizing circumscribed masses in dense breasts.
+
+Document 3 states that 71 mammographic well-circumscribed masses were included in the study, with 19 malignant and 52 benign masses. However, it does not provide information on the comparison of visibility between DBT and 2D mammography.
+
+Document 4 states that the aim of the study was to compare the visibility of circumscribed masses on DBT images and 2D mammograms and determine the usefulness of DBT for differentiation between benign and malignant circumscribed masses. However, it does not provide any results.
+
+Document 2 also mentions that the halo sign was detected in 58% lesions on DBT and in 4% on 2D (p<0.001). The halo sign is often associated with benign lesions, so this suggests that DBT may be useful for distinguishing between benign and malignant circumscribed masses.
+
+Overall, based on the context documents, circumscribed masses appear to be better visualized on DBT, particularly in dense breasts. Additionally, DBT may be useful for distinguishing between benign and malignant circumscribed masses due to the higher detection rate of the halo sign.","['The current recommendation from the UK National Health Service Breast Screening Programme is that digital breast tomosynthesis (DBT) can be used for further assessment of possible screen-detected soft-tissue abnormalities in place of spot compression views and when used should be performed in two projections. The aim of the study was to assess whether two-view DBT is necessary if the abnormality is seen only in one view on initial full-field digital mammography (FFDM).', 'This study evaluated digital breast tomosynthesis (DBT) as an alternative to conventional diagnostic mammography in the workup of noncalcified findings recalled from screening mammography in a simulated clinical setting that incorporated comparison mammograms and breast ultrasound results.', 'For DBT, 83% were superior and 17% were equivalent in visibility of the masses to that of 2D, and superiority of DBT was significantly enhanced in the high breast density group compared with the low breast density group (91% vs 68%, respectively, p = 0.016). Three lesions were only detected on DBT. There was no significant difference in the superiority of DBT for lesion visibility between malignant and benign masses. The halo sign was detected in 58% lesions on DBT and in 4% on 2D (p<0.001).', 'Seventy-one (19 malignant and 52 benign) mammographic well-circumscribed masses were included. Visibility of the masses and halo signs on DBT images were retrospectively compared with 2D mammograms. The effects of mammographic breast density on mass visibility were also evaluated.', 'To compare the visibility of circumscribed masses on digital breast tomosynthesis (DBT) images and 2D mammograms and determine the usefulness of DBT for differentiation between benign and malignant circumscribed masses.']","Circumscribed masses are better visualized on Digital Breast Tomosynthesis (DBT) compared to 2D mammography, with 83% being rated as superior and 17% as equivalent in visibility. Additionally, DBT showed superiority in visibility in the high breast density group compared to the low density group. However, there was no significant difference in the superiority of DBT for lesion visibility between malignant and benign masses. The halo sign, an indicator of benignity, was detected more frequently on DBT compared to 2D mammograms. Therefore, while DBT may improve visualization of circumscribed masses, it does not guarantee that they are benign.",0.0,0.0,0.0,0.0,,11,"Document 0:
+[0a] The current recommendation from the UK National Health Service Breast Screening Programme is that digital breast tomosynthesis (DBT) can be used for further assessment of possible screen-detected soft-tissue abnormalities in place of spot compression views and when used should be performed in two projections.
+[0b] The aim of the study was to assess whether two-view DBT is necessary if the abnormality is seen only in one view on initial full-field digital mammography (FFDM).
+
+Document 1:
+[1a] This study evaluated digital breast tomosynthesis (DBT) as an alternative to conventional diagnostic mammography in the workup of noncalcified findings recalled from screening mammography in a simulated clinical setting that incorporated comparison mammograms and breast ultrasound results.
+
+Document 2:
+[2a] For DBT, 83% were superior and 17% were equivalent in visibility of the masses to that of 2D, and superiority of DBT was significantly enhanced in the high breast density group compared with the low breast density group (91% vs 68%, respectively, p = 0.016).
+[2b] Three lesions were only detected on DBT.
+[2c] There was no significant difference in the superiority of DBT for lesion visibility between malignant and benign masses.
+[2d] The halo sign was detected in 58% lesions on DBT and in 4% on 2D (p<0.001).
+
+Document 3:
+[3a] Seventy-one (19 malignant and 52 benign) mammographic well-circumscribed masses were included.
+[3b] Visibility of the masses and halo signs on DBT images were retrospectively compared with 2D mammograms.
+[3c] The effects of mammographic breast density on mass visibility were also evaluated.
+
+Document 4:
+[4a] To compare the visibility of circumscribed masses on digital breast tomosynthesis (DBT) images and 2D mammograms and determine the usefulness of DBT for differentiation between benign and malignant circumscribed masses.
+",12,"[a.] Based on the context documents, the visibility of circumscribed masses on Digital Breast Tomosynthesis (DBT) compared to 2D mammography is as follows:
+
+Document 2 states that for DBT, 83% were superior and 17% were equivalent in visibility of the masses to that of 2D.
+[b.] This suggests that circumscribed masses are generally better visualized on DBT.
+[c.] Document 2 also mentions that the superiority of DBT was significantly enhanced in the high breast density group compared with the low breast density group (91% vs 68%, respectively, p = 0.016).
+[d.] This implies that DBT may be particularly useful for visualizing circumscribed masses in dense breasts.
+[e.] Document 3 states that 71 mammographic well-circumscribed masses were included in the study, with 19 malignant and 52 benign masses.
+[f.] However, it does not provide information on the comparison of visibility between DBT and 2D mammography.
+[g.] Document 4 states that the aim of the study was to compare the visibility of circumscribed masses on DBT images and 2D mammograms and determine the usefulness of DBT for differentiation between benign and malignant circumscribed masses.
+[h.] However, it does not provide any results.
+[i.] Document 2 also mentions that the halo sign was detected in 58% lesions on DBT and in 4% on 2D (p<0.001).
+[j.] The halo sign is often associated with benign lesions, so this suggests that DBT may be useful for distinguishing between benign and malignant circumscribed masses.
+[k.] Overall, based on the context documents, circumscribed masses appear to be better visualized on DBT, particularly in dense breasts.
+[l.] Additionally, DBT may be useful for distinguishing between benign and malignant circumscribed masses due to the higher detection rate of the halo sign.",attribution_failed,1
+Can imaging criteria distinguish enchondroma from grade 1 chondrosarcoma?,"(1) What is the concordance of image-guided needle preoperative biopsy and postoperative grading in central (intramedullary) chondrosarcomas of long bones, and how does this compare with the concordance of image-guided needle preoperative biopsy and postoperative grading in central pelvic chondrosarcomas? (2) What is the concordance of preoperative image-guided needle biopsy and postoperative findings in differentiating low-grade from high-grade central chondrosarcomas of long bones, and how does this compare with the concordance in central pelvic chondrosarcomas?
+
+---
+
+To minimize systematic bias and optimize agreement on imaging criteria in order to better define the accuracy of imaging criteria in the diagnosis of grade 1 chondrosarcoma.
+
+---
+
+The correct diagnosis of enchondroma was made on radiographs in 43 (67.2%) of readings, and on MRI in 37/64 (57.8%). The correct diagnosis of chondrosarcoma was made on radiographs in 5/24 (20.8%) of readings, and on MRI in 14/24 (57.8%). A diagnosis of borderline lesion was made in 19/64 (29.7%) of enchondromas on radiographs and 18/64 (28.1%) on MRI. The false positive rate of radiographs for chondrosarcoma was 2/64 (3.1%) and the false positive rate of MRI was 9/64 (14.1%). There was substantial interobserver variability. Cortical thickening and bone expansion were rare but specific signs of chondrosarcoma.
+
+---
+
+Central chondrosarcoma of bone is graded on a scale of 1 to 3 according to histological criteria. Clinically, these tumors can be divided into low-grade (Grade 1) and high-grade (Grade 2, Grade 3, and dedifferentiated) chondrosarcomas. Although en bloc resection has been the most widely used treatment, it has become generally accepted that in selected patients with low-grade chondrosarcomas of long bones, curettage is safe and effective. This approach requires an accurate preoperative estimation of grade to avoid under- or overtreatment, but prior reports have indicated that both imaging and biopsy do not always give an accurate prediction of grade.QUESTIONS/
+
+---
+
+Study was IRB-approved and HIPAA compliant; informed consent was waived. Records were reviewed and disclosed 53 cases (38 women, 15 men ages 21-76) which were diagnosed as enchondroma or grade 1 chondrosarcoma and had available radiographs, contrast-enhanced MRI, and definitive diagnosis by histology or 5-year follow-up. 2 MSK radiologists read the studies independently after a session where they agreed on criteria for malignancy. Interobserver variability was determined as raw variability and with the kappa statistic. Accuracy was determined compared to final diagnosis. Reliability of imaging features of chondrosarcoma was determined using regression analysis.","Based on the context documents, the answer to the question is yes, imaging criteria can distinguish enchondroma from grade 1 chondrosarcoma to some extent. 
+
+Document 2 states that the correct diagnosis of enchondroma was made on radiographs in 43 (67.2%) of readings, and on MRI in 37/64 (57.8%). This suggests that imaging can be used to accurately diagnose enchondromas.
+
+Document 2 also states that the correct diagnosis of chondrosarcoma was made on radiographs in 5/24 (20.8%) of readings, and on MRI in 14/24 (57.8%). This suggests that imaging can also be used to accurately diagnose chondrosarcomas.
+
+Document 2 also mentions that cortical thickening and bone expansion were rare but specific signs of chondrosarcoma. This suggests that certain imaging features can be used to distinguish chondrosarcomas from enchondromas.
+
+However, Document 2 also mentions that there was substantial interobserver variability, which suggests that imaging criteria may not be entirely reliable in distinguishing enchondromas from grade 1 chondrosarcomas.
+
+Document 4 also mentions that the reliability of imaging features of chondrosarcoma was determined using regression analysis, which suggests that the study aimed to investigate the accuracy of imaging criteria in distinguishing enchondromas from grade 1 chondrosarcomas.
+
+Overall, while imaging criteria can distinguish enchondroma from grade 1 chondrosarcoma to some extent, the accuracy of imaging criteria may be limited by interobserver variability.","['(1) What is the concordance of image-guided needle preoperative biopsy and postoperative grading in central (intramedullary) chondrosarcomas of long bones, and how does this compare with the concordance of image-guided needle preoperative biopsy and postoperative grading in central pelvic chondrosarcomas? (2) What is the concordance of preoperative image-guided needle biopsy and postoperative findings in differentiating low-grade from high-grade central chondrosarcomas of long bones, and how does this compare with the concordance in central pelvic chondrosarcomas?', 'To minimize systematic bias and optimize agreement on imaging criteria in order to better define the accuracy of imaging criteria in the diagnosis of grade 1 chondrosarcoma.', 'The correct diagnosis of enchondroma was made on radiographs in 43 (67.2%) of readings, and on MRI in 37/64 (57.8%). The correct diagnosis of chondrosarcoma was made on radiographs in 5/24 (20.8%) of readings, and on MRI in 14/24 (57.8%). A diagnosis of borderline lesion was made in 19/64 (29.7%) of enchondromas on radiographs and 18/64 (28.1%) on MRI. The false positive rate of radiographs for chondrosarcoma was 2/64 (3.1%) and the false positive rate of MRI was 9/64 (14.1%). There was substantial interobserver variability. Cortical thickening and bone expansion were rare but specific signs of chondrosarcoma.', 'Central chondrosarcoma of bone is graded on a scale of 1 to 3 according to histological criteria. Clinically, these tumors can be divided into low-grade (Grade 1) and high-grade (Grade 2, Grade 3, and dedifferentiated) chondrosarcomas. Although en bloc resection has been the most widely used treatment, it has become generally accepted that in selected patients with low-grade chondrosarcomas of long bones, curettage is safe and effective. This approach requires an accurate preoperative estimation of grade to avoid under- or overtreatment, but prior reports have indicated that both imaging and biopsy do not always give an accurate prediction of grade.QUESTIONS/', 'Study was IRB-approved and HIPAA compliant; informed consent was waived. Records were reviewed and disclosed 53 cases (38 women, 15 men ages 21-76) which were diagnosed as enchondroma or grade 1 chondrosarcoma and had available radiographs, contrast-enhanced MRI, and definitive diagnosis by histology or 5-year follow-up. 2 MSK radiologists read the studies independently after a session where they agreed on criteria for malignancy. Interobserver variability was determined as raw variability and with the kappa statistic. Accuracy was determined compared to final diagnosis. Reliability of imaging features of chondrosarcoma was determined using regression analysis.']","Based on the information provided in the context, the imaging criteria do not reliably distinguish enchondroma from grade 1 chondrosarcoma:
+
+1. The correct diagnosis of enchondroma was made on radiographs in only 67.2% of readings, and on MRI in only 57.8% of readings.
+
+2. The correct diagnosis of chondrosarcoma was made on radiographs in only 20.8% of readings, and on MRI in only 57.8% of readings.
+
+3. There was a substantial interobserver variability in the readings, indicating difficulty in consistently applying the imaging criteria.
+
+4. While cortical thickening and bone expansion were found to be specific signs of chondrosarcoma, these were described as rare.
+
+The context states that prior reports have indicated that both imaging and biopsy do not always provide an accurate prediction of the grade of chondrosarcoma. Therefore, the evidence suggests that the imaging criteria alone are not sufficient to reliably distinguish enchondroma from grade 1 chondrosarcoma.",0.0,0.0,0.0,0.0,,19,"Document 0:
+[0a] (1) What is the concordance of image-guided needle preoperative biopsy and postoperative grading in central (intramedullary) chondrosarcomas of long bones, and how does this compare with the concordance of image-guided needle preoperative biopsy and postoperative grading in central pelvic chondrosarcomas?
+[0b] (2) What is the concordance of preoperative image-guided needle biopsy and postoperative findings in differentiating low-grade from high-grade central chondrosarcomas of long bones, and how does this compare with the concordance in central pelvic chondrosarcomas?
+
+Document 1:
+[1a] To minimize systematic bias and optimize agreement on imaging criteria in order to better define the accuracy of imaging criteria in the diagnosis of grade 1 chondrosarcoma.
+
+Document 2:
+[2a] The correct diagnosis of enchondroma was made on radiographs in 43 (67.2%) of readings, and on MRI in 37/64 (57.8%).
+[2b] The correct diagnosis of chondrosarcoma was made on radiographs in 5/24 (20.8%) of readings, and on MRI in 14/24 (57.8%).
+[2c] A diagnosis of borderline lesion was made in 19/64 (29.7%) of enchondromas on radiographs and 18/64 (28.1%) on MRI.
+[2d] The false positive rate of radiographs for chondrosarcoma was 2/64 (3.1%) and the false positive rate of MRI was 9/64 (14.1%).
+[2e] There was substantial interobserver variability.
+[2f] Cortical thickening and bone expansion were rare but specific signs of chondrosarcoma.
+
+Document 3:
+[3a] Central chondrosarcoma of bone is graded on a scale of 1 to 3 according to histological criteria.
+[3b] Clinically, these tumors can be divided into low-grade (Grade 1) and high-grade (Grade 2, Grade 3, and dedifferentiated) chondrosarcomas.
+[3c] Although en bloc resection has been the most widely used treatment, it has become generally accepted that in selected patients with low-grade chondrosarcomas of long bones, curettage is safe and effective.
+[3d] This approach requires an accurate preoperative estimation of grade to avoid under- or overtreatment, but prior reports have indicated that both imaging and biopsy do not always give an accurate prediction of grade.QUESTIONS/
+
+Document 4:
+[4a] Study was IRB-approved and HIPAA compliant; informed consent was waived.
+[4b] Records were reviewed and disclosed 53 cases (38 women, 15 men ages 21-76) which were diagnosed as enchondroma or grade 1 chondrosarcoma and had available radiographs, contrast-enhanced MRI, and definitive diagnosis by histology or 5-year follow-up.
+[4c] 2 MSK radiologists read the studies independently after a session where they agreed on criteria for malignancy.
+[4d] Interobserver variability was determined as raw variability and with the kappa statistic.
+[4e] Accuracy was determined compared to final diagnosis.
+[4f] Reliability of imaging features of chondrosarcoma was determined using regression analysis.
+",10,"[a.] Based on the context documents, the answer to the question is yes, imaging criteria can distinguish enchondroma from grade 1 chondrosarcoma to some extent.
+[b.] Document 2 states that the correct diagnosis of enchondroma was made on radiographs in 43 (67.2%) of readings, and on MRI in 37/64 (57.8%).
+[c.] This suggests that imaging can be used to accurately diagnose enchondromas.
+[d.] Document 2 also states that the correct diagnosis of chondrosarcoma was made on radiographs in 5/24 (20.8%) of readings, and on MRI in 14/24 (57.8%).
+[e.] This suggests that imaging can also be used to accurately diagnose chondrosarcomas.
+[f.] Document 2 also mentions that cortical thickening and bone expansion were rare but specific signs of chondrosarcoma.
+[g.] This suggests that certain imaging features can be used to distinguish chondrosarcomas from enchondromas.
+[h.] However, Document 2 also mentions that there was substantial interobserver variability, which suggests that imaging criteria may not be entirely reliable in distinguishing enchondromas from grade 1 chondrosarcomas.
+[i.] Document 4 also mentions that the reliability of imaging features of chondrosarcoma was determined using regression analysis, which suggests that the study aimed to investigate the accuracy of imaging criteria in distinguishing enchondromas from grade 1 chondrosarcomas.
+[j.] Overall, while imaging criteria can distinguish enchondroma from grade 1 chondrosarcoma to some extent, the accuracy of imaging criteria may be limited by interobserver variability.",attribution_failed,15
+The role of friendship in the lives of male and female adolescents: does diabetes make a difference?,"To evaluate commonality of risk factor profiles of women who develop gestational diabetes and pre-eclampsia.
+
+---
+
+Adolescent girls and older eighth graders were significantly more likely to have at least one older friend. Students who scored higher on all the behavioral, intrapersonal, and socio-environmental risk factors were significantly more likely to have at least one older friend. Significant gender interactions were found for several of the relationships.
+
+---
+
+We interviewed 127 adolescents with diabetes and 129 healthy adolescents on two occasions, separated by one year. We measured aspects of friendship and psychological health among both groups as well as self-care behavior and metabolic control among adolescents with diabetes. We used logistic regression analysis to predict the presence of friends, repeated measures analysis of covariance to predict changes in friendship over time, and hierarchical multiple regression analysis to examine the relations of friendship to psychological health, self-care behavior, and metabolic control.
+
+---
+
+We examined differences in the nature of friendship between adolescents with diabetes and healthy adolescents. We also examined whether friend support and negative relations with friends were related to health for both groups.
+
+---
+
+Both groups of adolescents were equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents were more likely to have an other-gender friend. Adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only. Boys with diabetes had the lowest levels of friend support. Negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time. Negative relations also predicted poor metabolic control and a deterioration of metabolic control over time.","Based on the provided context documents, we can infer the role of friendship in the lives of male and female adolescents and how diabetes may affect it. 
+
+Document 4 provides information on the differences in friendship between adolescents with diabetes and healthy adolescents. It states that both groups are equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents are more likely to have an other-gender friend. This suggests that diabetes does not significantly impact the likelihood of having a best friend or romantic partner, but it may affect the diversity of friendships.
+
+Document 4 also mentions that adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only. This indicates that diabetes may not affect the overall level of friend support, but it may impact the dynamics of friendships over time.
+
+Document 4c states that boys with diabetes had the lowest levels of friend support. This suggests that diabetes may have a more significant impact on male adolescents' friendships, particularly in terms of support.
+
+Document 4d and 4e state that negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time. This suggests that the quality of friendships is crucial for adolescents' mental health, and diabetes may exacerbate the negative effects of poor friendships.
+
+Overall, the documents suggest that diabetes may not significantly impact the quantity of friendships but may affect the quality and dynamics of friendships, particularly for male adolescents. However, more research is needed to fully understand the role of friendship in the lives of male and female adolescents with diabetes.","['To evaluate commonality of risk factor profiles of women who develop gestational diabetes and pre-eclampsia.', 'Adolescent girls and older eighth graders were significantly more likely to have at least one older friend. Students who scored higher on all the behavioral, intrapersonal, and socio-environmental risk factors were significantly more likely to have at least one older friend. Significant gender interactions were found for several of the relationships.', 'We interviewed 127 adolescents with diabetes and 129 healthy adolescents on two occasions, separated by one year. We measured aspects of friendship and psychological health among both groups as well as self-care behavior and metabolic control among adolescents with diabetes. We used logistic regression analysis to predict the presence of friends, repeated measures analysis of covariance to predict changes in friendship over time, and hierarchical multiple regression analysis to examine the relations of friendship to psychological health, self-care behavior, and metabolic control.', 'We examined differences in the nature of friendship between adolescents with diabetes and healthy adolescents. We also examined whether friend support and negative relations with friends were related to health for both groups.', 'Both groups of adolescents were equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents were more likely to have an other-gender friend. Adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only. Boys with diabetes had the lowest levels of friend support. Negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time. Negative relations also predicted poor metabolic control and a deterioration of metabolic control over time.']","Based on the provided context, the key findings regarding the role of friendship in the lives of male and female adolescents with and without diabetes are:
+
+1. Both groups of adolescents (with and without diabetes) were equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents were more likely to have an other-gender friend.
+
+2. Adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only. Boys with diabetes had the lowest levels of friend support.
+
+3. Negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time. Negative relations also predicted poor metabolic control and a deterioration of metabolic control over time.
+
+In summary, the context suggests that diabetes does make a difference in the nature of friendship and its impact on the lives of adolescents. While both groups reported similar levels of friend support, boys with diabetes had the lowest levels of support. Furthermore, negative relations with friends were particularly detrimental for the psychological and metabolic health of adolescents with diabetes. These findings highlight the importance of understanding and addressing the unique challenges that adolescents with diabetes may face in their social relationships and how this can impact their overall wellbeing.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] To evaluate commonality of risk factor profiles of women who develop gestational diabetes and pre-eclampsia.
+
+Document 1:
+[1a] Adolescent girls and older eighth graders were significantly more likely to have at least one older friend.
+[1b] Students who scored higher on all the behavioral, intrapersonal, and socio-environmental risk factors were significantly more likely to have at least one older friend.
+[1c] Significant gender interactions were found for several of the relationships.
+
+Document 2:
+[2a] We interviewed 127 adolescents with diabetes and 129 healthy adolescents on two occasions, separated by one year.
+[2b] We measured aspects of friendship and psychological health among both groups as well as self-care behavior and metabolic control among adolescents with diabetes.
+[2c] We used logistic regression analysis to predict the presence of friends, repeated measures analysis of covariance to predict changes in friendship over time, and hierarchical multiple regression analysis to examine the relations of friendship to psychological health, self-care behavior, and metabolic control.
+
+Document 3:
+[3a] We examined differences in the nature of friendship between adolescents with diabetes and healthy adolescents.
+[3b] We also examined whether friend support and negative relations with friends were related to health for both groups.
+
+Document 4:
+[4a] Both groups of adolescents were equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents were more likely to have an other-gender friend.
+[4b] Adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only.
+[4c] Boys with diabetes had the lowest levels of friend support.
+[4d] Negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time.
+[4e] Negative relations also predicted poor metabolic control and a deterioration of metabolic control over time.
+",12,"[a.] Based on the provided context documents, we can infer the role of friendship in the lives of male and female adolescents and how diabetes may affect it.
+[b.] Document 4 provides information on the differences in friendship between adolescents with diabetes and healthy adolescents.
+[c.] It states that both groups are equally likely to have a best friend and boyfriend/girlfriend, but healthy adolescents are more likely to have an other-gender friend.
+[d.] This suggests that diabetes does not significantly impact the likelihood of having a best friend or romantic partner, but it may affect the diversity of friendships.
+[e.] Document 4 also mentions that adolescents with diabetes and healthy adolescents reported similar levels of friend support, but support increased over the year for healthy girls only.
+[f.] This indicates that diabetes may not affect the overall level of friend support, but it may impact the dynamics of friendships over time.
+[g.] Document 4c states that boys with diabetes had the lowest levels of friend support.
+[h.] This suggests that diabetes may have a more significant impact on male adolescents' friendships, particularly in terms of support.
+[i.] Document 4d and 4e state that negative relations with friends were inversely related to psychological health and predicted a decline in psychological health over time.
+[j.] This suggests that the quality of friendships is crucial for adolescents' mental health, and diabetes may exacerbate the negative effects of poor friendships.
+[k.] Overall, the documents suggest that diabetes may not significantly impact the quantity of friendships but may affect the quality and dynamics of friendships, particularly for male adolescents.
+[l.] However, more research is needed to fully understand the role of friendship in the lives of male and female adolescents with diabetes.",attribution_failed,17
+Do working conditions explain the increased risks of disability pension among men and women with low education?,"Little is known about how the relationship between chronic disease, impairment, and disability has changed over time among older adults.
+
+---
+
+10.5% of our eligible sample had disability pension at the time of the survey. The risk was more than five times higher for those with primary school than for those with university education and 50% higher for women than for men. Lowest score on the Generalized Self Efficacy test (poor mastering) had an age-, gender-, and health-adjusted OR of 2.4 compared with the highest level of mastering. Adjusting for mastering lowered the educational divide but not that of gender, when health indicators were taken into consideration Those reporting poor general health had a seven times higher risk than those with good health, and those with a chronic somatic disease, musculoskeletal pain, or poor psychiatric health had a somewhat lower increase in risk of disability pension. Health measures did reduce the impact of education, but not of gender, when adjusted for mastering.
+
+---
+
+To determine whether lifestyle factors, measured late in life, could compress the disabled period toward the end of life.
+
+---
+
+Women were found to have higher rates of disability pension than men, regardless of diagnosis, whereas men had a steeper increase in disability pension by declining educational level. Adjustment of associations for paternal education, ambition to study, and intellectual performance at age 13 had a considerable attenuating effect, also when disability pension with a musculoskeletal diagnosis was the outcome. Despite this, high physical strain at work and low job control both contributed to explain the associations between low education and disability pensions in multivariable models.
+
+---
+
+Rates of disability pension are greatly increased among people with low education. This study examines the extent to which associations between education and disability pensions might be explained by differences in working conditions. Information on individuals at age 13 years was used to assess confounding of associations.","Based on the context documents, it appears that working conditions do play a role in explaining the associations between low education and disability pensions. 
+
+Document 3 states that high physical strain at work and low job control both contributed to explain the associations between low education and disability pensions in multivariable models. This suggests that working conditions can help explain the increased risks of disability pension among individuals with low education.
+
+Document 4 also mentions that the study examines the extent to which associations between education and disability pensions might be explained by differences in working conditions. This implies that the study is investigating the relationship between working conditions and the increased risks of disability pension among individuals with low education.
+
+However, the documents do not provide a definitive answer to whether working conditions explain the increased risks of disability pension among men and women with low education. Document 3 specifically mentions that adjustment of associations for paternal education, ambition to study, and intellectual performance at age 13 had a considerable attenuating effect, suggesting that other factors may also play a role.
+
+Therefore, the answer to the question is not a simple yes or no, but rather that working conditions are one factor that contributes to explaining the associations between low education and disability pensions.","['Little is known about how the relationship between chronic disease, impairment, and disability has changed over time among older adults.', '10.5% of our eligible sample had disability pension at the time of the survey. The risk was more than five times higher for those with primary school than for those with university education and 50% higher for women than for men. Lowest score on the Generalized Self Efficacy test (poor mastering) had an age-, gender-, and health-adjusted OR of 2.4 compared with the highest level of mastering. Adjusting for mastering lowered the educational divide but not that of gender, when health indicators were taken into consideration Those reporting poor general health had a seven times higher risk than those with good health, and those with a chronic somatic disease, musculoskeletal pain, or poor psychiatric health had a somewhat lower increase in risk of disability pension. Health measures did reduce the impact of education, but not of gender, when adjusted for mastering.', 'To determine whether lifestyle factors, measured late in life, could compress the disabled period toward the end of life.', 'Women were found to have higher rates of disability pension than men, regardless of diagnosis, whereas men had a steeper increase in disability pension by declining educational level. Adjustment of associations for paternal education, ambition to study, and intellectual performance at age 13 had a considerable attenuating effect, also when disability pension with a musculoskeletal diagnosis was the outcome. Despite this, high physical strain at work and low job control both contributed to explain the associations between low education and disability pensions in multivariable models.', 'Rates of disability pension are greatly increased among people with low education. This study examines the extent to which associations between education and disability pensions might be explained by differences in working conditions. Information on individuals at age 13 years was used to assess confounding of associations.']","Based on the information provided in the context, the answer to the question is:
+
+Yes, working conditions appear to explain part of the increased risks of disability pension among people with low education, but do not fully account for the gender differences in disability pension rates.
+
+The key points from the context are:
+
+1. Associations between low education and higher rates of disability pension were partially attenuated after adjusting for factors like paternal education, intellectual performance, and ambition to study at age 13. This suggests some of the education-related differences may be due to confounding factors.
+
+2. However, even after these adjustments, high physical strain at work and low job control were found to contribute to explaining the link between low education and higher disability pension rates.
+
+3. In contrast, the higher rates of disability pension among women compared to men were not fully explained by adjusting for health indicators and mastering/self-efficacy. 
+
+So while working conditions appear to be an important factor in the education-related differences in disability pension, they do not seem to fully account for the gender gap. Other factors beyond just working conditions likely play a role in the gender differences observed.",0.0,0.0,0.0,0.0,,13,"Document 0:
+[0a] Little is known about how the relationship between chronic disease, impairment, and disability has changed over time among older adults.
+
+Document 1:
+[1a] 10.5% of our eligible sample had disability pension at the time of the survey.
+[1b] The risk was more than five times higher for those with primary school than for those with university education and 50% higher for women than for men.
+[1c] Lowest score on the Generalized Self Efficacy test (poor mastering) had an age-, gender-, and health-adjusted OR of 2.4 compared with the highest level of mastering.
+[1d] Adjusting for mastering lowered the educational divide but not that of gender, when health indicators were taken into consideration Those reporting poor general health had a seven times higher risk than those with good health, and those with a chronic somatic disease, musculoskeletal pain, or poor psychiatric health had a somewhat lower increase in risk of disability pension.
+[1e] Health measures did reduce the impact of education, but not of gender, when adjusted for mastering.
+
+Document 2:
+[2a] To determine whether lifestyle factors, measured late in life, could compress the disabled period toward the end of life.
+
+Document 3:
+[3a] Women were found to have higher rates of disability pension than men, regardless of diagnosis, whereas men had a steeper increase in disability pension by declining educational level.
+[3b] Adjustment of associations for paternal education, ambition to study, and intellectual performance at age 13 had a considerable attenuating effect, also when disability pension with a musculoskeletal diagnosis was the outcome.
+[3c] Despite this, high physical strain at work and low job control both contributed to explain the associations between low education and disability pensions in multivariable models.
+
+Document 4:
+[4a] Rates of disability pension are greatly increased among people with low education.
+[4b] This study examines the extent to which associations between education and disability pensions might be explained by differences in working conditions.
+[4c] Information on individuals at age 13 years was used to assess confounding of associations.
+",8,"[a.] Based on the context documents, it appears that working conditions do play a role in explaining the associations between low education and disability pensions.
+[b.] Document 3 states that high physical strain at work and low job control both contributed to explain the associations between low education and disability pensions in multivariable models.
+[c.] This suggests that working conditions can help explain the increased risks of disability pension among individuals with low education.
+[d.] Document 4 also mentions that the study examines the extent to which associations between education and disability pensions might be explained by differences in working conditions.
+[e.] This implies that the study is investigating the relationship between working conditions and the increased risks of disability pension among individuals with low education.
+[f.] However, the documents do not provide a definitive answer to whether working conditions explain the increased risks of disability pension among men and women with low education.
+[g.] Document 3 specifically mentions that adjustment of associations for paternal education, ambition to study, and intellectual performance at age 13 had a considerable attenuating effect, suggesting that other factors may also play a role.
+[h.] Therefore, the answer to the question is not a simple yes or no, but rather that working conditions are one factor that contributes to explaining the associations between low education and disability pensions.",attribution_failed,27
+Monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer: is it cost-effective?,"To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).
+
+---
+
+The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.
+
+---
+
+Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients. An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05). Fifty-five patients had recurrences, with 10 local and 45 distant recurrences. SCC levels were elevated in 47 patients (85%). The median lead time was 7.8 months. The cost of finding 1 recurrence was US$4750. SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence. Most of the recurrent diseases were detected too late for curative treatment. Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.
+
+---
+
+All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed. The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period. The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. Altered clinical management due to early detection was considered successful.
+
+---
+
+The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.","Based on the provided context documents, we can determine that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer may not be cost-effective. 
+
+Document 2 states that SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence. This suggests that monitoring SCC levels may not lead to better outcomes.
+
+Document 3 provides more information on the cost-effectiveness of SCC monitoring. The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. However, it does not provide a clear conclusion on the cost-effectiveness of SCC monitoring.
+
+Document 4 states that the aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting. However, the actual results of this study are not provided in the context documents.
+
+Document 2 also provides some information on the cost of finding 1 recurrence, which is US$4750. However, this information alone is not enough to determine the overall cost-effectiveness of SCC monitoring.
+
+Therefore, based on the provided context documents, it appears that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer may not be cost-effective, but a definitive conclusion cannot be drawn without more information.","['To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).', 'The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.', 'Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients. An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05). Fifty-five patients had recurrences, with 10 local and 45 distant recurrences. SCC levels were elevated in 47 patients (85%). The median lead time was 7.8 months. The cost of finding 1 recurrence was US$4750. SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence. Most of the recurrent diseases were detected too late for curative treatment. Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.', 'All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed. The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period. The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. Altered clinical management due to early detection was considered successful.', 'The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.']","Based on the provided context, the monitoring of serum squamous cell carcinoma antigen (SCC) levels in invasive cervical cancer may not be considered cost-effective. The study found that SCC monitoring did not significantly alter clinical management, did not provide advantages over clinical examination in detecting local recurrence, and most recurrent diseases were detected too late for curative treatment. Additionally, the cost of finding 1 recurrence through SCC monitoring was $4750. Therefore, based on the information provided, the cost-effectiveness of serial SCC monitoring in invasive cervical cancer is questionable.",0.0,0.0,0.0,0.0,,16,"Document 0:
+[0a] To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).
+
+Document 1:
+[1a] The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.
+
+Document 2:
+[2a] Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients.
+[2b] An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05).
+[2c] Fifty-five patients had recurrences, with 10 local and 45 distant recurrences.
+[2d] SCC levels were elevated in 47 patients (85%).
+[2e] The median lead time was 7.8 months.
+[2f] The cost of finding 1 recurrence was US$4750.
+[2g] SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence.
+[2h] Most of the recurrent diseases were detected too late for curative treatment.
+[2i] Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.
+
+Document 3:
+[3a] All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed.
+[3b] The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period.
+[3c] The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings.
+[3d] Altered clinical management due to early detection was considered successful.
+
+Document 4:
+[4a] The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.
+",11,"[a.] Based on the provided context documents, we can determine that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer may not be cost-effective.
+[b.] Document 2 states that SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence.
+[c.] This suggests that monitoring SCC levels may not lead to better outcomes.
+[d.] Document 3 provides more information on the cost-effectiveness of SCC monitoring.
+[e.] The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings.
+[f.] However, it does not provide a clear conclusion on the cost-effectiveness of SCC monitoring.
+[g.] Document 4 states that the aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.
+[h.] However, the actual results of this study are not provided in the context documents.
+[i.] Document 2 also provides some information on the cost of finding 1 recurrence, which is US$4750.
+[j.] However, this information alone is not enough to determine the overall cost-effectiveness of SCC monitoring.
+[k.] Therefore, based on the provided context documents, it appears that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer may not be cost-effective, but a definitive conclusion cannot be drawn without more information.",attribution_failed,46
+Circulating microRNAs in serum: novel biomarkers for patients with bladder cancer?,"To evaluate altered protein expression with tissue microarray methodology for 15 different markers with potential prognostic significance in invasive bladder cancer.
+
+---
+
+644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10). The most promising serum microRNAs were tested in a validation cohort (NMIBC, n = 65, MIBC, n = 61; controls, n = 105).
+
+---
+
+We collected serum from patients with non-muscle invasive bladder cancer (NMIBC), muscle invasive bladder cancer (MIBC) and non-malignant urological disease. Total RNA was isolated from 400 μl of serum using the mirVana PARIS Kit; the artificial cel-miR-39 was spiked-in prior to RNA isolation to control different RNA isolation efficiencies. Quantitative real-time PCR was applied to measure the levels of 22 microRNAs upregulated in BCA tissue (miR-15a, miR-18a, miR-21, miR-93, miR-96, miR-103, miR-130b, miR-135b, miR-141, miR-182, miR-183, miR-190, miR-191, miR-200b, miR-422b, miR-425, miR-449b, miR-601, miR-639, miR-644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10). The most promising serum microRNAs were
+
+---
+
+The RNA recovery was similar in patients with NMIBC, MIBC and control subjects. The analysis of serum microRNA levels in the marker identification cohort indicated that serum miR-141 and miR-639 levels were increased in bladder cancer patients compared to CTRL. The analysis of these miR-141 and miR-639 in the validation cohort demonstrated that microRNA levels were similar in bladder cancer patients and control subjects. Furthermore, microRNA levels were not correlated with clinicopathological parameters (pT-stage, metastasis, grading).
+
+---
+
+Recent studies indicate that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic information. So far, circulating microRNAs have not been analyzed in patients with bladder cancer.","Based on the provided context documents, it appears that circulating microRNAs in serum have been investigated as potential biomarkers for patients with bladder cancer. 
+
+Document 4 states that recent studies indicate that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic information. 
+
+Document 2 and Document 3 provide further information on the analysis of serum microRNA levels in patients with bladder cancer. Document 2 mentions that quantitative real-time PCR was applied to measure the levels of 22 microRNAs upregulated in BCA tissue, including miR-141 and miR-639, in the marker identification cohort. Document 3 indicates that serum miR-141 and miR-639 levels were increased in bladder cancer patients compared to control subjects in the marker identification cohort, but their levels were similar in bladder cancer patients and control subjects in the validation cohort.
+
+Therefore, the answer to the question is that circulating microRNAs in serum have been investigated as potential biomarkers for patients with bladder cancer, with some microRNAs (miR-141 and miR-639) showing increased levels in bladder cancer patients compared to control subjects in one cohort, but not in another.","['To evaluate altered protein expression with tissue microarray methodology for 15 different markers with potential prognostic significance in invasive bladder cancer.', '644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10). The most promising serum microRNAs were tested in a validation cohort (NMIBC, n = 65, MIBC, n = 61; controls, n = 105).', 'We collected serum from patients with non-muscle invasive bladder cancer (NMIBC), muscle invasive bladder cancer (MIBC) and non-malignant urological disease. Total RNA was isolated from 400 μl of serum using the mirVana PARIS Kit; the artificial cel-miR-39 was spiked-in prior to RNA isolation to control different RNA isolation efficiencies. Quantitative real-time PCR was applied to measure the levels of 22 microRNAs upregulated in BCA tissue (miR-15a, miR-18a, miR-21, miR-93, miR-96, miR-103, miR-130b, miR-135b, miR-141, miR-182, miR-183, miR-190, miR-191, miR-200b, miR-422b, miR-425, miR-449b, miR-601, miR-639, miR-644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10). The most promising serum microRNAs were', 'The RNA recovery was similar in patients with NMIBC, MIBC and control subjects. The analysis of serum microRNA levels in the marker identification cohort indicated that serum miR-141 and miR-639 levels were increased in bladder cancer patients compared to CTRL. The analysis of these miR-141 and miR-639 in the validation cohort demonstrated that microRNA levels were similar in bladder cancer patients and control subjects. Furthermore, microRNA levels were not correlated with clinicopathological parameters (pT-stage, metastasis, grading).', 'Recent studies indicate that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic information. So far, circulating microRNAs have not been analyzed in patients with bladder cancer.']","Based on the provided context, the key points regarding the use of circulating microRNAs in serum as biomarkers for bladder cancer are:
+
+1. Recent studies have indicated that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic potential for various diseases, including bladder cancer.
+
+2. This study analyzed the levels of 22 microRNAs previously found to be upregulated in bladder cancer tissue in the serum of patients with non-muscle invasive bladder cancer (NMIBC), muscle invasive bladder cancer (MIBC), and control subjects.
+
+3. In the marker identification cohort, the study found that serum levels of miR-141 and miR-639 were increased in bladder cancer patients compared to controls.
+
+4. However, when these microRNAs were analyzed in the larger validation cohort, the results showed that the microRNA levels were similar between bladder cancer patients and control subjects.
+
+5. Furthermore, the microRNA levels were not correlated with clinicopathological parameters, such as tumor stage, metastasis, or grading.
+
+In conclusion, based on the results presented, the study did not find convincing evidence that circulating microRNAs, specifically miR-141 and miR-639, can be used as novel non-invasive biomarkers for the diagnosis or prognosis of bladder cancer. The initial findings in the marker identification cohort were not reproduced in the larger validation cohort.",0.0,0.0,0.0,0.0,,13,"Document 0:
+[0a] To evaluate altered protein expression with tissue microarray methodology for 15 different markers with potential prognostic significance in invasive bladder cancer.
+
+Document 1:
+[1a] 644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10).
+[1b] The most promising serum microRNAs were tested in a validation cohort (NMIBC, n = 65, MIBC, n = 61; controls, n = 105).
+
+Document 2:
+[2a] We collected serum from patients with non-muscle invasive bladder cancer (NMIBC), muscle invasive bladder cancer (MIBC) and non-malignant urological disease.
+[2b] Total RNA was isolated from 400 μl of serum using the mirVana PARIS Kit; the artificial cel-miR-39 was spiked-in prior to RNA isolation to control different RNA isolation efficiencies.
+[2c] Quantitative real-time PCR was applied to measure the levels of 22 microRNAs upregulated in BCA tissue (miR-15a, miR-18a, miR-21, miR-93, miR-96, miR-103, miR-130b, miR-135b, miR-141, miR-182, miR-183, miR-190, miR-191, miR-200b, miR-422b, miR-425, miR-449b, miR-601, miR-639, miR-644, miR-649 and miR-1233) in the marker identification cohort (NMIBC, n = 11, MIBC, n = 10; controls, n = 10).
+[2d] The most promising serum microRNAs were
+
+Document 3:
+[3a] The RNA recovery was similar in patients with NMIBC, MIBC and control subjects.
+[3b] The analysis of serum microRNA levels in the marker identification cohort indicated that serum miR-141 and miR-639 levels were increased in bladder cancer patients compared to CTRL.
+[3c] The analysis of these miR-141 and miR-639 in the validation cohort demonstrated that microRNA levels were similar in bladder cancer patients and control subjects.
+[3d] Furthermore, microRNA levels were not correlated with clinicopathological parameters (pT-stage, metastasis, grading).
+
+Document 4:
+[4a] Recent studies indicate that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic information.
+[4b] So far, circulating microRNAs have not been analyzed in patients with bladder cancer.
+",6,"[a.] Based on the provided context documents, it appears that circulating microRNAs in serum have been investigated as potential biomarkers for patients with bladder cancer.
+[b.] Document 4 states that recent studies indicate that circulating microRNAs in serum/plasma are a novel class of non-invasive biomarkers with diagnostic and prognostic information.
+[c.] Document 2 and Document 3 provide further information on the analysis of serum microRNA levels in patients with bladder cancer.
+[d.] Document 2 mentions that quantitative real-time PCR was applied to measure the levels of 22 microRNAs upregulated in BCA tissue, including miR-141 and miR-639, in the marker identification cohort.
+[e.] Document 3 indicates that serum miR-141 and miR-639 levels were increased in bladder cancer patients compared to control subjects in the marker identification cohort, but their levels were similar in bladder cancer patients and control subjects in the validation cohort.
+[f.] Therefore, the answer to the question is that circulating microRNAs in serum have been investigated as potential biomarkers for patients with bladder cancer, with some microRNAs (miR-141 and miR-639) showing increased levels in bladder cancer patients compared to control subjects in one cohort, but not in another.",attribution_failed,51
+Periprosthetic Joint Infection in Hip Arthroplasty: Is There an Association Between Infection and Bearing Surface Type?,"We aimed (1) to compare the adherence of Staphylococcus epidermidis, Staphylococcus aureus, Escherichia coli, and Candida albicans with virgin (untreated) UHMWPE (PE) and crosslinked UHMWPE (XLPE); (2) to correlate the results with the biomaterial surface properties; and (3) to determine whether the decreased adhesion on vitamin E-stabilized UHMWPE (VE-PE) previously recorded for bacteria can also be confirmed for C albicans.
+
+---
+
+We asked the following questions: (1) What is the reinfection rate after two-stage exchange arthroplasty? (2) Which risk factors predict failure? (3) Which variables are associated with acquiring a resistant organism periprosthetic joint infection?
+
+---
+
+Infection after joint arthroplasty is a disastrous complication. Implants used in hip arthroplasty increase the risk of infection from organisms of low pathogenicity. Potential reservoirs, that have not been assessed as yet, are the supports used for patient positioning in hip arthroplasty. The purpose of this study was to assess these supports for presence of bacterial pathogens.
+
+---
+
+The diagnosis of periprosthetic joint infection (PJI) in patients with failed metal-on-metal (MoM) bearings and corrosion reactions in hip arthroplasties can be particularly difficult, because the clinical presentation of adverse local tissue reactions may mimic that of PJI, because it can also occur concurrently with PJI, and because common laboratory tests used to diagnose PJI may be elevated in patients with MoM THAs.QUESTIONS/
+
+---
+
+Preliminary studies have raised the question of whether certain prosthetic biomaterials used in total hip arthroplasty (THA) bearings are associated with increased risk of periprosthetic joint infection (PJI). For example, some observational data suggest the risk of PJI is higher with metal-on-metal bearings. However, it is not known whether other bearings-including ceramic bearings or metal-on-polyethylene bearings-may be associated with a higher or lower risk of PJI.QUESTIONS/","Based on the provided context documents, there is some information related to periprosthetic joint infection (PJI) in hip arthroplasty, but it does not directly answer the question about the association between infection and bearing surface type.
+
+Document 2 mentions that implants used in hip arthroplasty increase the risk of infection from organisms of low pathogenicity. However, it does not specify the bearing surface type.
+
+Document 4 discusses the potential association between certain prosthetic biomaterials used in total hip arthroplasty (THA) bearings and the risk of periprosthetic joint infection (PJI). It mentions that some observational data suggest the risk of PJI is higher with metal-on-metal bearings, but it does not provide a comprehensive answer to the question.
+
+Document 4 also mentions that it is not known whether other bearings, including ceramic bearings or metal-on-polyethylene bearings, may be associated with a higher or lower risk of PJI.
+
+Document 3 discusses the difficulty in diagnosing periprosthetic joint infection (PJI) in patients with failed metal-on-metal (MoM) bearings and corrosion reactions in hip arthroplasties, but it does not provide information about the association between infection and bearing surface type.
+
+Document 1 asks questions about the reinfection rate after two-stage exchange arthroplasty, risk factors that predict failure, and variables associated with acquiring a resistant organism periprosthetic joint infection, but it does not provide information about the bearing surface type.
+
+Document 0 discusses the adherence of microorganisms to different types of UHMWPE (polyethylene) surfaces, but it does not provide information about the association between infection and bearing surface type in hip arthroplasty.
+
+Therefore, the answer to the question is not directly available from the provided context documents.","['We aimed (1) to compare the adherence of Staphylococcus epidermidis, Staphylococcus aureus, Escherichia coli, and Candida albicans with virgin (untreated) UHMWPE (PE) and crosslinked UHMWPE (XLPE); (2) to correlate the results with the biomaterial surface properties; and (3) to determine whether the decreased adhesion on vitamin E-stabilized UHMWPE (VE-PE) previously recorded for bacteria can also be confirmed for C albicans.', 'We asked the following questions: (1) What is the reinfection rate after two-stage exchange arthroplasty? (2) Which risk factors predict failure? (3) Which variables are associated with acquiring a resistant organism periprosthetic joint infection?', 'Infection after joint arthroplasty is a disastrous complication. Implants used in hip arthroplasty increase the risk of infection from organisms of low pathogenicity. Potential reservoirs, that have not been assessed as yet, are the supports used for patient positioning in hip arthroplasty. The purpose of this study was to assess these supports for presence of bacterial pathogens.', 'The diagnosis of periprosthetic joint infection (PJI) in patients with failed metal-on-metal (MoM) bearings and corrosion reactions in hip arthroplasties can be particularly difficult, because the clinical presentation of adverse local tissue reactions may mimic that of PJI, because it can also occur concurrently with PJI, and because common laboratory tests used to diagnose PJI may be elevated in patients with MoM THAs.QUESTIONS/', 'Preliminary studies have raised the question of whether certain prosthetic biomaterials used in total hip arthroplasty (THA) bearings are associated with increased risk of periprosthetic joint infection (PJI). For example, some observational data suggest the risk of PJI is higher with metal-on-metal bearings. However, it is not known whether other bearings-including ceramic bearings or metal-on-polyethylene bearings-may be associated with a higher or lower risk of PJI.QUESTIONS/']","Based on the provided context, the question at hand seems to be investigating whether there is an association between periprosthetic joint infection (PJI) in hip arthroplasty and the type of bearing surface used in the procedure. Specifically, the question is exploring whether certain prosthetic biomaterials used in total hip arthroplasty, such as metal-on-metal bearings, ceramic bearings, or metal-on-polyethylene bearings, are associated with an increased or decreased risk of PJI. This study aims to examine the potential link between the type of bearing surface and the occurrence of periprosthetic joint infection following hip arthroplasty.",0.0,0.0,0.0,0.0,,12,"Document 0:
+[0a] We aimed (1) to compare the adherence of Staphylococcus epidermidis, Staphylococcus aureus, Escherichia coli, and Candida albicans with virgin (untreated) UHMWPE (PE) and crosslinked UHMWPE (XLPE); (2) to correlate the results with the biomaterial surface properties; and (3) to determine whether the decreased adhesion on vitamin E-stabilized UHMWPE (VE-PE) previously recorded for bacteria can also be confirmed for C albicans.
+
+Document 1:
+[1a] We asked the following questions: (1) What is the reinfection rate after two-stage exchange arthroplasty?
+[1b] (2) Which risk factors predict failure?
+[1c] (3) Which variables are associated with acquiring a resistant organism periprosthetic joint infection?
+
+Document 2:
+[2a] Infection after joint arthroplasty is a disastrous complication.
+[2b] Implants used in hip arthroplasty increase the risk of infection from organisms of low pathogenicity.
+[2c] Potential reservoirs, that have not been assessed as yet, are the supports used for patient positioning in hip arthroplasty.
+[2d] The purpose of this study was to assess these supports for presence of bacterial pathogens.
+
+Document 3:
+[3a] The diagnosis of periprosthetic joint infection (PJI) in patients with failed metal-on-metal (MoM) bearings and corrosion reactions in hip arthroplasties can be particularly difficult, because the clinical presentation of adverse local tissue reactions may mimic that of PJI, because it can also occur concurrently with PJI, and because common laboratory tests used to diagnose PJI may be elevated in patients with MoM THAs.QUESTIONS/
+
+Document 4:
+[4a] Preliminary studies have raised the question of whether certain prosthetic biomaterials used in total hip arthroplasty (THA) bearings are associated with increased risk of periprosthetic joint infection (PJI).
+[4b] For example, some observational data suggest the risk of PJI is higher with metal-on-metal bearings.
+[4c] However, it is not known whether other bearings-including ceramic bearings or metal-on-polyethylene bearings-may be associated with a higher or lower risk of PJI.QUESTIONS/
+",10,"[a.] Based on the provided context documents, there is some information related to periprosthetic joint infection (PJI) in hip arthroplasty, but it does not directly answer the question about the association between infection and bearing surface type.
+[b.] Document 2 mentions that implants used in hip arthroplasty increase the risk of infection from organisms of low pathogenicity.
+[c.] However, it does not specify the bearing surface type.
+[d.] Document 4 discusses the potential association between certain prosthetic biomaterials used in total hip arthroplasty (THA) bearings and the risk of periprosthetic joint infection (PJI).
+[e.] It mentions that some observational data suggest the risk of PJI is higher with metal-on-metal bearings, but it does not provide a comprehensive answer to the question.
+[f.] Document 4 also mentions that it is not known whether other bearings, including ceramic bearings or metal-on-polyethylene bearings, may be associated with a higher or lower risk of PJI.
+[g.] Document 3 discusses the difficulty in diagnosing periprosthetic joint infection (PJI) in patients with failed metal-on-metal (MoM) bearings and corrosion reactions in hip arthroplasties, but it does not provide information about the association between infection and bearing surface type.
+[h.] Document 1 asks questions about the reinfection rate after two-stage exchange arthroplasty, risk factors that predict failure, and variables associated with acquiring a resistant organism periprosthetic joint infection, but it does not provide information about the bearing surface type.
+[i.] Document 0 discusses the adherence of microorganisms to different types of UHMWPE (polyethylene) surfaces, but it does not provide information about the association between infection and bearing surface type in hip arthroplasty.
+[j.] Therefore, the answer to the question is not directly available from the provided context documents.",attribution_failed,62
+Regional differences in bacterial flora in harbour porpoises from the North Atlantic: environmental effects?,"In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild. Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations. However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic. We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes. We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer. Thermal reaction norms for growth and survival were investigated along the gradient.
+
+---
+
+Biomarker expression levels varied between free-ranging animals and porpoises in human care. Hormone and cytokine ranges showed correlations to each other and to the health status of investigated harbour porpoises. Hormone concentrations were higher in free-ranging harbour porpoises than in animals in human care. Adrenaline can be used as a parameter for the initial reaction to acute stress situations; noradrenaline, dopamine, ACTH and cortisol are more likely indicators for the following minutes of acute stress. There is evidence for different correlations between production of normetanephrine, metanephrine, cortisol and the expression of IL-10, HSP70 and haptoglobin.
+
+---
+
+Microbiological investigations were performed on 1429 organ samples from the lung, liver, kidney, spleen, intestine, and mesenteric lymph nodes from harbour porpoises of the German North and Baltic Seas, Greenlandic, Icelandic and Norwegian waters. A large variety of bacteria, including potentially pathogenic bacteria like Brucella sp., Clostridium perfringens, Escherichia coli, Erysipelothrix rhusiopathiae, beta-haemolytic streptococci and Staphylococcus aureus were isolated. Those bacteria were associated with bronchopneumonia, gastroenteritis, hepatitis, pyelonephritis, myocarditis and septicemia.
+
+---
+
+The harbour porpoise is exposed to increasing pressure caused by anthropogenic activities in its marine environment. Numerous offshore wind farms are planned or under construction in the North and Baltic Seas, which will increase underwater noise during both construction and operation. A better understanding of how anthropogenic impacts affect the behaviour, health, endocrinology, immunology and physiology of the animals is thus needed. The present study compares levels of stress hormones and mRNA expression of cytokines and acute-phase proteins in blood samples of harbour porpoises exposed to different levels of stress during handling, in rehabilitation or permanent human care.Free-ranging harbour porpoises, incidentally caught in pound nets in Denmark, were compared to harbour porpoises in rehabilitation at SOS Dolfijn in Harderwijk, the Netherlands, and individuals permanently kept in human care in the Dolfinarium Harderwijk and Fjord&Belt Kerteminde, Denmark. Blood samples were investigated for catecholamines, adrenaline, noradrenaline and dopamine, as well as for adrenocorticotropic hormone (ACTH), cortisol, metanephrine and normetanephrine. mRNA expression levels of relevant cell mediators (cytokines IL-10 and TNFα, acute-phase proteins
+
+---
+
+Microbiological findings in harbour porpoises from different regions of the North Atlantic were compared. Results in animals from the North and Baltic Seas were evaluated over a period of 18 years for changes in the microbiological flora.","Based on the provided context documents, I can answer the question about regional differences in bacterial flora in harbour porpoises from the North Atlantic.
+
+Document 2 provides information about microbiological investigations performed on harbour porpoises from different regions, including the German North and Baltic Seas, Greenlandic, Icelandic, and Norwegian waters. It mentions that a large variety of bacteria, including potentially pathogenic bacteria, were isolated from these regions.
+
+Document 4 specifically mentions that microbiological findings in harbour porpoises from different regions of the North Atlantic were compared, and results in animals from the North and Baltic Seas were evaluated over a period of 18 years for changes in the microbiological flora.
+
+Document 3 mentions that harbour porpoises are exposed to increasing pressure caused by anthropogenic activities in their marine environment, including offshore wind farms in the North and Baltic Seas. This could potentially affect the bacterial flora in these regions.
+
+Document 2 also mentions that the bacteria isolated were associated with various diseases, which could be influenced by environmental factors.
+
+Based on this information, it can be inferred that regional differences in bacterial flora in harbour porpoises from the North Atlantic may be influenced by environmental effects, such as anthropogenic activities and geographical location.","['In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild. Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations. However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic. We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes. We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer. Thermal reaction norms for growth and survival were investigated along the gradient.', 'Biomarker expression levels varied between free-ranging animals and porpoises in human care. Hormone and cytokine ranges showed correlations to each other and to the health status of investigated harbour porpoises. Hormone concentrations were higher in free-ranging harbour porpoises than in animals in human care. Adrenaline can be used as a parameter for the initial reaction to acute stress situations; noradrenaline, dopamine, ACTH and cortisol are more likely indicators for the following minutes of acute stress. There is evidence for different correlations between production of normetanephrine, metanephrine, cortisol and the expression of IL-10, HSP70 and haptoglobin.', 'Microbiological investigations were performed on 1429 organ samples from the lung, liver, kidney, spleen, intestine, and mesenteric lymph nodes from harbour porpoises of the German North and Baltic Seas, Greenlandic, Icelandic and Norwegian waters. A large variety of bacteria, including potentially pathogenic bacteria like Brucella sp., Clostridium perfringens, Escherichia coli, Erysipelothrix rhusiopathiae, beta-haemolytic streptococci and Staphylococcus aureus were isolated. Those bacteria were associated with bronchopneumonia, gastroenteritis, hepatitis, pyelonephritis, myocarditis and septicemia.', 'The harbour porpoise is exposed to increasing pressure caused by anthropogenic activities in its marine environment. Numerous offshore wind farms are planned or under construction in the North and Baltic Seas, which will increase underwater noise during both construction and operation. A better understanding of how anthropogenic impacts affect the behaviour, health, endocrinology, immunology and physiology of the animals is thus needed. The present study compares levels of stress hormones and mRNA expression of cytokines and acute-phase proteins in blood samples of harbour porpoises exposed to different levels of stress during handling, in rehabilitation or permanent human care.Free-ranging harbour porpoises, incidentally caught in pound nets in Denmark, were compared to harbour porpoises in rehabilitation at SOS Dolfijn in Harderwijk, the Netherlands, and individuals permanently kept in human care in the Dolfinarium Harderwijk and Fjord&Belt Kerteminde, Denmark. Blood samples were investigated for catecholamines, adrenaline, noradrenaline and dopamine, as well as for adrenocorticotropic hormone (ACTH), cortisol, metanephrine and normetanephrine. mRNA expression levels of relevant cell mediators (cytokines IL-10 and TNFα, acute-phase proteins', 'Microbiological findings in harbour porpoises from different regions of the North Atlantic were compared. Results in animals from the North and Baltic Seas were evaluated over a period of 18 years for changes in the microbiological flora.']","Based on the provided context, the key points regarding the regional differences in bacterial flora in harbour porpoises from the North Atlantic are:
+
+1. Microbiological investigations were performed on 1429 organ samples from harbour porpoises in the German North and Baltic Seas, Greenlandic, Icelandic and Norwegian waters.
+
+2. A large variety of potentially pathogenic bacteria were isolated, including Brucella sp., Clostridium perfringens, Escherichia coli, Erysipelothrix rhusiopathiae, beta-hemolytic streptococci, and Staphylococcus aureus.
+
+3. These bacteria were associated with various disease conditions in the harbour porpoises, such as bronchopneumonia, gastroenteritis, hepatitis, pyelonephritis, myocarditis, and septicemia.
+
+4. The context suggests that the harbour porpoise is exposed to increasing pressure from anthropogenic activities in its marine environment, such as the construction and operation of offshore wind farms, which can increase underwater noise.
+
+Based on this, the regional differences in bacterial flora observed in harbour porpoises from the different North Atlantic regions could be attributed to environmental effects, such as the various anthropogenic pressures and stressors present in these different marine environments. The increased anthropogenic activities and resulting environmental changes may be altering the microbial communities and pathogen exposure in harbour porpoises, leading to the observed regional differences in bacterial flora and associated disease conditions.",0.0,0.0,0.0,0.0,,22,"Document 0:
+[0a] In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild.
+[0b] Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations.
+[0c] However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic.
+[0d] We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes.
+[0e] We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer.
+[0f] Thermal reaction norms for growth and survival were investigated along the gradient.
+
+Document 1:
+[1a] Biomarker expression levels varied between free-ranging animals and porpoises in human care.
+[1b] Hormone and cytokine ranges showed correlations to each other and to the health status of investigated harbour porpoises.
+[1c] Hormone concentrations were higher in free-ranging harbour porpoises than in animals in human care.
+[1d] Adrenaline can be used as a parameter for the initial reaction to acute stress situations; noradrenaline, dopamine, ACTH and cortisol are more likely indicators for the following minutes of acute stress.
+[1e] There is evidence for different correlations between production of normetanephrine, metanephrine, cortisol and the expression of IL-10, HSP70 and haptoglobin.
+
+Document 2:
+[2a] Microbiological investigations were performed on 1429 organ samples from the lung, liver, kidney, spleen, intestine, and mesenteric lymph nodes from harbour porpoises of the German North and Baltic Seas, Greenlandic, Icelandic and Norwegian waters.
+[2b] A large variety of bacteria, including potentially pathogenic bacteria like Brucella sp., Clostridium perfringens, Escherichia coli, Erysipelothrix rhusiopathiae, beta-haemolytic streptococci and Staphylococcus aureus were isolated.
+[2c] Those bacteria were associated with bronchopneumonia, gastroenteritis, hepatitis, pyelonephritis, myocarditis and septicemia.
+
+Document 3:
+[3a] The harbour porpoise is exposed to increasing pressure caused by anthropogenic activities in its marine environment.
+[3b] Numerous offshore wind farms are planned or under construction in the North and Baltic Seas, which will increase underwater noise during both construction and operation.
+[3c] A better understanding of how anthropogenic impacts affect the behaviour, health, endocrinology, immunology and physiology of the animals is thus needed.
+[3d] The present study compares levels of stress hormones and mRNA expression of cytokines and acute-phase proteins in blood samples of harbour porpoises exposed to different levels of stress during handling, in rehabilitation or permanent human care.Free-ranging harbour porpoises, incidentally caught in pound nets in Denmark, were compared to harbour porpoises in rehabilitation at SOS Dolfijn in Harderwijk, the Netherlands, and individuals permanently kept in human care in the Dolfinarium Harderwijk and Fjord&Belt Kerteminde, Denmark.
+[3e] Blood samples were investigated for catecholamines, adrenaline, noradrenaline and dopamine, as well as for adrenocorticotropic hormone (ACTH), cortisol, metanephrine and normetanephrine.
+[3f] mRNA expression levels of relevant cell mediators (cytokines IL-10 and TNFα, acute-phase proteins
+
+Document 4:
+[4a] Microbiological findings in harbour porpoises from different regions of the North Atlantic were compared.
+[4b] Results in animals from the North and Baltic Seas were evaluated over a period of 18 years for changes in the microbiological flora.
+",8,"[a.] Based on the provided context documents, I can answer the question about regional differences in bacterial flora in harbour porpoises from the North Atlantic.
+[b.] Document 2 provides information about microbiological investigations performed on harbour porpoises from different regions, including the German North and Baltic Seas, Greenlandic, Icelandic, and Norwegian waters.
+[c.] It mentions that a large variety of bacteria, including potentially pathogenic bacteria, were isolated from these regions.
+[d.] Document 4 specifically mentions that microbiological findings in harbour porpoises from different regions of the North Atlantic were compared, and results in animals from the North and Baltic Seas were evaluated over a period of 18 years for changes in the microbiological flora.
+[e.] Document 3 mentions that harbour porpoises are exposed to increasing pressure caused by anthropogenic activities in their marine environment, including offshore wind farms in the North and Baltic Seas.
+[f.] This could potentially affect the bacterial flora in these regions.
+[g.] Document 2 also mentions that the bacteria isolated were associated with various diseases, which could be influenced by environmental factors.
+[h.] Based on this information, it can be inferred that regional differences in bacterial flora in harbour porpoises from the North Atlantic may be influenced by environmental effects, such as anthropogenic activities and geographical location.",attribution_failed,71
+Can morbidly obese patients with reflux be offered laparoscopic sleeve gastrectomy?,"Sleeve gastrectomy as the sole bariatric operation has been reported for high-risk super-obese patients or as first-step followed by Roux-en-Y gastric bypass (RYGBP) or duodenal switch (DS) in super-super obese patients. The efficacy of laparoscopic sleeve gastrectomy (LSG) for morbidly obese patients with a BMI of<50 kg/m2 and the incidence of gastric dilatation following LSG have not yet been investigated.
+
+---
+
+Among the surgical procedures for treatment of morbid obesity, laparoscopic sleeve gastrectomy has known widespread diffusion in the last years, although it is not free from significant morbidity rates. Aim of this work is to evaluate the incidence of Helicobacter pylori (HP) infection on the postoperative outcome of patients undergoing laparoscopic sleeve gastrectomy.
+
+---
+
+Providing bariatric surgery services to an inner-city population is a challenge. Laparoscopic sleeve gastrectomy (LSG) is an effective operation for morbid obesity with a relatively low complication rate. LSG appears to be a suitable alternative procedure for this group of patients.
+
+---
+
+Laparoscopic sleeve gastrectomy (LSG) is a promising procedure for the treatment of morbid obesity. The stomach is usually transected near the angle of His; hence, the lower esophageal sphincter (LES) may be affected with consequences on postoperative gastroesophageal reflux disease (GERD). The purpose of this study was to examine the effect of LSG on the LES and postoperative GERD.
+
+---
+
+The incidence of reflux in obesity can reach greater than 35%. Most surgeons recommend Roux-en-y gastric bypass to patients with pre-existing reflux. One alternative to Roux-en-y gastric bypass is the addition of anterior fundoplication (AF) with posterior crural approximation (pCA) to laparoscopic sleeve gastrectomy (LSG) in patients with documented reflux.","Based on the provided context documents, the answer is not entirely clear-cut. 
+
+Document 3 mentions that the lower esophageal sphincter (LES) may be affected by LSG, which could lead to postoperative gastroesophageal reflux disease (GERD). However, it does not explicitly state that patients with reflux cannot be offered LSG.
+
+Document 4 suggests that one alternative to Roux-en-y gastric bypass for patients with pre-existing reflux is the addition of anterior fundoplication (AF) with posterior crural approximation (pCA) to LSG. This implies that LSG can be performed on patients with reflux, but with an additional procedure to mitigate the risk of GERD.
+
+Document 1 aims to evaluate the incidence of Helicobacter pylori (HP) infection on the postoperative outcome of patients undergoing LSG, but it does not provide information on whether patients with reflux can be offered LSG.
+
+Document 2 states that LSG is an effective operation for morbid obesity with a relatively low complication rate, but it does not address the specific issue of patients with reflux.
+
+Document 0 does not provide any information relevant to this question.
+
+Therefore, based on the available information, it appears that LSG can be offered to morbidly obese patients with reflux, but with the possibility of additional procedures to mitigate the risk of GERD. However, this answer is not definitive, and further information would be needed to provide a more clear-cut response.","['Sleeve gastrectomy as the sole bariatric operation has been reported for high-risk super-obese patients or as first-step followed by Roux-en-Y gastric bypass (RYGBP) or duodenal switch (DS) in super-super obese patients. The efficacy of laparoscopic sleeve gastrectomy (LSG) for morbidly obese patients with a BMI of<50 kg/m2 and the incidence of gastric dilatation following LSG have not yet been investigated.', 'Among the surgical procedures for treatment of morbid obesity, laparoscopic sleeve gastrectomy has known widespread diffusion in the last years, although it is not free from significant morbidity rates. Aim of this work is to evaluate the incidence of Helicobacter pylori (HP) infection on the postoperative outcome of patients undergoing laparoscopic sleeve gastrectomy.', 'Providing bariatric surgery services to an inner-city population is a challenge. Laparoscopic sleeve gastrectomy (LSG) is an effective operation for morbid obesity with a relatively low complication rate. LSG appears to be a suitable alternative procedure for this group of patients.', 'Laparoscopic sleeve gastrectomy (LSG) is a promising procedure for the treatment of morbid obesity. The stomach is usually transected near the angle of His; hence, the lower esophageal sphincter (LES) may be affected with consequences on postoperative gastroesophageal reflux disease (GERD). The purpose of this study was to examine the effect of LSG on the LES and postoperative GERD.', 'The incidence of reflux in obesity can reach greater than 35%. Most surgeons recommend Roux-en-y gastric bypass to patients with pre-existing reflux. One alternative to Roux-en-y gastric bypass is the addition of anterior fundoplication (AF) with posterior crural approximation (pCA) to laparoscopic sleeve gastrectomy (LSG) in patients with documented reflux.']","Yes, morbidly obese patients with reflux can be offered laparoscopic sleeve gastrectomy as an alternative to Roux-en-y gastric bypass, especially if anterior fundoplication with posterior crural approximation is added for patients with documented reflux.",0.0,0.0,0.0,0.0,,13,"Document 0:
+[0a] Sleeve gastrectomy as the sole bariatric operation has been reported for high-risk super-obese patients or as first-step followed by Roux-en-Y gastric bypass (RYGBP) or duodenal switch (DS) in super-super obese patients.
+[0b] The efficacy of laparoscopic sleeve gastrectomy (LSG) for morbidly obese patients with a BMI of<50 kg/m2 and the incidence of gastric dilatation following LSG have not yet been investigated.
+
+Document 1:
+[1a] Among the surgical procedures for treatment of morbid obesity, laparoscopic sleeve gastrectomy has known widespread diffusion in the last years, although it is not free from significant morbidity rates.
+[1b] Aim of this work is to evaluate the incidence of Helicobacter pylori (HP) infection on the postoperative outcome of patients undergoing laparoscopic sleeve gastrectomy.
+
+Document 2:
+[2a] Providing bariatric surgery services to an inner-city population is a challenge.
+[2b] Laparoscopic sleeve gastrectomy (LSG) is an effective operation for morbid obesity with a relatively low complication rate.
+[2c] LSG appears to be a suitable alternative procedure for this group of patients.
+
+Document 3:
+[3a] Laparoscopic sleeve gastrectomy (LSG) is a promising procedure for the treatment of morbid obesity.
+[3b] The stomach is usually transected near the angle of His; hence, the lower esophageal sphincter (LES) may be affected with consequences on postoperative gastroesophageal reflux disease (GERD).
+[3c] The purpose of this study was to examine the effect of LSG on the LES and postoperative GERD.
+
+Document 4:
+[4a] The incidence of reflux in obesity can reach greater than 35%.
+[4b] Most surgeons recommend Roux-en-y gastric bypass to patients with pre-existing reflux.
+[4c] One alternative to Roux-en-y gastric bypass is the addition of anterior fundoplication (AF) with posterior crural approximation (pCA) to laparoscopic sleeve gastrectomy (LSG) in patients with documented reflux.
+",10,"[a.] Based on the provided context documents, the answer is not entirely clear-cut.
+[b.] Document 3 mentions that the lower esophageal sphincter (LES) may be affected by LSG, which could lead to postoperative gastroesophageal reflux disease (GERD).
+[c.] However, it does not explicitly state that patients with reflux cannot be offered LSG.
+[d.] Document 4 suggests that one alternative to Roux-en-y gastric bypass for patients with pre-existing reflux is the addition of anterior fundoplication (AF) with posterior crural approximation (pCA) to LSG.
+[e.] This implies that LSG can be performed on patients with reflux, but with an additional procedure to mitigate the risk of GERD.
+[f.] Document 1 aims to evaluate the incidence of Helicobacter pylori (HP) infection on the postoperative outcome of patients undergoing LSG, but it does not provide information on whether patients with reflux can be offered LSG.
+[g.] Document 2 states that LSG is an effective operation for morbid obesity with a relatively low complication rate, but it does not address the specific issue of patients with reflux.
+[h.] Document 0 does not provide any information relevant to this question.
+[i.] Therefore, based on the available information, it appears that LSG can be offered to morbidly obese patients with reflux, but with the possibility of additional procedures to mitigate the risk of GERD.
+[j.] However, this answer is not definitive, and further information would be needed to provide a more clear-cut response.",attribution_failed,87
+Do the adjacent level intervertebral discs degenerate after a lumbar spinal fusion?,"Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.
+
+---
+
+The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+---
+
+In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+---
+
+The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+---
+
+The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.","Based on the provided context documents, the answer to the question is yes, the adjacent level intervertebral discs can degenerate after a lumbar spinal fusion.
+
+Document 1 provides specific information about the degeneration of adjacent level intervertebral discs after a lumbar fusion. It states that the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level. Additionally, the MRI scores showed severe loss of signal intensity at the caudad and cephalad adjacent levels, and histologic analysis revealed severe degenerative changes with a lack of live cells in the nucleus pulposus and endplate at the caudad adjacent level.
+
+Document 3 also mentions the potential for long-term complication of adjacent segmental degeneration after a lumbar fusion, and suggests that anterior lumbar interbody fusion may aggravate adjacent segment degeneration.
+
+Document 2 does not provide evidence that adjacent level intervertebral discs do not degenerate after a lumbar fusion, but rather states that there was no difference in outcome between patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+Document 4 mentions that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain, but does not provide direct evidence of disc degeneration.
+
+Document 0 provides information about the treatment and evaluation of patients with lumbar DSD, but does not provide information about the degeneration of adjacent level intervertebral discs.
+
+Therefore, based on the information provided in Document 1, it appears that the adjacent level intervertebral discs can degenerate after a lumbar spinal fusion.","['Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.', 'The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.', 'In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.', 'The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.', 'The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.']","Yes, the adjacent level intervertebral discs do show signs of degeneration after a lumbar spinal fusion. The results at 12 months for the experimental group showed a decrease in disc height, loss of signal intensity on MRI, and severe degenerative changes in the histologic analysis at the caudad adjacent level. This suggests that adjacent segment degeneration can occur following lumbar fusion surgery.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated.
+[0b] Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused.
+[0c] Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.
+
+Document 1:
+[1a] The results at 6 months are less clear than those at 12 months.
+[1b] The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group.
+[1c] This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level.
+[1d] At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+Document 2:
+[2a] In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+Document 3:
+[3a] The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration.
+[3b] While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread.
+[3c] Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+Document 4:
+[4a] The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict.
+[4b] It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain.
+[4c] In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.
+",9,"[a.] Based on the provided context documents, the answer to the question is yes, the adjacent level intervertebral discs can degenerate after a lumbar spinal fusion.
+[b.] Document 1 provides specific information about the degeneration of adjacent level intervertebral discs after a lumbar fusion.
+[c.] It states that the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level.
+[d.] Additionally, the MRI scores showed severe loss of signal intensity at the caudad and cephalad adjacent levels, and histologic analysis revealed severe degenerative changes with a lack of live cells in the nucleus pulposus and endplate at the caudad adjacent level.
+[e.] Document 3 also mentions the potential for long-term complication of adjacent segmental degeneration after a lumbar fusion, and suggests that anterior lumbar interbody fusion may aggravate adjacent segment degeneration.
+[f.] Document 2 does not provide evidence that adjacent level intervertebral discs do not degenerate after a lumbar fusion, but rather states that there was no difference in outcome between patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+[g.] Document 4 mentions that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain, but does not provide direct evidence of disc degeneration.
+[h.] Document 0 provides information about the treatment and evaluation of patients with lumbar DSD, but does not provide information about the degeneration of adjacent level intervertebral discs.
+[i.] Therefore, based on the information provided in Document 1, it appears that the adjacent level intervertebral discs can degenerate after a lumbar spinal fusion.",attribution_failed,88
+Pulmonary resection for malignancy in the elderly: is age still a risk factor?,"Early diagnosis can be life-saving in acute pulmonary embolism (PE). It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.
+
+---
+
+There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy. The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.
+
+---
+
+The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+---
+
+Between 1971 and 1996, 1506 patients underwent lung resection for malignancy. We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy. Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%). The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients. We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.
+
+---
+
+We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer. Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years). Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.","Based on the provided context documents, it appears that age is still a risk factor for pulmonary resection for malignancy in the elderly. 
+
+Document 2 [2d] states that there was a significant association between mortality and age (P=.023). This suggests that age is a significant risk factor for mortality in elderly patients undergoing pulmonary resection for malignancy.
+
+Document 3 [3e] compares the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger, but it does not provide a direct answer to the question of whether age is still a risk factor. However, it does suggest that the elderly group had a higher risk of perioperative complications.
+
+Document 4 does not provide information on whether age is a risk factor, but it does suggest that patients were classified into two groups based on age: group I (age 75-79 years) and group II (age>80 years). This classification implies that age is being considered as a factor in the analysis.
+
+Document 1 and Document 0 do not provide any information on the risk factors for pulmonary resection for malignancy in the elderly.
+
+Therefore, based on the available information, it appears that age is still a risk factor for pulmonary resection for malignancy in the elderly.","['Early diagnosis can be life-saving in acute pulmonary embolism (PE). It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.', 'There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy. The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.', 'The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).', 'Between 1971 and 1996, 1506 patients underwent lung resection for malignancy. We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy. Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%). The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients. We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.', 'We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer. Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years). Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.']","Based on the provided context, the following can be concluded regarding pulmonary resection for malignancy in the elderly:
+
+1. Age is a risk factor for perioperative morbidity and mortality:
+   - The study reviewed 385 patients aged 70 years and older who underwent lung resection for malignancy.
+   - The results showed a significant association between mortality and increased age (p=0.023).
+
+2. Older patients (over 80 years) have higher perioperative risks:
+   - The study analyzed two groups: 75-79 years (group I) and over 80 years (group II).
+   - The mean age of patients in the study was 82 ± 2 years.
+   - The perioperative mortality rate was 9.5%, which is higher compared to the younger cohort.
+
+3. Pre-existing conditions like COPD increase the risk:
+   - The study found a statistically significant relationship between COPD and the need for ICU admission (p<0.007) and the development of complications (p<0.044).
+
+In conclusion, based on the presented evidence, age does appear to be a significant risk factor for perioperative morbidity and mortality in elderly patients undergoing pulmonary resection for malignancy. The risk is particularly high for patients over 80 years of age and those with comorbidities like COPD. Careful patient selection and risk assessment are important when considering surgical treatment in this population.",0.0,0.0,0.0,0.0,,17,"Document 0:
+[0a] Early diagnosis can be life-saving in acute pulmonary embolism (PE).
+[0b] It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.
+
+Document 1:
+[1a] There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy.
+[1b] The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.
+
+Document 2:
+[2a] The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy.
+[2b] Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%.
+[2c] Perioperative mortality was 9,5% (2).
+[2d] There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002).
+[2e] We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+Document 3:
+[3a] Between 1971 and 1996, 1506 patients underwent lung resection for malignancy.
+[3b] We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy.
+[3c] Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%).
+[3d] The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients.
+[3e] We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.
+
+Document 4:
+[4a] We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer.
+[4b] Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years).
+[4c] Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.
+",9,"[a.] Based on the provided context documents, it appears that age is still a risk factor for pulmonary resection for malignancy in the elderly.
+[b.] Document 2 [2d] states that there was a significant association between mortality and age (P=.023).
+[c.] This suggests that age is a significant risk factor for mortality in elderly patients undergoing pulmonary resection for malignancy.
+[d.] Document 3 [3e] compares the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger, but it does not provide a direct answer to the question of whether age is still a risk factor.
+[e.] However, it does suggest that the elderly group had a higher risk of perioperative complications.
+[f.] Document 4 does not provide information on whether age is a risk factor, but it does suggest that patients were classified into two groups based on age: group I (age 75-79 years) and group II (age>80 years).
+[g.] This classification implies that age is being considered as a factor in the analysis.
+[h.] Document 1 and Document 0 do not provide any information on the risk factors for pulmonary resection for malignancy in the elderly.
+[i.] Therefore, based on the available information, it appears that age is still a risk factor for pulmonary resection for malignancy in the elderly.",attribution_failed,89
+"Ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth: is there a relationship with fetal growth and neonatal anthropometry?","The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.
+
+---
+
+Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+---
+
+Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+---
+
+Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+---
+
+In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context.","Based on the provided context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+
+Document 3 [3a] states that birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin. This suggests a positive relationship between these growth factors and fetal growth.
+
+Document 3 [3b] also states that BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. This suggests that maternal factors, such as stature and prepartum weight, as well as maternal ghrelin levels, are related to fetal growth.
+
+Document 3 [3d] states that in large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns. This suggests that there is a relationship between these growth factors and fetal growth, particularly in LGA babies.
+
+Document 4 [4a] states that the study investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. This suggests that the study aimed to explore the relationship between these growth factors and fetal growth and neonatal anthropometry.
+
+Overall, the provided context documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.","['The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.', 'Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).', 'Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.', 'Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.', ""In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context.""]","Yes, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry. The study found that birth weight, birth length, head circumference, and ponderal index were positively associated with cord IGF-1, IGFBP-3, and leptin concentrations. Additionally, insulin and prepartum weight were associated with ponderal index, maternal stature was associated with birth length, and maternal ghrelin was associated with head circumference. Moreover, alterations in the GH-IGF axis, leptin, glucose concentrations, and ghrelin concentrations were observed in preterm growth-restricted babies compared to preterm AGA babies, and different concentrations of leptin, IGFBP-3, insulin, and glucose were found in asymmetric LGA newborns compared to symmetric LGA and AGA newborns.",0.0,0.0,0.0,0.0,,11,"Document 0:
+[0a] The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease.
+[0b] We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.
+
+Document 1:
+[1a] Leptin concentrations were similar (p=0.915) between the groups.
+[1b] Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+Document 2:
+[2a] Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+Document 3:
+[3a] Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH.
+[3b] BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+[3c] Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations.
+[3d] In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+Document 4:
+[4a] In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+[4b] We also tried to put babies' serum glucose and GH measurements in this context.
+",10,"[a.] Based on the provided context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+[b.] Document 3 [3a] states that birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin.
+[c.] This suggests a positive relationship between these growth factors and fetal growth.
+[d.] Document 3 [3b] also states that BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+[e.] This suggests that maternal factors, such as stature and prepartum weight, as well as maternal ghrelin levels, are related to fetal growth.
+[f.] Document 3 [3d] states that in large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+[g.] This suggests that there is a relationship between these growth factors and fetal growth, particularly in LGA babies.
+[h.] Document 4 [4a] states that the study investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+[i.] This suggests that the study aimed to explore the relationship between these growth factors and fetal growth and neonatal anthropometry.
+[j.] Overall, the provided context documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.",attribution_failed,96
+Pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer: is it necessary?,"Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected. Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks. All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT. The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT. These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).
+
+---
+
+A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS. All patients were clinically free of distant metastases and macroscopic residual tumour.
+
+---
+
+To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).
+
+---
+
+After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT. Results were verified by histology, ultrasound, or clinical follow-up. Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10 ng/ml, respectively. Impact of PET/CT on clinical management was assessed.
+
+---
+
+This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose. The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.","Based on the provided context documents, the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is a topic of discussion.
+
+Document 1 and 2 suggest that performing a DxWBS before ablative therapy may not be necessary, as a group of 875 consecutive patients underwent (131)I ablative therapy without a preliminary DxWBS and were clinically free of distant metastases and macroscopic residual tumour.
+
+Document 3 indicates that (18)F-FDG-PET/CT can be used as an alternative to DxWBS in patients with elevated serum thyroglobulin levels and negative whole-body radioiodine scan, with diagnostic accuracy verified by histology, ultrasound, or clinical follow-up.
+
+Document 0 describes a study where patients with negative US, CT, and FDG-PET/CT underwent posttherapy whole-body scanning (RxWBS) after receiving an activity of 100 mCi (131)I, suggesting that a DxWBS may not be necessary if these imaging modalities are negative.
+
+Document 4 does not provide information on the necessity of a DxWBS.
+
+Therefore, based on the provided documents, it appears that a pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer may not be necessary, especially if other imaging modalities such as US, CT, and FDG-PET/CT are negative.","['Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected. Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks. All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT. The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT. These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).', 'A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS. All patients were clinically free of distant metastases and macroscopic residual tumour.', 'To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).', 'After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT. Results were verified by histology, ultrasound, or clinical follow-up. Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10\xa0ng/ml, respectively. Impact of PET/CT on clinical management was assessed.', 'This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose. The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.']","Based on the provided context, the answer to the question ""Pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer: is it necessary?"" is that a pre-ablative diagnostic whole-body scan (DxWBS) may not be necessary in all cases.
+
+The key points from the context are:
+
+1. A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent radioiodine (131I) ablative therapy without a preliminary 131I-DxWBS.
+
+2. Patients with papillary thyroid cancer, negative whole-body scanning at the time of ablation (WBS-ablation), and elevated thyroglobulin (Tg) after initial therapy were selected. These patients underwent further imaging with neck ultrasound, chest CT, and FDG-PET/CT, and those with negative results received 100 mCi of 131I and a post-therapy whole-body scan (RxWBS).
+
+3. Another study evaluated 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels, and negative whole-body radioiodine scan. These patients underwent 18F-FDG-PET/CT, which provided diagnostic accuracy and informed clinical management.
+
+The context suggests that, in selected patients with well-differentiated thyroid cancer after total thyroidectomy, a pre-ablative DxWBS may not be necessary if comprehensive imaging (e.g., neck ultrasound, chest CT, FDG-PET/CT) does not reveal any metastatic disease. The post-therapy whole-body scan (RxWBS) appears to be a more appropriate approach in these cases.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected.
+[0b] Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks.
+[0c] All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT.
+[0d] The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT.
+[0e] These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).
+
+Document 1:
+[1a] A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS.
+[1b] All patients were clinically free of distant metastases and macroscopic residual tumour.
+
+Document 2:
+[2a] To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).
+
+Document 3:
+[3a] After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT.
+[3b] Results were verified by histology, ultrasound, or clinical follow-up.
+[3c] Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10 ng/ml, respectively.
+[3d] Impact of PET/CT on clinical management was assessed.
+
+Document 4:
+[4a] This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose.
+[4b] The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.
+",6,"[a.] Based on the provided context documents, the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is a topic of discussion.
+[b.] Document 1 and 2 suggest that performing a DxWBS before ablative therapy may not be necessary, as a group of 875 consecutive patients underwent (131)I ablative therapy without a preliminary DxWBS and were clinically free of distant metastases and macroscopic residual tumour.
+[c.] Document 3 indicates that (18)F-FDG-PET/CT can be used as an alternative to DxWBS in patients with elevated serum thyroglobulin levels and negative whole-body radioiodine scan, with diagnostic accuracy verified by histology, ultrasound, or clinical follow-up.
+[d.] Document 0 describes a study where patients with negative US, CT, and FDG-PET/CT underwent posttherapy whole-body scanning (RxWBS) after receiving an activity of 100 mCi (131)I, suggesting that a DxWBS may not be necessary if these imaging modalities are negative.
+[e.] Document 4 does not provide information on the necessity of a DxWBS.
+[f.] Therefore, based on the provided documents, it appears that a pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer may not be necessary, especially if other imaging modalities such as US, CT, and FDG-PET/CT are negative.",attribution_failed,98

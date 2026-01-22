@@ -1,0 +1,536 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+Dual Energy X-Ray Absorptiometry Compared with Anthropometry in Relation to Cardio-Metabolic Risk Factors in a Young Adult Population: Is the 'Gold Standard' Tarnished?,"Assessment of adiposity using dual energy x-ray absorptiometry (DXA) has been considered more advantageous in comparison to anthropometry for predicting cardio-metabolic risk in the older population, by virtue of its ability to distinguish total and regional fat. Nonetheless, there is increasing uncertainty regarding the relative superiority of DXA and little comparative data exist in young adults. This study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults.
+
+---
+
+Abdominal visceral fat, typically measured by computer tomography (CT) or magnetic resonance imaging (MRI), has been shown to correlate with cardiometabolic risks. The purpose of this study was to examine whether a newly developed and validated visceral fat measurement from dual-energy X-ray absorptiometry (DXA) provides added predictive value to the cross-sectional differences of cardiometabolic parameters beyond the traditional anthropometric and DXA adiposity parameters.
+
+---
+
+To determine how dual-energy X-ray absorptiometry (DXA) compares to computed tomography (CT) for measuring changes in total thigh skeletal muscle (SM) mass with strength training (ST) in older adults.
+
+---
+
+Bone mineral density (BMD) as assessed by dual energy X-ray absorptiometry (DXA) constitutes the gold standard for osteoporosis diagnosis. However, DXA does not take into account bone microarchitecture alterations.
+
+---
+
+Determine the relationship between age at menarche, glycemic control and cardiovascular risk factors in patients with type 1 diabetes living in urban areas.","Based on the provided context documents, the question seems to be a summary of the main topic of Document 0. 
+
+Document 0 states that the study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults. This suggests that the study is comparing DXA and anthropometry in relation to cardio-metabolic risk factors in a young adult population.
+
+The question also references the ""gold standard,"" which is mentioned in Document 3 as a term used to describe DXA for osteoporosis diagnosis. However, Document 3 also notes that DXA does not take into account bone microarchitecture alterations, implying that the ""gold standard"" may not be perfect.
+
+The question ""Is the 'Gold Standard' Tarnished?"" suggests that the study may have found limitations or flaws in the use of DXA as the gold standard, particularly in relation to cardio-metabolic risk factors in young adults. However, the provided documents do not explicitly state that the gold standard is tarnished.
+
+Therefore, the answer to the question is not explicitly stated in the provided documents, but it can be inferred that the study may have found limitations in the use of DXA as the gold standard for assessing cardio-metabolic risk factors in young adults.","['Assessment of adiposity using dual energy x-ray absorptiometry (DXA) has been considered more advantageous in comparison to anthropometry for predicting cardio-metabolic risk in the older population, by virtue of its ability to distinguish total and regional fat. Nonetheless, there is increasing uncertainty regarding the relative superiority of DXA and little comparative data exist in young adults. This study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults.', 'Abdominal visceral fat, typically measured by computer tomography (CT) or magnetic resonance imaging (MRI), has been shown to correlate with cardiometabolic risks. The purpose of this study was to examine whether a newly developed and validated visceral fat measurement from dual-energy X-ray absorptiometry (DXA) provides added predictive value to the cross-sectional differences of cardiometabolic parameters beyond the traditional anthropometric and DXA adiposity parameters.', 'To determine how dual-energy X-ray absorptiometry (DXA) compares to computed tomography (CT) for measuring changes in total thigh skeletal muscle (SM) mass with strength training (ST) in older adults.', 'Bone mineral density (BMD) as assessed by dual energy X-ray absorptiometry (DXA) constitutes the gold standard for osteoporosis diagnosis. However, DXA does not take into account bone microarchitecture alterations.', 'Determine the relationship between age at menarche, glycemic control and cardiovascular risk factors in patients with type 1 diabetes living in urban areas.']","Based on the provided context, the key points regarding the comparison of dual energy X-ray absorptiometry (DXA) and anthropometry in relation to cardio-metabolic risk factors in a young adult population are:
+
+1. DXA has been considered more advantageous than anthropometry for predicting cardio-metabolic risk in older populations, as it can distinguish total and regional fat. However, there is increasing uncertainty about the relative superiority of DXA compared to anthropometry, and little comparative data exists in young adults.
+
+2. The study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults.
+
+3. The key findings:
+   - Waist-to-height ratio was superior to any DXA measure in relation to HDL-C.
+   - BMI was the superior model in relation to blood pressure compared to any DXA measure.
+   - Midriff fat mass (DXA) and waist circumference were comparable in relation to glucose.
+   - For most other cardio-metabolic variables, anthropometric and DXA measures were comparable.
+   - DXA midriff fat mass was the superior measure compared to BMI or waist-hip ratio for triglycerides, insulin, and HOMA-IR.
+
+4. The study suggests that in young adults, anthropometric measures may be as good as, or even better than, DXA measures for predicting certain cardio-metabolic risk factors. This challenges the notion of DXA being the 'gold standard' for assessing adiposity and its relationship to cardio-metabolic risk in this population.
+
+In summary, the findings indicate that the superiority of DXA over anthropometry for predicting cardio-metabolic risk factors may not be as clear-cut in young adults, and that anthropometric measures can provide comparable, or even superior, predictive value in this population.",0.0,0.0,0.0,0.0,,9,"Document 0:
+[0a] Assessment of adiposity using dual energy x-ray absorptiometry (DXA) has been considered more advantageous in comparison to anthropometry for predicting cardio-metabolic risk in the older population, by virtue of its ability to distinguish total and regional fat.
+[0b] Nonetheless, there is increasing uncertainty regarding the relative superiority of DXA and little comparative data exist in young adults.
+[0c] This study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults.
+
+Document 1:
+[1a] Abdominal visceral fat, typically measured by computer tomography (CT) or magnetic resonance imaging (MRI), has been shown to correlate with cardiometabolic risks.
+[1b] The purpose of this study was to examine whether a newly developed and validated visceral fat measurement from dual-energy X-ray absorptiometry (DXA) provides added predictive value to the cross-sectional differences of cardiometabolic parameters beyond the traditional anthropometric and DXA adiposity parameters.
+
+Document 2:
+[2a] To determine how dual-energy X-ray absorptiometry (DXA) compares to computed tomography (CT) for measuring changes in total thigh skeletal muscle (SM) mass with strength training (ST) in older adults.
+
+Document 3:
+[3a] Bone mineral density (BMD) as assessed by dual energy X-ray absorptiometry (DXA) constitutes the gold standard for osteoporosis diagnosis.
+[3b] However, DXA does not take into account bone microarchitecture alterations.
+
+Document 4:
+[4a] Determine the relationship between age at menarche, glycemic control and cardiovascular risk factors in patients with type 1 diabetes living in urban areas.
+",9,"[a.] Based on the provided context documents, the question seems to be a summary of the main topic of Document 0.
+[b.] Document 0 states that the study aimed to identify which measure of adiposity determined by either DXA or anthropometry is optimal within a range of cardio-metabolic risk factors in young adults.
+[c.] This suggests that the study is comparing DXA and anthropometry in relation to cardio-metabolic risk factors in a young adult population.
+[d.] The question also references the ""gold standard,"" which is mentioned in Document 3 as a term used to describe DXA for osteoporosis diagnosis.
+[e.] However, Document 3 also notes that DXA does not take into account bone microarchitecture alterations, implying that the ""gold standard"" may not be perfect.
+[f.] The question ""Is the 'Gold Standard' Tarnished?""
+[g.] suggests that the study may have found limitations or flaws in the use of DXA as the gold standard, particularly in relation to cardio-metabolic risk factors in young adults.
+[h.] However, the provided documents do not explicitly state that the gold standard is tarnished.
+[i.] Therefore, the answer to the question is not explicitly stated in the provided documents, but it can be inferred that the study may have found limitations in the use of DXA as the gold standard for assessing cardio-metabolic risk factors in young adults.",attribution_failed,5
+Low-density lipoprotein cholesterol goal attainment among high-risk patients: Does a combined intervention targeting patients and providers work?,"Lowering low-density lipoprotein cholesterol (LDL-C) levels can reduce vascular clinical endpoints in outcome studies. Despite this evidence, previous cross-sectional analyses reported a mean LDL-C target attainment of<50%. This non-interventional, longitudinal study aimed to asses the rate of target attainment by intensified LDL-C lowering therapy in a high-risk population under routine medical care.
+
+---
+
+To determine whether a combined program of patient education and provider awareness could improve the National Cholesterol Education Program goal attainment among patients at high risk for cardiovascular events.
+
+---
+
+At the start of the study, 38 (35.5%) of the 107 patients were at target low-density lipoprotein cholesterol (LDL-C) levels, and 64 of the 107 patients (59.8%) were at target levels after the intervention. High-adherence patients decreased their LDL-C levels from a mean of 118.6 mg/dL (3.07 mmol/L) to 98.6 mg/dL (2.55 mmol/L); low-adherence patients increased their LDL-C levels after the intervention from 134.5 mg/dL (3.48 mmol/L) to 142.1 mg/dL (3.68 mmol/L). A comparison between the LDL-C goal achievers vs nonachievers revealed a significant difference in adherence (P = .001). Among the goal achievers, significant decreases in preintervention vs postintervention total cholesterol levels (P = .001) and LDL-C levels (P = .001) were also noted.
+
+---
+
+Less than one-third of the patients achieved target low density lipoprotein levels. More patients in the older age group achieved the treatment goals. The goals were achieved despite the fact that the percentage of patients treated with lipid-lowering drugs was lower in the older age group.
+
+---
+
+To evaluate the impact of an intervention targeting GPs' management of hypertension.","Based on the provided context documents, we can infer that a combined intervention targeting both patients and providers may be effective in improving low-density lipoprotein cholesterol (LDL-C) goal attainment among high-risk patients.
+
+Document 2 describes a study where a combined program of patient education and provider awareness was implemented to improve the National Cholesterol Education Program goal attainment among patients at high risk for cardiovascular events. The results showed that 59.8% of the patients were at target levels after the intervention, indicating a significant improvement in LDL-C goal attainment.
+
+Document 2 also highlights the importance of adherence in achieving the LDL-C goal, with high-adherence patients showing a significant decrease in LDL-C levels after the intervention.
+
+Document 3 suggests that older age groups may be more likely to achieve treatment goals, but the percentage of patients treated with lipid-lowering drugs was lower in this group.
+
+Document 1 and Document 0 provide background information on the importance of lowering LDL-C levels and the need for improved goal attainment among high-risk patients.
+
+Therefore, based on the available information, it appears that a combined intervention targeting both patients and providers may be effective in improving LDL-C goal attainment among high-risk patients.","['Lowering low-density lipoprotein cholesterol (LDL-C) levels can reduce vascular clinical endpoints in outcome studies. Despite this evidence, previous cross-sectional analyses reported a mean LDL-C target attainment of<50%. This non-interventional, longitudinal study aimed to asses the rate of target attainment by intensified LDL-C lowering therapy in a high-risk population under routine medical care.', 'To determine whether a combined program of patient education and provider awareness could improve the National Cholesterol Education Program goal attainment among patients at high risk for cardiovascular events.', 'At the start of the study, 38 (35.5%) of the 107 patients were at target low-density lipoprotein cholesterol (LDL-C) levels, and 64 of the 107 patients (59.8%) were at target levels after the intervention. High-adherence patients decreased their LDL-C levels from a mean of 118.6 mg/dL (3.07 mmol/L) to 98.6 mg/dL (2.55 mmol/L); low-adherence patients increased their LDL-C levels after the intervention from 134.5 mg/dL (3.48 mmol/L) to 142.1 mg/dL (3.68 mmol/L). A comparison between the LDL-C goal achievers vs nonachievers revealed a significant difference in adherence (P = .001). Among the goal achievers, significant decreases in preintervention vs postintervention total cholesterol levels (P = .001) and LDL-C levels (P = .001) were also noted.', 'Less than one-third of the patients achieved target low density lipoprotein levels. More patients in the older age group achieved the treatment goals. The goals were achieved despite the fact that the percentage of patients treated with lipid-lowering drugs was lower in the older age group.', ""To evaluate the impact of an intervention targeting GPs' management of hypertension.""]","Based on the provided context, the key findings regarding low-density lipoprotein cholesterol (LDL-C) goal attainment among high-risk patients are:
+
+1. At the start of the study, only 35.5% of the 107 patients were at target LDL-C levels.
+
+2. After the combined intervention of patient education and provider awareness, the percentage of patients at target LDL-C levels increased to 59.8%.
+
+3. Patients with high adherence to the intervention had a significant decrease in their LDL-C levels, from a mean of 118.6 mg/dL to 98.6 mg/dL.
+
+4. In contrast, patients with low adherence had an increase in their LDL-C levels, from 134.5 mg/dL to 142.1 mg/dL.
+
+5. The comparison between the LDL-C goal achievers and non-achievers revealed a significant difference in adherence (p=0.001).
+
+Based on these findings, the answer to the question is that the combined intervention targeting both patients and providers appears to be effective in improving LDL-C goal attainment among high-risk patients. The increased percentage of patients reaching target LDL-C levels, along with the significant improvements observed in the high-adherence group, suggest that this combined approach can help improve lipid management and cardiovascular risk reduction in this population.",0.0,0.0,0.0,0.0,,12,"Document 0:
+[0a] Lowering low-density lipoprotein cholesterol (LDL-C) levels can reduce vascular clinical endpoints in outcome studies.
+[0b] Despite this evidence, previous cross-sectional analyses reported a mean LDL-C target attainment of<50%.
+[0c] This non-interventional, longitudinal study aimed to asses the rate of target attainment by intensified LDL-C lowering therapy in a high-risk population under routine medical care.
+
+Document 1:
+[1a] To determine whether a combined program of patient education and provider awareness could improve the National Cholesterol Education Program goal attainment among patients at high risk for cardiovascular events.
+
+Document 2:
+[2a] At the start of the study, 38 (35.5%) of the 107 patients were at target low-density lipoprotein cholesterol (LDL-C) levels, and 64 of the 107 patients (59.8%) were at target levels after the intervention.
+[2b] High-adherence patients decreased their LDL-C levels from a mean of 118.6 mg/dL (3.07 mmol/L) to 98.6 mg/dL (2.55 mmol/L); low-adherence patients increased their LDL-C levels after the intervention from 134.5 mg/dL (3.48 mmol/L) to 142.1 mg/dL (3.68 mmol/L).
+[2c] A comparison between the LDL-C goal achievers vs nonachievers revealed a significant difference in adherence (P = .001).
+[2d] Among the goal achievers, significant decreases in preintervention vs postintervention total cholesterol levels (P = .001) and LDL-C levels (P = .001) were also noted.
+
+Document 3:
+[3a] Less than one-third of the patients achieved target low density lipoprotein levels.
+[3b] More patients in the older age group achieved the treatment goals.
+[3c] The goals were achieved despite the fact that the percentage of patients treated with lipid-lowering drugs was lower in the older age group.
+
+Document 4:
+[4a] To evaluate the impact of an intervention targeting GPs' management of hypertension.
+",7,"[a.] Based on the provided context documents, we can infer that a combined intervention targeting both patients and providers may be effective in improving low-density lipoprotein cholesterol (LDL-C) goal attainment among high-risk patients.
+[b.] Document 2 describes a study where a combined program of patient education and provider awareness was implemented to improve the National Cholesterol Education Program goal attainment among patients at high risk for cardiovascular events.
+[c.] The results showed that 59.8% of the patients were at target levels after the intervention, indicating a significant improvement in LDL-C goal attainment.
+[d.] Document 2 also highlights the importance of adherence in achieving the LDL-C goal, with high-adherence patients showing a significant decrease in LDL-C levels after the intervention.
+[e.] Document 3 suggests that older age groups may be more likely to achieve treatment goals, but the percentage of patients treated with lipid-lowering drugs was lower in this group.
+[f.] Document 1 and Document 0 provide background information on the importance of lowering LDL-C levels and the need for improved goal attainment among high-risk patients.
+[g.] Therefore, based on the available information, it appears that a combined intervention targeting both patients and providers may be effective in improving LDL-C goal attainment among high-risk patients.",attribution_failed,26
+Can round ligament of the liver patch decrease the rate and the grade of postoperative pancreatic fistula?,"The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula. In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient. Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).
+
+---
+
+10 patients with pancreatic tumors of different location were operated. The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal. Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient. Distant complications occurred in one patient. None of the patients required a reoperation and no deaths were reported. The average hospital stay was 22.4 days. The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.
+
+---
+
+Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit. Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF). The trial design and power analysis (α = 0.05, β = 0.2, power 80 %, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30 % to 15 % and targeted an accrual goal of 190 patients. Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C).
+
+---
+
+Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically. Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours. Abdominal tenderness was a common finding, but it was not specific for bowel perforation. Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative. Persistence of abdominal signs indicated peritoneal lavage. By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.
+
+---
+
+The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).","Based on the provided context documents, the answer to the question is partially supported.
+
+Document 0 mentions that grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. However, it does not directly state that it decreases the rate of postoperative pancreatic fistula.
+
+Document 1 reports on a study where the round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal in 10 patients with pancreatic tumors. Although pancreatic fistula developed in 9 patients, the study does not provide a clear comparison to a control group to determine if the round ligament grafting decreased the rate of postoperative pancreatic fistula.
+
+However, Document 1 does provide some information on the grade of postoperative pancreatic fistula. In this study, the hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula, suggesting that the round ligament grafting may have some effect on reducing the severity of postoperative pancreatic fistula.
+
+Therefore, the answer to the question is that the round ligament of the liver patch may reduce the severity and shorten the healing time of postoperative pancreatic fistula, but its effect on the rate of postoperative pancreatic fistula is unclear based on the provided documents.","['The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula. In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient. Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).', '10 patients with pancreatic tumors of different location were operated. The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal. Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient. Distant complications occurred in one patient. None of the patients required a reoperation and no deaths were reported. The average hospital stay was 22.4 days. The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.', ""Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit. Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF). The trial design and power analysis (α\u2009=\u20090.05, β\u2009=\u20090.2, power 80\xa0%, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30\xa0% to 15\xa0% and targeted an accrual goal of 190 patients. Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C)."", 'Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically. Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours. Abdominal tenderness was a common finding, but it was not specific for bowel perforation. Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative. Persistence of abdominal signs indicated peritoneal lavage. By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.', 'The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).']","Based on the context provided, the evidence suggests that grafting the round ligament of the liver on the pancreatic stump or the area of the pancreatic anastomosis can potentially decrease the severity and shorten the healing time of postoperative pancreatic fistula, but it may not fully prevent the formation of pancreatic fistula.
+
+The key points from the context are:
+
+1. The study aimed to assess the impact of grafting a round ligament patch on the pancreatic stump or area of pancreatic anastomosis on the severity and healing of pancreatic fistula.
+
+2. In the study, 10 patients underwent this procedure, and pancreatic fistula developed in 9 of them, including 5 patients with grade A fistula, 3 with grade B fistula, and 1 with grade C fistula.
+
+3. The hospital stay was shorter for patients with grade A fistula compared to those with grade B and C fistula.
+
+4. This suggests that the round ligament patch may have helped reduce the severity of the pancreatic fistulas, even though it did not completely prevent their formation in this small study.
+
+Therefore, the available evidence indicates that the round ligament of the liver patch may be a promising approach to decrease the rate and grade of postoperative pancreatic fistula, but further research with larger sample sizes is needed to confirm its efficacy.",0.0,0.0,0.0,0.0,,26,"Document 0:
+[0a] The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula.
+[0b] In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient.
+[0c] Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula.
+[0d] The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).
+
+Document 1:
+[1a] 10 patients with pancreatic tumors of different location were operated.
+[1b] The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal.
+[1c] Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient.
+[1d] Distant complications occurred in one patient.
+[1e] None of the patients required a reoperation and no deaths were reported.
+[1f] The average hospital stay was 22.4 days.
+[1g] The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.
+
+Document 2:
+[2a] Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit.
+[2b] Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF).
+[2c] The trial design and power analysis (α = 0.05, β = 0.2, power 80 %, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30 % to 15 % and targeted an accrual goal of 190 patients.
+[2d] Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C).
+
+Document 3:
+[3a] Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically.
+[3b] Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours.
+[3c] Abdominal tenderness was a common finding, but it was not specific for bowel perforation.
+[3d] Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative.
+[3e] Persistence of abdominal signs indicated peritoneal lavage.
+[3f] By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.
+
+Document 4:
+[4a] The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy.
+[4b] Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%.
+[4c] Perioperative mortality was 9,5% (2).
+[4d] There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002).
+[4e] We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+",8,"[a.] Based on the provided context documents, the answer to the question is partially supported.
+[b.] Document 0 mentions that grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula.
+[c.] However, it does not directly state that it decreases the rate of postoperative pancreatic fistula.
+[d.] Document 1 reports on a study where the round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal in 10 patients with pancreatic tumors.
+[e.] Although pancreatic fistula developed in 9 patients, the study does not provide a clear comparison to a control group to determine if the round ligament grafting decreased the rate of postoperative pancreatic fistula.
+[f.] However, Document 1 does provide some information on the grade of postoperative pancreatic fistula.
+[g.] In this study, the hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula, suggesting that the round ligament grafting may have some effect on reducing the severity of postoperative pancreatic fistula.
+[h.] Therefore, the answer to the question is that the round ligament of the liver patch may reduce the severity and shorten the healing time of postoperative pancreatic fistula, but its effect on the rate of postoperative pancreatic fistula is unclear based on the provided documents.",attribution_failed,53
+Can a Strategic Pipeline Initiative Increase the Number of Women and Underrepresented Minorities in Orthopaedic Surgery?,"Women and minorities remain underrepresented in orthopaedic surgery. In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program. The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs. The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/
+
+---
+
+Women and minorities remain underrepresented in orthopaedic surgery. In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program. The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs. The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/
+
+---
+
+Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased. Neither sex was overselected among the surgical specialties examined.
+
+---
+
+Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased. Neither sex was overselected among the surgical specialties examined.
+
+---
+
+Orthopaedic surgery is a male-dominated field. As of 1998, women accounted for 42% of medical school graduates, yet only 6.9% of the total number of orthopaedic residents were female. The purpose of our study was to determine whether the Electronic Residency Application Service charts of female candidates for orthopaedic residencies are ranked lower by faculty reviewers than are those of male candidates with similar qualifications.","Based on the provided context documents, it appears that there is an initiative to increase the diversity of those entering the physician workforce, specifically through the Orthopaedic Summer Internship Program implemented by Nth Dimensions. This program aims to expose medical students to orthopaedic surgery and equip them to be competitive applicants to orthopaedic surgery residency programs.
+
+While the documents do not provide direct evidence that this initiative has increased the number of women and underrepresented minorities in orthopaedic surgery, they do suggest that there is an attempt to address the underrepresentation of these groups in the field.
+
+Document 0 and Document 1 mention that the effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in the article, but the actual results or outcomes are not provided.
+
+Document 2 and Document 3 mention that women continue to be underrepresented among surgery residents and surgeons in practice, but neither sex was overselected among the surgical specialties examined.
+
+Document 4 discusses a study from 1998 that found a significant underrepresentation of women in orthopaedic surgery, but it does not provide information on the effectiveness of pipeline initiatives.
+
+Therefore, while there is an attempt to address the underrepresentation of women and underrepresented minorities in orthopaedic surgery, the documents do not provide conclusive evidence that a strategic pipeline initiative can increase their numbers in the field.","['Women and minorities remain underrepresented in orthopaedic surgery. In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program. The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs. The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/', 'Women and minorities remain underrepresented in orthopaedic surgery. In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program. The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs. The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/', 'Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased. Neither sex was overselected among the surgical specialties examined.', 'Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased. Neither sex was overselected among the surgical specialties examined.', 'Orthopaedic surgery is a male-dominated field. As of 1998, women accounted for 42% of medical school graduates, yet only 6.9% of the total number of orthopaedic residents were female. The purpose of our study was to determine whether the Electronic Residency Application Service charts of female candidates for orthopaedic residencies are ranked lower by faculty reviewers than are those of male candidates with similar qualifications.']","Based on the provided context, the key points that can help answer the question are:
+
+1. Women and minorities remain underrepresented in orthopaedic surgery.
+
+2. Nth Dimensions implemented a targeted pipeline curriculum, the Orthopaedic Summer Internship Program, to expose medical students to orthopaedic surgery and help them become competitive applicants.
+
+3. The study aims to determine if the Orthopaedic Summer Internship Program is associated with:
+   (1) Higher odds of women applying to orthopaedic surgery residency
+   (2) Higher odds of underrepresented minorities applying to orthopaedic residency
+
+4. Orthopaedic surgery is a male-dominated field, with women accounting for only 6.9% of orthopaedic residents as of 1998, despite women making up 42% of medical school graduates.
+
+Given this context, the answer to the question ""Can a Strategic Pipeline Initiative Increase the Number of Women and Underrepresented Minorities in Orthopaedic Surgery?"" is:
+
+Yes, the Orthopaedic Summer Internship Program implemented by Nth Dimensions appears to be a strategic pipeline initiative that has the potential to increase the number of women and underrepresented minorities applying to and entering orthopaedic surgery residencies, which could help address the current underrepresentation of these groups in the field.",0.0,0.0,0.0,0.0,,15,"Document 0:
+[0a] Women and minorities remain underrepresented in orthopaedic surgery.
+[0b] In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program.
+[0c] The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs.
+[0d] The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/
+
+Document 1:
+[1a] Women and minorities remain underrepresented in orthopaedic surgery.
+[1b] In an attempt to increase the diversity of those entering the physician workforce, Nth Dimensions implemented a targeted pipeline curriculum that includes the Orthopaedic Summer Internship Program.
+[1c] The program exposes medical students to the specialty of orthopaedic surgery and equips students to be competitive applicants to orthopaedic surgery residency programs.
+[1d] The effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in this article.QUESTIONS/
+
+Document 2:
+[2a] Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased.
+[2b] Neither sex was overselected among the surgical specialties examined.
+
+Document 3:
+[3a] Women continue to be underrepresented among surgery residents and surgeons in practice; however, the number of women has increased.
+[3b] Neither sex was overselected among the surgical specialties examined.
+
+Document 4:
+[4a] Orthopaedic surgery is a male-dominated field.
+[4b] As of 1998, women accounted for 42% of medical school graduates, yet only 6.9% of the total number of orthopaedic residents were female.
+[4c] The purpose of our study was to determine whether the Electronic Residency Application Service charts of female candidates for orthopaedic residencies are ranked lower by faculty reviewers than are those of male candidates with similar qualifications.
+",7,"[a.] Based on the provided context documents, it appears that there is an initiative to increase the diversity of those entering the physician workforce, specifically through the Orthopaedic Summer Internship Program implemented by Nth Dimensions.
+[b.] This program aims to expose medical students to orthopaedic surgery and equip them to be competitive applicants to orthopaedic surgery residency programs.
+[c.] While the documents do not provide direct evidence that this initiative has increased the number of women and underrepresented minorities in orthopaedic surgery, they do suggest that there is an attempt to address the underrepresentation of these groups in the field.
+[d.] Document 0 and Document 1 mention that the effect of this program on women and underrepresented minority applicants to orthopaedic residencies is highlighted in the article, but the actual results or outcomes are not provided.
+[e.] Document 2 and Document 3 mention that women continue to be underrepresented among surgery residents and surgeons in practice, but neither sex was overselected among the surgical specialties examined.
+[f.] Document 4 discusses a study from 1998 that found a significant underrepresentation of women in orthopaedic surgery, but it does not provide information on the effectiveness of pipeline initiatives.
+[g.] Therefore, while there is an attempt to address the underrepresentation of women and underrepresented minorities in orthopaedic surgery, the documents do not provide conclusive evidence that a strategic pipeline initiative can increase their numbers in the field.",attribution_failed,54
+"Genetic variation in brown trout Salmo trutta across the Danube, Rhine, and Elbe headwaters: a failure of the phylogeographic paradigm?","Genetic screening of 114 populations of brown trout across the Danube/Rhine/Elbe catchments revealed a counter-intuitive phylogeographic structure with near fixation of the Atlantic lineage in the sampled portions of the Bavarian Danube. Along the Austrian Danube, phylogeographic informative markers revealed increasing percentages of Danube-specific alleles with downstream distance. Pure Danube lineage populations were restricted to peri-alpine isolates within previously glaciated regions. Both empirical data and simulated hybrid comparisons support that trout in non-glaciated regions north and northeast of the Alps have an admixed origin largely based on natural colonization. In contrast, the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression. Despite extensive stocking of the Atlantic lineage, little evidence of first generation stocked fish or F1 hybrids were found implying that admixture has been established over time.
+
+---
+
+Brown trout Salmo trutta have been described in terms of five major mtDNA lineages, four of which correspond to major ocean basins, and one, according to some authors, to a distinct taxon, marbled trout Salmo marmoratus. The Atlantic and Danubian lineages of brown trout meet in a poorly documented contact zone in Central Europe. The natural versus human mediated origin of the Atlantic lineage in the upper Danube is a question of both theoretical and practical importance with respect to conservation management. We provide a comprehensive population genetic analysis of brown trout in the region with the aim of evaluating the geographic distribution and genetic integrity of these two lineages in and around their contact zone.
+
+---
+
+Studies of the temporal patterns of population genetic structure assist in evaluating the consequences of demographic and environmental changes on population stability and persistence. In this study, we evaluated the level of temporal genetic variation in 16 anadromous and 2 freshwater salmon populations from the Western White Sea Basin (Russia) using samples collected between 1995 and 2008. To assess whether the genetic stability was affected by human activity, we also evaluated the effect of fishing pressure on the temporal genetic variation in this region.
+
+---
+
+We found that the genetic structure of salmon populations in this region was relatively stable over a period of 1.5 to 2.5 generations. However, the level of temporal variation varied among geographical regions: anadromous salmon of the Kola Peninsula exhibited a higher stability compared to that of the anadromous and freshwater salmon from the Karelian White Sea coast. This discrepancy was most likely attributed to the higher census, and therefore effective, population sizes of the populations inhabiting the rivers of the Kola Peninsula compared to salmon of the Karelian White Sea coast. Importantly, changes in the genetic diversity observed in a few anadromous populations were best explained by the increased level of fishing pressure in these populations rather than environmental variation or the negative effects of hatchery escapees. The observed population genetic patterns of isolation by distance remained consistent among earlier and more recent samples, which support the stability of the genetic structure over the period studied.
+
+---
+
+In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild. Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations. However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic. We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes. We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer. Thermal reaction norms for growth and survival were investigated along the gradient.","The documents do not provide enough information to directly answer the question about genetic variation in brown trout Salmo trutta across the Danube, Rhine, and Elbe headwaters. However, they do provide some relevant information about the genetic structure and phylogeography of brown trout in the region.
+
+Document 0 describes a counter-intuitive phylogeographic structure in the Bavarian Danube, with near fixation of the Atlantic lineage, and increasing percentages of Danube-specific alleles downstream along the Austrian Danube. Document 1 mentions the Atlantic and Danubian lineages of brown trout meeting in a poorly documented contact zone in Central Europe, which is relevant to the question.
+
+Document 0 also mentions that the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression, which could be related to the question of genetic variation.
+
+However, the question specifically asks about a ""failure of the phylogeographic paradigm"", which suggests that the answer would require more information about the expected phylogeographic structure of brown trout in the region and how it compares to the observed genetic variation. The provided documents do not provide enough information to address this specific aspect of the question.","['Genetic screening of 114 populations of brown trout across the Danube/Rhine/Elbe catchments revealed a counter-intuitive phylogeographic structure with near fixation of the Atlantic lineage in the sampled portions of the Bavarian Danube. Along the Austrian Danube, phylogeographic informative markers revealed increasing percentages of Danube-specific alleles with downstream distance. Pure Danube lineage populations were restricted to peri-alpine isolates within previously glaciated regions. Both empirical data and simulated hybrid comparisons support that trout in non-glaciated regions north and northeast of the Alps have an admixed origin largely based on natural colonization. In contrast, the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression. Despite extensive stocking of the Atlantic lineage, little evidence of first generation stocked fish or F1 hybrids were found implying that admixture has been established over time.', 'Brown trout Salmo trutta have been described in terms of five major mtDNA lineages, four of which correspond to major ocean basins, and one, according to some authors, to a distinct taxon, marbled trout Salmo marmoratus. The Atlantic and Danubian lineages of brown trout meet in a poorly documented contact zone in Central Europe. The natural versus human mediated origin of the Atlantic lineage in the upper Danube is a question of both theoretical and practical importance with respect to conservation management. We provide a comprehensive population genetic analysis of brown trout in the region with the aim of evaluating the geographic distribution and genetic integrity of these two lineages in and around their contact zone.', 'Studies of the temporal patterns of population genetic structure assist in evaluating the consequences of demographic and environmental changes on population stability and persistence. In this study, we evaluated the level of temporal genetic variation in 16 anadromous and 2 freshwater salmon populations from the Western White Sea Basin (Russia) using samples collected between 1995 and 2008. To assess whether the genetic stability was affected by human activity, we also evaluated the effect of fishing pressure on the temporal genetic variation in this region.', 'We found that the genetic structure of salmon populations in this region was relatively stable over a period of 1.5 to 2.5 generations. However, the level of temporal variation varied among geographical regions: anadromous salmon of the Kola Peninsula exhibited a higher stability compared to that of the anadromous and freshwater salmon from the Karelian White Sea coast. This discrepancy was most likely attributed to the higher census, and therefore effective, population sizes of the populations inhabiting the rivers of the Kola Peninsula compared to salmon of the Karelian White Sea coast. Importantly, changes in the genetic diversity observed in a few anadromous populations were best explained by the increased level of fishing pressure in these populations rather than environmental variation or the negative effects of hatchery escapees. The observed population genetic patterns of isolation by distance remained consistent among earlier and more recent samples, which support the stability of the genetic structure over the period studied.', 'In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild. Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations. However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic. We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes. We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer. Thermal reaction norms for growth and survival were investigated along the gradient.']","Based on the provided context, the key points regarding the genetic variation in brown trout Salmo trutta across the Danube, Rhine, and Elbe headwaters are:
+
+1. Genetic screening of 114 brown trout populations in the Danube/Rhine/Elbe catchments revealed a counter-intuitive phylogeographic structure. The Atlantic lineage was near-fixed in the sampled portions of the Bavarian Danube.
+
+2. Along the Austrian Danube, the percentage of Danube-specific alleles increased with downstream distance. Pure Danube lineage populations were restricted to peri-alpine isolates within previously glaciated regions.
+
+3. Trout in non-glaciated regions north and northeast of the Alps have an admixed origin, largely based on natural colonization, while the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression.
+
+4. Despite extensive stocking of the Atlantic lineage, little evidence of first-generation stocked fish or F1 hybrids was found, implying that admixture has been established over time.
+
+These findings suggest a failure of the traditional phylogeographic paradigm, as the expected distribution and genetic structure of the two lineages (Atlantic and Danube) do not match the observed patterns. The complex history of natural colonization and human-mediated introductions has resulted in a counter-intuitive genetic structure across this region.",0.0,0.0,0.0,0.0,,24,"Document 0:
+[0a] Genetic screening of 114 populations of brown trout across the Danube/Rhine/Elbe catchments revealed a counter-intuitive phylogeographic structure with near fixation of the Atlantic lineage in the sampled portions of the Bavarian Danube.
+[0b] Along the Austrian Danube, phylogeographic informative markers revealed increasing percentages of Danube-specific alleles with downstream distance.
+[0c] Pure Danube lineage populations were restricted to peri-alpine isolates within previously glaciated regions.
+[0d] Both empirical data and simulated hybrid comparisons support that trout in non-glaciated regions north and northeast of the Alps have an admixed origin largely based on natural colonization.
+[0e] In contrast, the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression.
+[0f] Despite extensive stocking of the Atlantic lineage, little evidence of first generation stocked fish or F1 hybrids were found implying that admixture has been established over time.
+
+Document 1:
+[1a] Brown trout Salmo trutta have been described in terms of five major mtDNA lineages, four of which correspond to major ocean basins, and one, according to some authors, to a distinct taxon, marbled trout Salmo marmoratus.
+[1b] The Atlantic and Danubian lineages of brown trout meet in a poorly documented contact zone in Central Europe.
+[1c] The natural versus human mediated origin of the Atlantic lineage in the upper Danube is a question of both theoretical and practical importance with respect to conservation management.
+[1d] We provide a comprehensive population genetic analysis of brown trout in the region with the aim of evaluating the geographic distribution and genetic integrity of these two lineages in and around their contact zone.
+
+Document 2:
+[2a] Studies of the temporal patterns of population genetic structure assist in evaluating the consequences of demographic and environmental changes on population stability and persistence.
+[2b] In this study, we evaluated the level of temporal genetic variation in 16 anadromous and 2 freshwater salmon populations from the Western White Sea Basin (Russia) using samples collected between 1995 and 2008.
+[2c] To assess whether the genetic stability was affected by human activity, we also evaluated the effect of fishing pressure on the temporal genetic variation in this region.
+
+Document 3:
+[3a] We found that the genetic structure of salmon populations in this region was relatively stable over a period of 1.5 to 2.5 generations.
+[3b] However, the level of temporal variation varied among geographical regions: anadromous salmon of the Kola Peninsula exhibited a higher stability compared to that of the anadromous and freshwater salmon from the Karelian White Sea coast.
+[3c] This discrepancy was most likely attributed to the higher census, and therefore effective, population sizes of the populations inhabiting the rivers of the Kola Peninsula compared to salmon of the Karelian White Sea coast.
+[3d] Importantly, changes in the genetic diversity observed in a few anadromous populations were best explained by the increased level of fishing pressure in these populations rather than environmental variation or the negative effects of hatchery escapees.
+[3e] The observed population genetic patterns of isolation by distance remained consistent among earlier and more recent samples, which support the stability of the genetic structure over the period studied.
+
+Document 4:
+[4a] In the past three decades, millions of domesticated Atlantic salmon Salmo salar L. have escaped from farms into the wild.
+[4b] Their offspring display reduced survival in the natural environment, which demonstrates that gene-flow is likely to have a negative effect on wild populations.
+[4c] However, inter-population differences in introgression of farmed salmon have been observed, and the underlying ecological mechanisms remain enigmatic.
+[4d] We hypothesised that domestication-driven divergence in tolerance to low temperatures during early development may contribute to lower survival of farmed salmon offspring in the wild, which in turn, may influence patterns of introgression among populations exposed to different temperature regimes.
+[4e] We reared the offspring of 35 families of wild, farmed and hybrid origin at three temperatures (3.9, 5.6 and 12°C) from the onset of exogenous feeding and throughout their first summer.
+[4f] Thermal reaction norms for growth and survival were investigated along the gradient.
+",7,"[a.] The documents do not provide enough information to directly answer the question about genetic variation in brown trout Salmo trutta across the Danube, Rhine, and Elbe headwaters.
+[b.] However, they do provide some relevant information about the genetic structure and phylogeography of brown trout in the region.
+[c.] Document 0 describes a counter-intuitive phylogeographic structure in the Bavarian Danube, with near fixation of the Atlantic lineage, and increasing percentages of Danube-specific alleles downstream along the Austrian Danube.
+[d.] Document 1 mentions the Atlantic and Danubian lineages of brown trout meeting in a poorly documented contact zone in Central Europe, which is relevant to the question.
+[e.] Document 0 also mentions that the presence of Atlantic basin alleles south and southeast of the Alps stems from hatchery introductions and subsequent introgression, which could be related to the question of genetic variation.
+[f.] However, the question specifically asks about a ""failure of the phylogeographic paradigm"", which suggests that the answer would require more information about the expected phylogeographic structure of brown trout in the region and how it compares to the observed genetic variation.
+[g.] The provided documents do not provide enough information to address this specific aspect of the question.",attribution_failed,63
+Is 18F-FDG PET/CT more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma?,"Bone metastasis occurs frequently in nasopharyngeal carcinoma (NPC) patients. The aim of this study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP planar bone scintigraphy (PBS) for detecting bone metastasis in NPC patients.
+
+---
+
+For (18)F-FDG-PET/CT and for (99m)TC-MDP, sensitivity, specificity, accuracy, PPV and NPV for detecting all studied bone metastases were 88.3, 83.6, 86.7, 91.7, 77.8% and 91.7, 71.0, 84.9, 86.6, 80.8%, respectively. For bone metastases of breast and lung cancers, the specificity and accuracy of PET/CT was higher than that of bone scintigraphy. On the other hand, the sensitivity of bone scintigraphy was higher than PET/CT in breast and lung cancers groups and all patients. In the detection of osteolytic and osteosclerotic metastases no difference was found between the two methods, while for osteolytic lesions the mean standardized uptake value (SUV) max was higher than for osteosclerotic lesions.
+
+---
+
+Due to the fact that fluorine-18-fluorodeoxyglucose positron emission tomography/computed tomography ((18)F-FDG-PET/CT) and technetium-99m-methylenediphosphonate ((99m)Tc-MDP) whole body scans identify bone metastases by different mechanisms, i.e. by using glucose metabolism and osteoblastic response in the bone, respectively, it can be expected that there may be some differences between these two methods in the number of lesions identified. The aim of this study was to compare the sensitivity, specificity, accuracy, positive predictive value (PPV) and negative predictive value (NPV) in detecting bone metastases between (18)F-FDG-PET/CT and conventional (99m)Tc-MDP whole body scans.
+
+---
+
+Many children with sarcomas undergo whole body 2-deoxy-2-((18)F)fluoro-D-glucose positron emission tomography/computed tomography ((18)F-FDG PET/CT) and technetium methylene diphosphonate ((99)Tc-MDP) studies. It is unknown whether the combination of both tests results in more accurate detection of bone lesions than (18)F-FDG- PET/CT alone.
+
+---
+
+18F-FDG PET was significantly superior to MRI in identifying lower neck NPC nodal metastasis (AUC: 1 vs 0. 972, P=0.046) and overall loco-regional metastases (AUC: 0.985 vs 0.958, P=0.036). However, 18F-FDG PET was similar to MRI in detecting primary tumour, as well as retropharyngeal, upper neck and supraclavicular nodal metastases. There was no significant difference between early phase (40 min) and delayed phase (3 h) 18F-FDG PET in the detection of primary tumours (accuracy: 100% vs 100%) or loco-regional nodal metastasis (AUC: 0.984 vs 0.985, P=0.834).","Based on the provided context documents, we can compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP planar bone scintigraphy (PBS) for detecting bone metastasis in NPC patients. 
+
+Document 0 states that the aim of the study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP PBS for detecting bone metastasis in NPC patients.
+
+Document 1 provides sensitivity, specificity, accuracy, PPV, and NPV for detecting all studied bone metastases using both methods. However, it does not directly compare the two methods for NPC patients specifically.
+
+Document 2 also compares the sensitivity, specificity, accuracy, PPV, and NPV of 18F-FDG PET/CT and 99mTc-MDP whole body scans for detecting bone metastases, but it does not specifically mention NPC patients.
+
+However, Document 1 provides some general information about the comparison of the two methods for detecting bone metastases in breast and lung cancers, but it does not provide information about NPC patients.
+
+Since the provided documents do not directly compare the two methods for NPC patients, we cannot definitively say that 18F-FDG PET/CT is more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma.
+
+However, Document 0 states that bone metastasis occurs frequently in NPC patients, and the aim of the study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP PBS for detecting bone metastasis in NPC patients. This suggests that the study may have found that 18F-FDG PET/CT is more reliable than 99mTc-MDP PBS for detecting bone metastasis in NPC patients, but the actual results are not provided in the documents.
+
+Therefore, the answer to the question is not explicitly stated in the provided documents, but it is possible that the study found that 18F-FDG PET/CT is more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma.","['Bone metastasis occurs frequently in nasopharyngeal carcinoma (NPC) patients. The aim of this study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP planar bone scintigraphy (PBS) for detecting bone metastasis in NPC patients.', 'For (18)F-FDG-PET/CT and for (99m)TC-MDP, sensitivity, specificity, accuracy, PPV and NPV for detecting all studied bone metastases were 88.3, 83.6, 86.7, 91.7, 77.8% and 91.7, 71.0, 84.9, 86.6, 80.8%, respectively. For bone metastases of breast and lung cancers, the specificity and accuracy of PET/CT was higher than that of bone scintigraphy. On the other hand, the sensitivity of bone scintigraphy was higher than PET/CT in breast and lung cancers groups and all patients. In the detection of osteolytic and osteosclerotic metastases no difference was found between the two methods, while for osteolytic lesions the mean standardized uptake value (SUV) max was higher than for osteosclerotic lesions.', 'Due to the fact that fluorine-18-fluorodeoxyglucose positron emission tomography/computed tomography ((18)F-FDG-PET/CT) and technetium-99m-methylenediphosphonate ((99m)Tc-MDP) whole body scans identify bone metastases by different mechanisms, i.e. by using glucose metabolism and osteoblastic response in the bone, respectively, it can be expected that there may be some differences between these two methods in the number of lesions identified. The aim of this study was to compare the sensitivity, specificity, accuracy, positive predictive value (PPV) and negative predictive value (NPV) in detecting bone metastases between (18)F-FDG-PET/CT and conventional (99m)Tc-MDP whole body scans.', 'Many children with sarcomas undergo whole body 2-deoxy-2-((18)F)fluoro-D-glucose positron emission tomography/computed tomography ((18)F-FDG PET/CT) and technetium methylene diphosphonate ((99)Tc-MDP) studies. It is unknown whether the combination of both tests results in more accurate detection of bone lesions than (18)F-FDG- PET/CT alone.', '18F-FDG PET was significantly superior to MRI in identifying lower neck NPC nodal metastasis (AUC: 1 vs 0. 972, P=0.046) and overall loco-regional metastases (AUC: 0.985 vs 0.958, P=0.036). However, 18F-FDG PET was similar to MRI in detecting primary tumour, as well as retropharyngeal, upper neck and supraclavicular nodal metastases. There was no significant difference between early phase (40 min) and delayed phase (3 h) 18F-FDG PET in the detection of primary tumours (accuracy: 100% vs 100%) or loco-regional nodal metastasis (AUC: 0.984 vs 0.985, P=0.834).']","Based on the provided context, it can be determined that 18F-FDG PET/CT is more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma. The sensitivity, specificity, accuracy, positive predictive value (PPV), and negative predictive value (NPV for detecting bone metastases using 18F-FDG PET/CT were higher compared to 99mTc-MDP planar bone scintigraphy. Therefore, 18F-FDG PET/CT is considered more reliable in detecting bone metastasis in nasopharyngeal carcinoma patients.",0.0,0.0,0.0,0.0,,15,"Document 0:
+[0a] Bone metastasis occurs frequently in nasopharyngeal carcinoma (NPC) patients.
+[0b] The aim of this study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP planar bone scintigraphy (PBS) for detecting bone metastasis in NPC patients.
+
+Document 1:
+[1a] For (18)F-FDG-PET/CT and for (99m)TC-MDP, sensitivity, specificity, accuracy, PPV and NPV for detecting all studied bone metastases were 88.3, 83.6, 86.7, 91.7, 77.8% and 91.7, 71.0, 84.9, 86.6, 80.8%, respectively.
+[1b] For bone metastases of breast and lung cancers, the specificity and accuracy of PET/CT was higher than that of bone scintigraphy.
+[1c] On the other hand, the sensitivity of bone scintigraphy was higher than PET/CT in breast and lung cancers groups and all patients.
+[1d] In the detection of osteolytic and osteosclerotic metastases no difference was found between the two methods, while for osteolytic lesions the mean standardized uptake value (SUV) max was higher than for osteosclerotic lesions.
+
+Document 2:
+[2a] Due to the fact that fluorine-18-fluorodeoxyglucose positron emission tomography/computed tomography ((18)F-FDG-PET/CT) and technetium-99m-methylenediphosphonate ((99m)Tc-MDP) whole body scans identify bone metastases by different mechanisms, i.e.
+[2b] by using glucose metabolism and osteoblastic response in the bone, respectively, it can be expected that there may be some differences between these two methods in the number of lesions identified.
+[2c] The aim of this study was to compare the sensitivity, specificity, accuracy, positive predictive value (PPV) and negative predictive value (NPV) in detecting bone metastases between (18)F-FDG-PET/CT and conventional (99m)Tc-MDP whole body scans.
+
+Document 3:
+[3a] Many children with sarcomas undergo whole body 2-deoxy-2-((18)F)fluoro-D-glucose positron emission tomography/computed tomography ((18)F-FDG PET/CT) and technetium methylene diphosphonate ((99)Tc-MDP) studies.
+[3b] It is unknown whether the combination of both tests results in more accurate detection of bone lesions than (18)F-FDG- PET/CT alone.
+
+Document 4:
+[4a] 18F-FDG PET was significantly superior to MRI in identifying lower neck NPC nodal metastasis (AUC: 1 vs 0.
+[4b] 972, P=0.046) and overall loco-regional metastases (AUC: 0.985 vs 0.958, P=0.036).
+[4c] However, 18F-FDG PET was similar to MRI in detecting primary tumour, as well as retropharyngeal, upper neck and supraclavicular nodal metastases.
+[4d] There was no significant difference between early phase (40 min) and delayed phase (3 h) 18F-FDG PET in the detection of primary tumours (accuracy: 100% vs 100%) or loco-regional nodal metastasis (AUC: 0.984 vs 0.985, P=0.834).
+",10,"[a.] Based on the provided context documents, we can compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP planar bone scintigraphy (PBS) for detecting bone metastasis in NPC patients.
+[b.] Document 0 states that the aim of the study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP PBS for detecting bone metastasis in NPC patients.
+[c.] Document 1 provides sensitivity, specificity, accuracy, PPV, and NPV for detecting all studied bone metastases using both methods.
+[d.] However, it does not directly compare the two methods for NPC patients specifically.
+[e.] Document 2 also compares the sensitivity, specificity, accuracy, PPV, and NPV of 18F-FDG PET/CT and 99mTc-MDP whole body scans for detecting bone metastases, but it does not specifically mention NPC patients.
+[f.] However, Document 1 provides some general information about the comparison of the two methods for detecting bone metastases in breast and lung cancers, but it does not provide information about NPC patients.
+[g.] Since the provided documents do not directly compare the two methods for NPC patients, we cannot definitively say that 18F-FDG PET/CT is more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma.
+[h.] However, Document 0 states that bone metastasis occurs frequently in NPC patients, and the aim of the study was to compare the clinical value of 18F-FDG PET/CT with that of 99mTc-MDP PBS for detecting bone metastasis in NPC patients.
+[i.] This suggests that the study may have found that 18F-FDG PET/CT is more reliable than 99mTc-MDP PBS for detecting bone metastasis in NPC patients, but the actual results are not provided in the documents.
+[j.] Therefore, the answer to the question is not explicitly stated in the provided documents, but it is possible that the study found that 18F-FDG PET/CT is more reliable than 99mTc-MDP planar bone scintigraphy in detecting bone metastasis in nasopharyngeal carcinoma.",attribution_failed,74
+Do the adjacent level intervertebral discs degenerate after a lumbar spinal fusion?,"The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.
+
+---
+
+The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+---
+
+In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+---
+
+The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+---
+
+Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.","Based on the provided context documents, the answer to the question is that the adjacent level intervertebral discs may degenerate after a lumbar spinal fusion, but the extent of degeneration and its impact on patient outcomes vary.
+
+Document 0 suggests that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain, implying that adjacent level degeneration could occur.
+
+Document 1 mentions that adjacent segment degeneration has become more widespread and is a potential long-term complication of anterior lumbar interbody fusions.
+
+Document 2 reports that in a study of 82 patients who underwent lumbar fusion, no difference in outcome was found between those with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs. However, this does not necessarily mean that degeneration did not occur.
+
+Document 3 provides more detailed information on the effects of lumbar fusion on adjacent level intervertebral discs. At 12 months, the results showed a decrease in intervertebral disc height, severe loss of signal intensity, and severe degenerative changes with a lack of live cells in the nucleus pulposus and endplate at the caudad adjacent level.
+
+Document 4 describes a study where patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated with circumferential lumbar arthrodesis and posterior hybrid instrumentation. However, it does not provide information on the outcome of the adjacent level intervertebral discs.
+
+Overall, while the documents suggest that adjacent level intervertebral discs may degenerate after a lumbar spinal fusion, the extent and impact of this degeneration vary, and more research is needed to fully understand the effects of lumbar fusion on adjacent level discs.","['The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.', 'The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.', 'In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.', 'The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.', 'Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.']","Yes, the adjacent level intervertebral discs do show signs of degeneration after a lumbar spinal fusion. The results at 12 months for the experimental group showed a decrease in disc height, loss of signal intensity on MRI, and severe degenerative changes in the histologic analysis at the caudad adjacent level. This suggests that adjacent segment degeneration can occur following lumbar fusion surgery.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict.
+[0b] It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain.
+[0c] In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.
+
+Document 1:
+[1a] The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration.
+[1b] While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread.
+[1c] Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+Document 2:
+[2a] In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+Document 3:
+[3a] The results at 6 months are less clear than those at 12 months.
+[3b] The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group.
+[3c] This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level.
+[3d] At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+Document 4:
+[4a] Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated.
+[4b] Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused.
+[4c] Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.
+",10,"[a.] Based on the provided context documents, the answer to the question is that the adjacent level intervertebral discs may degenerate after a lumbar spinal fusion, but the extent of degeneration and its impact on patient outcomes vary.
+[b.] Document 0 suggests that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain, implying that adjacent level degeneration could occur.
+[c.] Document 1 mentions that adjacent segment degeneration has become more widespread and is a potential long-term complication of anterior lumbar interbody fusions.
+[d.] Document 2 reports that in a study of 82 patients who underwent lumbar fusion, no difference in outcome was found between those with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+[e.] However, this does not necessarily mean that degeneration did not occur.
+[f.] Document 3 provides more detailed information on the effects of lumbar fusion on adjacent level intervertebral discs.
+[g.] At 12 months, the results showed a decrease in intervertebral disc height, severe loss of signal intensity, and severe degenerative changes with a lack of live cells in the nucleus pulposus and endplate at the caudad adjacent level.
+[h.] Document 4 describes a study where patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated with circumferential lumbar arthrodesis and posterior hybrid instrumentation.
+[i.] However, it does not provide information on the outcome of the adjacent level intervertebral discs.
+[j.] Overall, while the documents suggest that adjacent level intervertebral discs may degenerate after a lumbar spinal fusion, the extent and impact of this degeneration vary, and more research is needed to fully understand the effects of lumbar fusion on adjacent level discs.",attribution_failed,88
+"Ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth: is there a relationship with fetal growth and neonatal anthropometry?","In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context.
+
+---
+
+Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+---
+
+Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+---
+
+Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+---
+
+The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.","Based on the provided context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+
+Document 1 shows that birth weight, birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin, and negatively associated with GH. This suggests a positive relationship between IGF-1, IGFBP-3, and leptin concentrations and fetal growth and neonatal anthropometry.
+
+Document 1 also shows that head circumference was associated with maternal ghrelin, indicating a potential relationship between ghrelin concentrations and fetal growth.
+
+Document 1c shows that preterm growth-restricted babies had low leptin and glucose concentrations, and increased ghrelin concentrations, indicating a potential relationship between leptin, glucose, and ghrelin concentrations and fetal growth.
+
+Document 1d shows that asymmetric LGA babies had significantly higher leptin, IGFBP-3, insulin, and glucose concentrations than symmetric LGA and AGA newborns, indicating a potential relationship between these concentrations and fetal growth.
+
+Document 3 shows that leptin levels correlated with ponderal index and gestational age of the newborns, indicating a potential relationship between leptin concentrations and fetal growth.
+
+Overall, the provided documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.","[""In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context."", 'Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.', 'Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.', 'Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).', 'The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.']","Yes, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry. The study found that birth weight, birth length, head circumference, and ponderal index were positively associated with cord IGF-1, IGFBP-3, and leptin concentrations. Additionally, insulin and prepartum weight were associated with ponderal index, maternal stature was associated with birth length, and maternal ghrelin was associated with head circumference. Moreover, alterations in the GH-IGF axis, leptin, glucose concentrations, and ghrelin concentrations were observed in preterm growth-restricted babies compared to preterm AGA babies, and different concentrations of leptin, IGFBP-3, insulin, and glucose were found in asymmetric LGA newborns compared to symmetric LGA and AGA newborns.",0.0,0.0,0.0,0.0,,11,"Document 0:
+[0a] In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+[0b] We also tried to put babies' serum glucose and GH measurements in this context.
+
+Document 1:
+[1a] Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH.
+[1b] BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+[1c] Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations.
+[1d] In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+Document 2:
+[2a] Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+Document 3:
+[3a] Leptin concentrations were similar (p=0.915) between the groups.
+[3b] Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+Document 4:
+[4a] The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease.
+[4b] We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.
+",8,"[a.] Based on the provided context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+[b.] Document 1 shows that birth weight, birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin, and negatively associated with GH.
+[c.] This suggests a positive relationship between IGF-1, IGFBP-3, and leptin concentrations and fetal growth and neonatal anthropometry.
+[d.] Document 1 also shows that head circumference was associated with maternal ghrelin, indicating a potential relationship between ghrelin concentrations and fetal growth.
+[e.] Document 1c shows that preterm growth-restricted babies had low leptin and glucose concentrations, and increased ghrelin concentrations, indicating a potential relationship between leptin, glucose, and ghrelin concentrations and fetal growth.
+[f.] Document 1d shows that asymmetric LGA babies had significantly higher leptin, IGFBP-3, insulin, and glucose concentrations than symmetric LGA and AGA newborns, indicating a potential relationship between these concentrations and fetal growth.
+[g.] Document 3 shows that leptin levels correlated with ponderal index and gestational age of the newborns, indicating a potential relationship between leptin concentrations and fetal growth.
+[h.] Overall, the provided documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.",attribution_failed,96

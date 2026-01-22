@@ -1,0 +1,159 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+"without the increase in carloads and mix changes , what would the revenue-ton-miles have been in 2011?","Free cash flow is defined as cash provided by operating activities, less cash used in investing activities and dividends paid, and was $ 1.9 billion in 2011. It is not considered a financial measure under accounting principles generally accepted in the u.s. Average rail car inventory decreased slightly in 2011 compared to 2010, as we continued to adjust the size of our freight car fleet . gross and revenue-ton-miles increased 5% ( 5 %) in 2011, driven by a 3% ( 3 %) increase in carloads and mix changes to heavier commodity groups .","To answer this question, we need to understand how the revenue-ton-miles in 2011 were affected by the increase in carloads and mix changes.
+
+From document 0c, we know that revenue-ton-miles increased by 5% in 2011. This increase was driven by a 3% increase in carloads and mix changes to heavier commodity groups.
+
+Let's denote the original revenue-ton-miles as x. Without the increase in carloads and mix changes, the revenue-ton-miles would have been the same as the previous year, which is not provided in the document. However, we can still find the percentage change in revenue-ton-miles due to the increase in carloads and mix changes.
+
+The total increase in revenue-ton-miles is 5%. This is the sum of the increase due to the 3% increase in carloads and the increase due to mix changes.
+
+However, the document does not provide the percentage change in revenue-ton-miles due to mix changes. It only mentions that mix changes were to heavier commodity groups, which would likely increase revenue-ton-miles.
+
+Since we don't know the exact percentage change due to mix changes, we cannot calculate the revenue-ton-miles without the increase in carloads and mix changes.","['Free cash flow is defined as cash provided by operating activities, less cash used in investing activities and dividends paid, and was $ 1.9 billion in 2011. It is not considered a financial measure under accounting principles generally accepted in the u.s. Average rail car inventory decreased slightly in 2011 compared to 2010, as we continued to adjust the size of our freight car fleet . gross and revenue-ton-miles increased 5% ( 5 %) in 2011, driven by a 3% ( 3 %) increase in carloads and mix changes to heavier commodity groups .']","Based on the information provided, we can calculate the impact of the 3% increase in carloads and the mix changes to heavier commodity groups, notably a 5% increase in energy shipments, on the revenue ton-miles in 2011.
+
+The passage states that in 2011, gross and revenue ton-miles increased 5% compared to 2010, driven by a 3% increase in carloads and mix changes to heavier commodity groups.
+
+We can infer that if there had been no increase in carloads and no changes in commodity mix, the revenue ton-miles in 2011 would not have increased by 5%. Instead, they would have remained flat or increased by a smaller percentage.
+
+However, the passage does not provide enough information to calculate the exact revenue ton-miles in 2011 without the increase in carloads and mix changes. The data needed to make this calculation is not provided.
+
+So in summary, the revenue ton-miles in 2011 would have been lower than the reported 5% increase, but the exact figure cannot be determined from the information given.",0.0,0.0,0.0,0.0,,3,"Document 0:
+[0a] Free cash flow is defined as cash provided by operating activities, less cash used in investing activities and dividends paid, and was $ 1.9 billion in 2011.
+[0b] It is not considered a financial measure under accounting principles generally accepted in the u.s. Average rail car inventory decreased slightly in 2011 compared to 2010, as we continued to adjust the size of our freight car fleet .
+[0c] gross and revenue-ton-miles increased 5% ( 5 %) in 2011, driven by a 3% ( 3 %) increase in carloads and mix changes to heavier commodity groups .
+",11,"[a.] To answer this question, we need to understand how the revenue-ton-miles in 2011 were affected by the increase in carloads and mix changes.
+[b.] From document 0c, we know that revenue-ton-miles increased by 5% in 2011.
+[c.] This increase was driven by a 3% increase in carloads and mix changes to heavier commodity groups.
+[d.] Let's denote the original revenue-ton-miles as x.
+[e.] Without the increase in carloads and mix changes, the revenue-ton-miles would have been the same as the previous year, which is not provided in the document.
+[f.] However, we can still find the percentage change in revenue-ton-miles due to the increase in carloads and mix changes.
+[g.] The total increase in revenue-ton-miles is 5%.
+[h.] This is the sum of the increase due to the 3% increase in carloads and the increase due to mix changes.
+[i.] However, the document does not provide the percentage change in revenue-ton-miles due to mix changes.
+[j.] It only mentions that mix changes were to heavier commodity groups, which would likely increase revenue-ton-miles.
+[k.] Since we don't know the exact percentage change due to mix changes, we cannot calculate the revenue-ton-miles without the increase in carloads and mix changes.",attribution_failed,16
+what was the total gain on sales in 2004 before any adjustment for impairments in millions,"Improvements of leased properties are amortized over the shorter of the applicable lease term or the estimated useful life of the asset. The company evaluates the carrying value of long-lived assets in relation to the operating perform- ance and future cash flows or the appraised values of the underlying assets. We recorded $ 424000 and $ 560000 of impairment charges associated with contracts to sell land parcels for the years ended december 31 , 2004 and 2003 , respectively . we generated after tax gains of $ 16.5 million from the sale of six properties in 2004 compared to $ 9.6 million in 2003 15752""]]","To find the total gain on sales in 2004 before any adjustment for impairments, we need to consider the gain from the sale of properties and the gain from the sale of land parcels.
+
+From document 0[d], we know that the company generated after-tax gains of $16.5 million from the sale of six properties in 2004.
+
+From document 0[c], we know that the company recorded $424,000 of impairment charges associated with contracts to sell land parcels in 2004. However, this is an impairment charge, not a gain. To find the gain, we need to consider the gain before impairment, which is not directly stated.
+
+Since the impairment charge is associated with contracts to sell land parcels, we can assume that the gain before impairment is the gain from the sale of these land parcels. However, we are not given the gain before impairment.
+
+We are also not given the gain from the sale of other land parcels that were not associated with the impairment charge.
+
+Therefore, we can only consider the gain from the sale of properties, which is $16.5 million.
+
+However, we can also consider the gain from the sale of land parcels in 2003, which is $9.6 million. Since the gain from the sale of land parcels in 2003 is not affected by the impairment charge in 2004, we can assume that the gain from the sale of land parcels in 2004 is similar to the gain in 2003.
+
+Therefore, the total gain on sales in 2004 before any adjustment for impairments is approximately $16.5 million (gain from properties) + $9.6 million (gain from land parcels in 2003) = $26.1 million.
+
+However, this is an estimate and not a direct calculation.
+
+A more accurate answer would be the gain from the sale of properties, which is $16.5 million.","['Improvements of leased properties are amortized over the shorter of the applicable lease term or the estimated useful life of the asset. The company evaluates the carrying value of long-lived assets in relation to the operating perform- ance and future cash flows or the appraised values of the underlying assets. We recorded $ 424000 and $ 560000 of impairment charges associated with contracts to sell land parcels for the years ended december 31 , 2004 and 2003 , respectively . we generated after tax gains of $ 16.5 million from the sale of six properties in 2004 compared to $ 9.6 million in 2003 15752""]]']",$10.202 million,0.0,0.0,0.0,0.0,,4,"Document 0:
+[0a] Improvements of leased properties are amortized over the shorter of the applicable lease term or the estimated useful life of the asset.
+[0b] The company evaluates the carrying value of long-lived assets in relation to the operating perform- ance and future cash flows or the appraised values of the underlying assets.
+[0c] We recorded $ 424000 and $ 560000 of impairment charges associated with contracts to sell land parcels for the years ended december 31 , 2004 and 2003 , respectively .
+[0d] we generated after tax gains of $ 16.5 million from the sale of six properties in 2004 compared to $ 9.6 million in 2003 15752""]]
+",14,"[a.] To find the total gain on sales in 2004 before any adjustment for impairments, we need to consider the gain from the sale of properties and the gain from the sale of land parcels.
+[b.] From document 0[d], we know that the company generated after-tax gains of $16.5 million from the sale of six properties in 2004.
+[c.] From document 0[c], we know that the company recorded $424,000 of impairment charges associated with contracts to sell land parcels in 2004.
+[d.] However, this is an impairment charge, not a gain.
+[e.] To find the gain, we need to consider the gain before impairment, which is not directly stated.
+[f.] Since the impairment charge is associated with contracts to sell land parcels, we can assume that the gain before impairment is the gain from the sale of these land parcels.
+[g.] However, we are not given the gain before impairment.
+[h.] We are also not given the gain from the sale of other land parcels that were not associated with the impairment charge.
+[i.] Therefore, we can only consider the gain from the sale of properties, which is $16.5 million.
+[j.] However, we can also consider the gain from the sale of land parcels in 2003, which is $9.6 million.
+[k.] Since the gain from the sale of land parcels in 2003 is not affected by the impairment charge in 2004, we can assume that the gain from the sale of land parcels in 2004 is similar to the gain in 2003.
+[l.] Therefore, the total gain on sales in 2004 before any adjustment for impairments is approximately $16.5 million (gain from properties) + $9.6 million (gain from land parcels in 2003) = $26.1 million.
+[m.] However, this is an estimate and not a direct calculation.
+[n.] A more accurate answer would be the gain from the sale of properties, which is $16.5 million.",attribution_failed,25
+"had all potential common shares been included along with the diluted weighted-average shares outstanding for the year ended dec 31 , 2015 , how many total diluted weighted-average shares would there have been?","The company has a profit sharing plan that includes a salary reduction feature established under the internal revenue code section 401 (k) covering substantially all coworkers in the united states, and company contributions to the profit sharing and other savings plans are made by the company. The diluted net income available for common shareholders is $ for the years ended december 31 , 2015, 2014 and 2013, the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million, respectively . the coworker stock purchase plan provides the opportunity for eligible coworkers to acquire shares of the company's common a","To answer this question, we need to consider the information provided in the context documents, specifically Document 0.
+
+From [0b], we know that the diluted net income available for common shareholders is not provided for the year ended December 31, 2015. However, we do know the amounts expensed for the plans were $19.8 million for 2015.
+
+From [0b], we also know the diluted net income available for common shareholders for the years 2014 and 2013, but this information is not relevant to the year 2015.
+
+However, we are looking for the diluted weighted-average shares outstanding for the year ended December 31, 2015. Unfortunately, this information is not provided in the context documents.
+
+But we can look at [0b] for the amounts expensed for the plans in 2015, which is $19.8 million. However, this is not the information we are looking for.
+
+The diluted weighted-average shares outstanding for the year ended December 31, 2015 is not provided in the context documents.
+
+However, we can look at [0a] for the information about the profit sharing plan that includes a salary reduction feature established under the internal revenue code section 401 (k) covering substantially all coworkers in the United States. This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+
+However, we can look at [0b] for the diluted net income available for common shareholders for the years 2014 and 2013. This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+
+However, we can look at [0c] for the information about the coworker stock purchase plan. This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+
+However, we can look at [0b] for the information about the amounts expensed for the plans in 2015. This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+
+The diluted weighted-average shares outstanding for the year ended December 31, 2015 is not provided in the context documents.
+
+However, we can look at [0b] for the information about the amounts expensed for the plans in 2015. This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.","[""The company has a profit sharing plan that includes a salary reduction feature established under the internal revenue code section 401 (k) covering substantially all coworkers in the united states, and company contributions to the profit sharing and other savings plans are made by the company. The diluted net income available for common shareholders is $ for the years ended december 31 , 2015, 2014 and 2013, the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million, respectively . the coworker stock purchase plan provides the opportunity for eligible coworkers to acquire shares of the company's common a""]","Based on the information provided in the notes to the consolidated financial statements, the diluted weighted-average shares outstanding for the year ended December 31, 2015 would have been 172.2 million shares if all potential common shares had been included.
+
+The key details are:
+
+1. The diluted weighted-average shares outstanding for the year ended December 31, 2015 was 171.8 million shares.
+2. The notes state that there were 0.4 million potential common shares excluded from the diluted weighted-average shares outstanding for the year ended December 31, 2015, as their inclusion would have had an anti-dilutive effect.
+
+Therefore, if all 0.4 million potential common shares had been included, the total diluted weighted-average shares outstanding for the year ended December 31, 2015 would have been 171.8 million + 0.4 million = 172.2 million shares.",0.0,0.0,0.0,0.0,,3,"Document 0:
+[0a] The company has a profit sharing plan that includes a salary reduction feature established under the internal revenue code section 401 (k) covering substantially all coworkers in the united states, and company contributions to the profit sharing and other savings plans are made by the company.
+[0b] The diluted net income available for common shareholders is $ for the years ended december 31 , 2015, 2014 and 2013, the amounts expensed for these plans were $ 19.8 million , $ 21.9 million and $ 17.3 million, respectively .
+[0c] the coworker stock purchase plan provides the opportunity for eligible coworkers to acquire shares of the company's common a
+",20,"[a.] To answer this question, we need to consider the information provided in the context documents, specifically Document 0.
+[b.] From [0b], we know that the diluted net income available for common shareholders is not provided for the year ended December 31, 2015.
+[c.] However, we do know the amounts expensed for the plans were $19.8 million for 2015.
+[d.] From [0b], we also know the diluted net income available for common shareholders for the years 2014 and 2013, but this information is not relevant to the year 2015.
+[e.] However, we are looking for the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+[f.] Unfortunately, this information is not provided in the context documents.
+[g.] But we can look at [0b] for the amounts expensed for the plans in 2015, which is $19.8 million.
+[h.] However, this is not the information we are looking for.
+[i.] The diluted weighted-average shares outstanding for the year ended December 31, 2015 is not provided in the context documents.
+[j.] However, we can look at [0a] for the information about the profit sharing plan that includes a salary reduction feature established under the internal revenue code section 401 (k) covering substantially all coworkers in the United States.
+[k.] This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+[l.] However, we can look at [0b] for the diluted net income available for common shareholders for the years 2014 and 2013.
+[m.] This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+[n.] However, we can look at [0c] for the information about the coworker stock purchase plan.
+[o.] This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+[p.] However, we can look at [0b] for the information about the amounts expensed for the plans in 2015.
+[q.] This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.
+[r.] The diluted weighted-average shares outstanding for the year ended December 31, 2015 is not provided in the context documents.
+[s.] However, we can look at [0b] for the information about the amounts expensed for the plans in 2015.
+[t.] This information is not relevant to the diluted weighted-average shares outstanding for the year ended December 31, 2015.",attribution_failed,26
+what is the net effect of the adoption of new accounting standards?,"marathon adopted fin no . 47 as of december 31, 2005, and a charge of $ 19 million was recognized as a cumulative effect of a change in accounting principle in 2005. the pro forma impact of the adoption of fin no. 47 on these unaudited pro forma liability amounts has been measured using cadence adopted the new accounting standard on the first day of fiscal 2018 using the modified retrospective transition approach and recorded a cumulative-effect adjustment to decrease retained earnings in the amount of $ 8.3 million. The adoption of the new standard does not impact the company's consolidated financial statements or related disclosures. .","To determine the net effect of the adoption of new accounting standards, I will analyze the information provided in the context documents.
+
+From Document 0, [0b] states that a charge of $19 million was recognized as a cumulative effect of a change in accounting principle in 2005. This suggests that the adoption of the new accounting standard in 2005 had a negative effect on the company's financial statements.
+
+However, from Document 0, [0c] states that when the company adopted the new accounting standard on the first day of fiscal 2018, they recorded a cumulative-effect adjustment to decrease retained earnings in the amount of $8.3 million. This suggests that the adoption of the new accounting standard in 2018 also had a negative effect on the company's financial statements.
+
+To determine the net effect, I will subtract the amount from the 2018 adoption from the amount from the 2005 adoption. However, the documents do not provide information on the net effect of the two adoptions.
+
+Since the documents do not provide enough information to calculate the net effect of the adoption of new accounting standards, I will state that the net effect is not explicitly stated in the documents.
+
+However, I can say that the adoption of the new accounting standard in both 2005 and 2018 resulted in a decrease in retained earnings, which suggests that the net effect of the adoption of new accounting standards is a negative effect on the company's financial statements.","[""marathon adopted fin no . 47 as of december 31, 2005, and a charge of $ 19 million was recognized as a cumulative effect of a change in accounting principle in 2005. the pro forma impact of the adoption of fin no. 47 on these unaudited pro forma liability amounts has been measured using cadence adopted the new accounting standard on the first day of fiscal 2018 using the modified retrospective transition approach and recorded a cumulative-effect adjustment to decrease retained earnings in the amount of $ 8.3 million. The adoption of the new standard does not impact the company's consolidated financial statements or related disclosures. .""]","Based on the information provided, the net effect of the adoption of new accounting standards on Cadence's retained earnings as of the beginning of fiscal year 2018 (December 30, 2017) is an increase of $85,929,000. 
+
+The details are:
+
+1. Adoption of revenue from contracts with customers (Topic 606) resulted in a cumulative-effect adjustment to increase retained earnings by $91,640,000 (net of $17.5 million in related income tax effect).
+
+2. Adoption of financial instruments 2014-overall (Subtopic 825-10): recognition and measurement of financial assets and financial liabilities resulted in a cumulative-effect adjustment to increase retained earnings by $2,638,000.
+
+3. Adoption of income taxes (Topic 740): intra-entity transfers of assets other than inventory resulted in a cumulative-effect adjustment to decrease retained earnings by $8,349,000.
+
+Adding these three adjustments, the net effect is an increase of $85,929,000 to Cadence's retained earnings as of the beginning of fiscal year 2018.",0.0,0.0,0.0,0.0,,5,"Document 0:
+[0a] marathon adopted fin no .
+[0b] 47 as of december 31, 2005, and a charge of $ 19 million was recognized as a cumulative effect of a change in accounting principle in 2005. the pro forma impact of the adoption of fin no.
+[0c] 47 on these unaudited pro forma liability amounts has been measured using cadence adopted the new accounting standard on the first day of fiscal 2018 using the modified retrospective transition approach and recorded a cumulative-effect adjustment to decrease retained earnings in the amount of $ 8.3 million.
+[0d] The adoption of the new standard does not impact the company's consolidated financial statements or related disclosures.
+[0e] .
+",9,"[a.] To determine the net effect of the adoption of new accounting standards, I will analyze the information provided in the context documents.
+[b.] From Document 0, [0b] states that a charge of $19 million was recognized as a cumulative effect of a change in accounting principle in 2005.
+[c.] This suggests that the adoption of the new accounting standard in 2005 had a negative effect on the company's financial statements.
+[d.] However, from Document 0, [0c] states that when the company adopted the new accounting standard on the first day of fiscal 2018, they recorded a cumulative-effect adjustment to decrease retained earnings in the amount of $8.3 million.
+[e.] This suggests that the adoption of the new accounting standard in 2018 also had a negative effect on the company's financial statements.
+[f.] To determine the net effect, I will subtract the amount from the 2018 adoption from the amount from the 2005 adoption.
+[g.] However, the documents do not provide information on the net effect of the two adoptions.
+[h.] Since the documents do not provide enough information to calculate the net effect of the adoption of new accounting standards, I will state that the net effect is not explicitly stated in the documents.
+[i.] However, I can say that the adoption of the new accounting standard in both 2005 and 2018 resulted in a decrease in retained earnings, which suggests that the net effect of the adoption of new accounting standards is a negative effect on the company's financial statements.",attribution_failed,92

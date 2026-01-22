@@ -1,0 +1,96 @@
+================================================================================
+               RAG EVALUATION PIPELINE - CONSOLIDATED REPORT
+================================================================================
+Generated: 2026-01-03 10:02:57
+Domain: techqa
+Configuration Category: customer_support
+================================================================================
+
+================================================================================
+  1. PIPELINE CONFIGURATION SUMMARY
+================================================================================
+
+Domain & Category:            
+  RAGBench Domain:             techqa
+  Configuration Category:      customer_support
+  Evaluation Samples:          100
+
+Chunking Strategy:             Hard Cut
+  Method:                      Sentence-based with token budget
+  Chunk Size:                  256 tokens
+  Overlap:                     50 tokens
+
+Retrieval Strategy:            Hybrid (Dense + Sparse)
+  Retriever K:                 50 candidates
+  Hybrid Alpha:                0.6 (60% dense, 40% sparse)
+  Final Context Docs:          5 documents
+
+Generation Strategy:          
+  Model (Groq API):            llama-3.1-8b-instant
+  Prompt Template:             long
+  Temperature:                 0.2
+  Max Tokens:                  512
+
+================================================================================
+  2. MODEL CONFIGURATION
+================================================================================
+
+Embedding Model:               BAAI/bge-base-en-v1.5
+Reranker Model:                BAAI/bge-reranker-base
+Generator (Groq):              llama-3.1-8b-instant
+Judge (Groq):                  llama-3.3-70b-versatile
+
+================================================================================
+  3. EVALUATION RESULTS
+================================================================================
+
+Total Samples Processed:       100
+Clean Samples:                 100
+Error Samples:                 0
+
+TRACe Metrics (Mean ± Std):   
+--------------------------------------------------------------------------------
+  Relevance                  0.3182 ± 0.3126
+  Utilization                0.1072 ± 0.1441
+  Completeness               0.2257 ± 0.3346
+  Adherence                  0.2600 ± 0.4408
+  Composite TRACe Score:     0.2278
+
+================================================================================
+  4. VALIDATION METRICS (Ground Truth Alignment)
+================================================================================
+
+RMSE Scores (Lower = Better):
+--------------------------------------------------------------------------------
+  Relevance:    ██████████████████████████████           0.3870
+  Utilization:  ████████████                             0.1531
+  Completeness: ████████████████████████████████████████████████████ 0.6581
+
+Binary Classification Metrics (Adherence):
+--------------------------------------------------------------------------------
+  F1-Score:     ████████████████████                     0.5000
+  AUC-ROC:      ████████████████████████                 0.6200
+
+================================================================================
+  5. PERFORMANCE INTERPRETATION
+================================================================================
+
+Best Performing:               Relevance (0.3182)
+Needs Improvement:             Utilization (0.1072)
+
+Overall Assessment:           
+  ✗ NEEDS WORK - Significant improvements needed (composite=0.2278)
+
+================================================================================
+  6. OUTPUT FILES GENERATED
+================================================================================
+
+  Results CSV:     /content/rag_cache_single_domain/results_techqa.csv
+  Intermediate:    /content/rag_cache_single_domain/intermediate_data/intermediate_techqa_100samples.csv
+  Original Sample: /content/rag_cache_single_domain/intermediate_data/original_ragbench_techqa_100samples.csv
+  This Report:     /content/rag_cache_single_domain/consolidated_report_techqa_100samples_20260103_100257.txt
+
+================================================================================
+                         END OF CONSOLIDATED REPORT
+================================================================================
+

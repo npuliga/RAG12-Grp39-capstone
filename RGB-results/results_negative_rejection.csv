@@ -1,0 +1,6 @@
+Model,Rejection Rate (%)
+llama-3.1-8b-instant,66.00
+openai/gpt-oss-20b,21.00
+qwen/qwen3-32b,4.00
+llama-3.3-70b-versatile,71.00
+openai/gpt-oss-120b,45.00

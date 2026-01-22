@@ -1,0 +1,97 @@
+================================================================================
+               RAG EVALUATION PIPELINE - CONSOLIDATED REPORT
+================================================================================
+Generated: 2025-12-29 17:33:51
+Domain: finqa
+Configuration Category: finance
+================================================================================
+
+================================================================================
+  1. PIPELINE CONFIGURATION SUMMARY
+================================================================================
+
+Domain & Category:            
+  RAGBench Domain:             finqa
+  Configuration Category:      finance
+  Evaluation Samples:          100
+
+Chunking Strategy:             Sliding Window
+  Method:                      Fixed-stride sliding window
+  Window Size:                 512 tokens
+  Stride:                      412 tokens
+  Overlap:                     100 tokens (~20%)
+
+Retrieval Strategy:            Hybrid (Dense + Sparse)
+  Retriever K:                 50 candidates
+  Hybrid Alpha:                0.6 (60% dense, 40% sparse)
+  Final Context Docs:          5 documents
+
+Generation Strategy:          
+  Model (Groq API):            llama-3.1-8b-instant
+  Prompt Template:             long_cot
+  Temperature:                 0.2
+  Max Tokens:                  512
+
+================================================================================
+  2. MODEL CONFIGURATION
+================================================================================
+
+Embedding Model:               BAAI/bge-m3
+Reranker Model:                BAAI/bge-reranker-v2-m3
+Generator (Groq):              llama-3.1-8b-instant
+Judge (Groq):                  llama-3.3-70b-versatile
+
+================================================================================
+  3. EVALUATION RESULTS
+================================================================================
+
+Total Samples Processed:       100
+Clean Samples:                 100
+Error Samples:                 0
+
+TRACe Metrics (Mean ± Std):   
+--------------------------------------------------------------------------------
+  Relevance                  0.2988 ± 0.3497
+  Utilization                0.7545 ± 0.4873
+  Completeness               0.4467 ± 0.4825
+  Adherence                  0.0000 ± 0.0000
+  Composite TRACe Score:     0.3750
+
+================================================================================
+  4. VALIDATION METRICS (Ground Truth Alignment)
+================================================================================
+
+RMSE Scores (Lower = Better):
+--------------------------------------------------------------------------------
+  Relevance:    █████████████████████████████████        0.4158
+  Utilization:  ██████████████████████████████████████████████████████████████████ 0.8363
+  Completeness: ████████████████████████████████████████████████████████ 0.7073
+
+Binary Classification Metrics (Adherence):
+--------------------------------------------------------------------------------
+  F1-Score:                                              0.0000
+  AUC-ROC:      N/A (insufficient variation)
+
+================================================================================
+  5. PERFORMANCE INTERPRETATION
+================================================================================
+
+Best Performing:               Utilization (0.7545)
+Needs Improvement:             Adherence (0.0000)
+
+Overall Assessment:           
+  ✗ NEEDS WORK - Significant improvements needed (composite=0.3750)
+
+================================================================================
+  6. OUTPUT FILES GENERATED
+================================================================================
+
+  Results CSV:     /content/rag_cache_single_domain/results_finqa.csv
+  Intermediate:    /content/rag_cache_single_domain/intermediate_data/intermediate_finqa_100samples.csv
+  Original Sample: /content/rag_cache_single_domain/intermediate_data/original_ragbench_finqa_100samples.csv
+  This Report:     /content/rag_cache_single_domain/consolidated_report_finqa_100samples_20251229_173351.txt
+
+================================================================================
+                         END OF CONSOLIDATED REPORT
+================================================================================
+

@@ -1,0 +1,96 @@
+================================================================================
+               RAG EVALUATION PIPELINE - CONSOLIDATED REPORT
+================================================================================
+Generated: 2025-12-28 18:25:16
+Domain: msmarco
+Configuration Category: general
+================================================================================
+
+================================================================================
+  1. PIPELINE CONFIGURATION SUMMARY
+================================================================================
+
+Domain & Category:            
+  RAGBench Domain:             msmarco
+  Configuration Category:      general
+  Evaluation Samples:          100
+
+Chunking Strategy:             Hard Cut
+  Method:                      Sentence-based with token budget
+  Chunk Size:                  256 tokens
+  Overlap:                     50 tokens
+
+Retrieval Strategy:            Hybrid (Dense + Sparse)
+  Retriever K:                 50 candidates
+  Hybrid Alpha:                0.8 (80% dense, 20% sparse)
+  Final Context Docs:          5 documents
+
+Generation Strategy:          
+  Model (Groq API):            llama-3.1-8b-instant
+  Prompt Template:             long
+  Temperature:                 0.2
+  Max Tokens:                  512
+
+================================================================================
+  2. MODEL CONFIGURATION
+================================================================================
+
+Embedding Model:               BAAI/bge-base-en-v1.5
+Reranker Model:                BAAI/bge-reranker-base
+Generator (Groq):              llama-3.1-8b-instant
+Judge (Groq):                  llama-3.3-70b-versatile
+
+================================================================================
+  3. EVALUATION RESULTS
+================================================================================
+
+Total Samples Processed:       100
+Clean Samples:                 100
+Error Samples:                 0
+
+TRACe Metrics (Mean ± Std):   
+--------------------------------------------------------------------------------
+  Relevance                  0.4811 ± 0.2851
+  Utilization                0.1755 ± 0.1481
+  Completeness               0.3300 ± 0.2904
+  Adherence                  0.5300 ± 0.5016
+  Composite TRACe Score:     0.3792
+
+================================================================================
+  4. VALIDATION METRICS (Ground Truth Alignment)
+================================================================================
+
+RMSE Scores (Lower = Better):
+--------------------------------------------------------------------------------
+  Relevance:    ███████████████████████████              0.3416
+  Utilization:  ██████████████                           0.1837
+  Completeness: ███████████████████████████████████      0.4491
+
+Binary Classification Metrics (Adherence):
+--------------------------------------------------------------------------------
+  F1-Score:     ███████████████████████████              0.6763
+  AUC-ROC:      ██████████████████████                   0.5590
+
+================================================================================
+  5. PERFORMANCE INTERPRETATION
+================================================================================
+
+Best Performing:               Adherence (0.5300)
+Needs Improvement:             Utilization (0.1755)
+
+Overall Assessment:           
+  ✗ NEEDS WORK - Significant improvements needed (composite=0.3792)
+
+================================================================================
+  6. OUTPUT FILES GENERATED
+================================================================================
+
+  Results CSV:     /content/rag_cache_single_domain/results_msmarco.csv
+  Intermediate:    /content/rag_cache_single_domain/intermediate_data/intermediate_msmarco_100samples.csv
+  Original Sample: /content/rag_cache_single_domain/intermediate_data/original_ragbench_msmarco_100samples.csv
+  This Report:     /content/rag_cache_single_domain/consolidated_report_msmarco_100samples_20251228_182516.txt
+
+================================================================================
+                         END OF CONSOLIDATED REPORT
+================================================================================
+

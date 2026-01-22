@@ -1,0 +1,2064 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+How to install Packaging utility? How to install Packaging utility? ,"RN1.5; RN1.5.1; RN1.5.2; RN1.5.3; RN1.6 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ You install IBM Packaging Utility on a Linux x86 64-bit computer. You cannot start Packaging Utility. The version of Packaging Utility that you are using requires 32-bit library support when you install with a 64-bit version of IBM Installation Manager. SYMPTOM
+Different symptoms occur depending on the version of Linux and shells that you use. * No feedback when you start Packaging Utility. You start Packaging Utility from a Terminal window running a shell, and change the directory to the installation location of the IBMPU executable. You execute IBMPU. The command returns without providing feedback: 
+$ cd /opt/IBM/PackgingUtility
+$ ./IBMPU
+$ 
+
+ * You receive the message: ""no such file or directory""
+
+$ ./IBMPU
+bash ./IBMPU no such file or directory
+$ 
+
+ *
+
+---
+
+PREREQUISITES
+Before you can install this fix pack, you must install IBM Installation Manager, Version 1.0.0.5; by default, it is automatically installed when you attempt to update or install packages by using an earlier version. For more information, refer to the version 1.0.0.5 readme file. URL LANGUAGE SIZE(Bytes) IBM Packaging Utility v1.0.0.5 Readme [http://download.boulder.ibm.com/ibmdl/pub/software/rationalsdp/v7/pu/1005/docs/readme/readme.html] English 26000 
+INSTALLATION INSTRUCTIONS
+To download and install the fix pack: 
+
+
+ 1. 2. Download the fix pack from the download URL below. 3. 
+ 4. Extract the compressed file in an appropriate directory. For example, choose to extract to C:\temp. 5. 
+ 6. Add the fix pack's repository location in IBM Installation Manager:
+     1.  
+     2. Start IBM Installation Manager. 3.  
+     4. On the Start page of Installation Manager, click File > Preferences, and then click Repositories. The Repositories page opens. 5. 6.
+
+---
+
+[http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] IBM z/OS Installation Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] 
+Back to top
+
+DOWNLOAD PACKAGE The following sections provide detailed information related to this release. Click the FC link below to obtain the release from Fix Central.
+
+---
+
+If Installation Manager is installed, you can use the Packaging Utility repository on www.ibm.com to install or update Packaging Utility without downloading files. If Installation Manager is not installed, you must download the Packaging Utility files. Installation Manager is included in the Packaging Utility download packages. The installer package for Packaging Utility is pu.offering.disk.platform_version.zip where platform indicates the operating system and version indicates the version of Packaging Utility. The installer package contains files for only one platform. Using this package, you can install Packaging Utility and Installation Manager by running the install command. You can also add this package as a repository in Installation Manager and use the package to update Packaging Utility. The fix pack package for Packaging Utility is pu.update_version.zip. The fix pack contains files for all supported platforms. You can add this fix pack as a repository to update Packaging Utility. You cannot install Packaging Utility or Installation Manager with this fix pack. Packaging Utility is available in 64-bit mode. Review information information about bit mode for installation or updates: Packaging Utility bit mode information [https://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_bit_mode.html].
+
+---
+
+[http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_wm.html] Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility in wizard mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/t_pu_update.html] Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands","Based on the provided context documents, here are the steps to install Packaging Utility:
+
+1. **Prerequisites**: Ensure that IBM Installation Manager, Version 1.0.0.5, is installed. If not, you can download and install it from the download URL provided in Document 1.
+2. **Download the Packaging Utility**: You can download the Packaging Utility from the download URL provided in Document 1 or use the Packaging Utility repository on www.ibm.com if Installation Manager is already installed (Document 3).
+3. **Extract the compressed file**: Extract the downloaded file to an appropriate directory (Document 1).
+4. **Add the repository location**: Add the fix pack's repository location in IBM Installation Manager (Document 1).
+5. **Install Packaging Utility**: You can install Packaging Utility by running the install command (Document 3) or by using the Packaging Utility repository on www.ibm.com (Document 3).
+
+Alternatively, you can also install Packaging Utility by using console mode or imcl commands, as described in Documents 2 and 4.
+
+Note that the steps may vary depending on the platform and version of Packaging Utility you are installing.","['RN1.5; RN1.5.1; RN1.5.2; RN1.5.3; RN1.6 TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n You install IBM Packaging Utility on a Linux x86 64-bit computer. You cannot start Packaging Utility. The version of Packaging Utility that you are using requires 32-bit library support when you install with a 64-bit version of IBM Installation Manager. SYMPTOM\nDifferent symptoms occur depending on the version of Linux and shells that you use. * No feedback when you start Packaging Utility. You start Packaging Utility from a Terminal window running a shell, and change the directory to the installation location of the IBMPU executable. You execute IBMPU. The command returns without providing feedback: \n$ cd /opt/IBM/PackgingUtility\n$ ./IBMPU\n$ \n\n * You receive the message: ""no such file or directory""\n\n$ ./IBMPU\nbash ./IBMPU no such file or directory\n$ \n\n *', ""PREREQUISITES\nBefore you can install this fix pack, you must install IBM Installation Manager, Version 1.0.0.5; by default, it is automatically installed when you attempt to update or install packages by using an earlier version. For more information, refer to the version 1.0.0.5 readme file. URL LANGUAGE SIZE(Bytes) IBM Packaging Utility v1.0.0.5 Readme [http://download.boulder.ibm.com/ibmdl/pub/software/rationalsdp/v7/pu/1005/docs/readme/readme.html] English 26000 \nINSTALLATION INSTRUCTIONS\nTo download and install the fix pack: \n\n\n 1. 2. Download the fix pack from the download URL below. 3. \n 4. Extract the compressed file in an appropriate directory. For example, choose to extract to C:\\temp. 5. \n 6. Add the fix pack's repository location in IBM Installation Manager:\n     1.  \n     2. Start IBM Installation Manager. 3.  \n     4. On the Start page of Installation Manager, click File > Preferences, and then click Repositories. The Repositories page opens. 5. 6."", '[http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] IBM z/OS Installation Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] \nBack to top\n\nDOWNLOAD PACKAGE The following sections provide detailed information related to this release. Click the FC link below to obtain the release from Fix Central.', 'If Installation Manager is installed, you can use the Packaging Utility repository on www.ibm.com to install or update Packaging Utility without downloading files. If Installation Manager is not installed, you must download the Packaging Utility files. Installation Manager is included in the Packaging Utility download packages. The installer package for Packaging Utility is pu.offering.disk.platform_version.zip where platform indicates the operating system and version indicates the version of Packaging Utility. The installer package contains files for only one platform. Using this package, you can install Packaging Utility and Installation Manager by running the install command. You can also add this package as a repository in Installation Manager and use the package to update Packaging Utility. The fix pack package for Packaging Utility is pu.update_version.zip. The fix pack contains files for all supported platforms. You can add this fix pack as a repository to update Packaging Utility. You cannot install Packaging Utility or Installation Manager with this fix pack. Packaging Utility is available in 64-bit mode. Review information information about bit mode for installation or updates: Packaging Utility bit mode information [https://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_bit_mode.html].', '[http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_wm.html] Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility in wizard mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/t_pu_update.html] Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands']","To install Packaging Utility, you can follow these steps:
+
+1. Download the fix pack from the provided download URL.
+2. Extract the compressed file in an appropriate directory, such as C:\temp.
+3. Add the fix pack's repository location in IBM Installation Manager by browsing to the extracted directory.
+4. Start IBM Installation Manager and go to File > Preferences > Repositories.
+5. Click on Add Repository and enter the file path to the extracted directory.
+6. Close the Preferences page.
+7. If IBM Packaging Utility is already installed, click on Update Packages on the Installation Manager start page and follow the wizard to update it.
+8. If IBM Packaging Utility is not installed, click on Install Packages on the Installation Manager start page and follow the wizard to install it.",0.0,0.0,0.0,0.0,,44,"Document 0:
+[0a] RN1.5; RN1.5.1; RN1.5.2; RN1.5.3; RN1.6 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ You install IBM Packaging Utility on a Linux x86 64-bit computer.
+[0b] You cannot start Packaging Utility.
+[0c] The version of Packaging Utility that you are using requires 32-bit library support when you install with a 64-bit version of IBM Installation Manager.
+[0d] SYMPTOM
+Different symptoms occur depending on the version of Linux and shells that you use.
+[0e] * No feedback when you start Packaging Utility.
+[0f] You start Packaging Utility from a Terminal window running a shell, and change the directory to the installation location of the IBMPU executable.
+[0g] You execute IBMPU.
+[0h] The command returns without providing feedback: 
+$ cd /opt/IBM/PackgingUtility
+$ ./IBMPU
+$ 
+
+ * You receive the message: ""no such file or directory""
+
+$ ./IBMPU
+bash ./IBMPU no such file or directory
+$ 
+
+ *
+
+Document 1:
+[1a] PREREQUISITES
+Before you can install this fix pack, you must install IBM Installation Manager, Version 1.0.0.5; by default, it is automatically installed when you attempt to update or install packages by using an earlier version.
+[1b] For more information, refer to the version 1.0.0.5 readme file.
+[1c] URL LANGUAGE SIZE(Bytes) IBM Packaging Utility v1.0.0.5 Readme [http://download.boulder.ibm.com/ibmdl/pub/software/rationalsdp/v7/pu/1005/docs/readme/readme.html] English 26000 
+INSTALLATION INSTRUCTIONS
+To download and install the fix pack: 
+
+
+ 1.
+[1d] 2.
+[1e] Download the fix pack from the download URL below.
+[1f] 3.
+[1g] 4.
+[1h] Extract the compressed file in an appropriate directory.
+[1i] For example, choose to extract to C:\temp.
+[1j] 5.
+[1k] 6.
+[1l] Add the fix pack's repository location in IBM Installation Manager:
+     1.
+[1m] 2.
+[1n] Start IBM Installation Manager.
+[1o] 3.
+[1p] 4.
+[1q] On the Start page of Installation Manager, click File > Preferences, and then click Repositories.
+[1r] The Repositories page opens.
+[1s] 5.
+[1t] 6.
+
+Document 2:
+[2a] [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] IBM z/OS Installation Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] 
+Back to top
+
+DOWNLOAD PACKAGE The following sections provide detailed information related to this release.
+[2b] Click the FC link below to obtain the release from Fix Central.
+
+Document 3:
+[3a] If Installation Manager is installed, you can use the Packaging Utility repository on www.ibm.com to install or update Packaging Utility without downloading files.
+[3b] If Installation Manager is not installed, you must download the Packaging Utility files.
+[3c] Installation Manager is included in the Packaging Utility download packages.
+[3d] The installer package for Packaging Utility is pu.offering.disk.platform_version.zip where platform indicates the operating system and version indicates the version of Packaging Utility.
+[3e] The installer package contains files for only one platform.
+[3f] Using this package, you can install Packaging Utility and Installation Manager by running the install command.
+[3g] You can also add this package as a repository in Installation Manager and use the package to update Packaging Utility.
+[3h] The fix pack package for Packaging Utility is pu.update_version.zip.
+[3i] The fix pack contains files for all supported platforms.
+[3j] You can add this fix pack as a repository to update Packaging Utility.
+[3k] You cannot install Packaging Utility or Installation Manager with this fix pack.
+[3l] Packaging Utility is available in 64-bit mode.
+[3m] Review information information about bit mode for installation or updates: Packaging Utility bit mode information [https://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_bit_mode.html].
+
+Document 4:
+[4a] [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_wm.html] Installing Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html] Installing or updating Packaging Utility by using imcl commands [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_install_imcl.html] Update Updating Packaging Utility in wizard mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/t_pu_update.html] Updating Packaging Utility by using console mode [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_update.html] Installing or updating Packaging Utility by using imcl commands
+",13,"[a.] Based on the provided context documents, here are the steps to install Packaging Utility:
+
+1.
+[b.] **Prerequisites**: Ensure that IBM Installation Manager, Version 1.0.0.5, is installed.
+[c.] If not, you can download and install it from the download URL provided in Document 1.
+[d.] 2.
+[e.] **Download the Packaging Utility**: You can download the Packaging Utility from the download URL provided in Document 1 or use the Packaging Utility repository on www.ibm.com if Installation Manager is already installed (Document 3).
+[f.] 3.
+[g.] **Extract the compressed file**: Extract the downloaded file to an appropriate directory (Document 1).
+[h.] 4.
+[i.] **Add the repository location**: Add the fix pack's repository location in IBM Installation Manager (Document 1).
+[j.] 5.
+[k.] **Install Packaging Utility**: You can install Packaging Utility by running the install command (Document 3) or by using the Packaging Utility repository on www.ibm.com (Document 3).
+[l.] Alternatively, you can also install Packaging Utility by using console mode or imcl commands, as described in Documents 2 and 4.
+[m.] Note that the steps may vary depending on the platform and version of Packaging Utility you are installing.",attribution_failed,6
+Which version of the WebSphere MQ Resource Adapter is shipped with  WebSphere Application Server? Which version of WebSphere MQ JCA resource adapter is shipped with WebSphere Application Server ? ,"[http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]
+[http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]
+Information about using the WebSphere MQ messaging provider for WebSphere Application Server Version 8.5 [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708_85.htm]
+
+Identifying which WebSphere MQ client is shipped with WebSphere Application Server [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21248089.htm]
+
+
+Using the resource adapter with WebSphere Application Server Version 6.1 The resource adapter must not be used with WebSphere Application Server Version 6.1. To access the resources of a WebSphere MQ queue manager from within WebSphere Application Server, use the WebSphere MQ messaging provider.
+
+---
+
+[http://www.ibm.com/support/docview.wss?uid=swg21248089]
+
+WebSphere Application Server Version 8.5 ships with the WebSphere MQ 7.1 Resource Adapter. - WAS 8.5.0.2 - WMQ 7.1.0.2 - This level includes APAR IV14093
+- WAS 8.5.0.1 - WMQ 7.1.0.1 
+- WAS 8.5.0.0 - WMQ 7.1.0.0
+
+WebSphere Application Server Version 8 ships with the WebSphere MQ 7.0 Resource Adapter.
+
+---
+
+ERROR DESCRIPTION
+ *  The IBM WebSphere MQ JCA Resource Adapter shipped with IBM
+   WebSphere Application Server Version 8.5.5 needs to be updated
+   to 7.1.0.7 + fix for WMQ-RA APAR IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559] described in the
+   following link:
+   http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559]
+   
+   
+    
+   
+   
+
+LOCAL FIX
+
+PROBLEM SUMMARY
+ *  ****************************************************************
+   * USERS AFFECTED:  All users of IBM WebSphere Application      *
+   *                  Server WebSphere MQ JCA Resource Adapter    *
+   ****************************************************************
+   * PROBLEM DESCRIPTION: The WebSphere MQ JCA Resource Adapter   *
+   *                      shipped within WebSphere Application    *
+   *                      Server requires updating. *
+   ****************************************************************
+   * RECOMMENDATION:
+
+---
+
+z/os SUBSCRIBE
+You can track all active APARs for this component. APAR STATUS
+ * CLOSED AS PROGRAM ERROR. ERROR DESCRIPTION
+ *  Update the IBM WebSphere MQ JCA Resource Adapter shipped with
+   IBM WebSphere Application Server Versions 7.0 and 8.0 to
+   WebSphere MQ fix pack 7.0.1.6
+   
+   
+    
+   
+   
+
+LOCAL FIX
+
+PROBLEM SUMMARY
+ *  ****************************************************************
+   * USERS AFFECTED:  All users of IBM WebSphere Application      *
+   *                  Server                                      *
+   ****************************************************************
+   * PROBLEM DESCRIPTION: New maintenance is available for the    *
+   *                      IBM WebSphere MQ JCA Resource Adapter. *
+   ****************************************************************
+   * RECOMMENDATION: *
+   ****************************************************************
+   New maintenance is available for the IBM WebSphere MQ JCA
+   Resource Adapter shipped with the product. PROBLEM CONCLUSION
+ * The fix updates the version of the IBM WebSphere MQ JCA
+   Resource Adapter shipped with the product to the latest
+   available release, 7.0.1.6.
+
+---
+
+*
+   ****************************************************************
+   The WebSphere MQ JCA Resource Adapter shipped within WebSphere
+   Application Server is used by all applications connecting to
+   WebSphere MQ from within the application server. WebSphere Application Server now ships a new version of
+   WebSphere MQ fix pack 7.1.0.7 that also includes WMQ RA APAR
+   IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559]. PROBLEM CONCLUSION
+ *  The fix for this APAR updates the WebSphere MQ JCA resource
+   adapter shipped with WebSphere Application Server.","Based on the provided context documents, here are the answers to your question:
+
+1. The version of the WebSphere MQ Resource Adapter shipped with WebSphere Application Server:
+- For WebSphere Application Server Version 8, the WebSphere MQ 7.0 Resource Adapter is shipped.
+- For WebSphere Application Server Version 8.5, the WebSphere MQ 7.1 Resource Adapter is shipped.
+
+2. The version of the WebSphere MQ JCA resource adapter shipped with WebSphere Application Server:
+- For WebSphere Application Server Version 7.0 and 8.0, the WebSphere MQ JCA Resource Adapter needs to be updated to 7.0.1.6.
+- For WebSphere Application Server Version 8.5.0, the WebSphere MQ JCA Resource Adapter is shipped with version 7.1.0.0.
+- For WebSphere Application Server Version 8.5.5, the WebSphere MQ JCA Resource Adapter needs to be updated to 7.1.0.7.","['[http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]\n[http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]\nInformation about using the WebSphere MQ messaging provider for WebSphere Application Server Version 8.5 [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708_85.htm]\n\nIdentifying which WebSphere MQ client is shipped with WebSphere Application Server [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21248089.htm]\n\n\nUsing the resource adapter with WebSphere Application Server Version 6.1 The resource adapter must not be used with WebSphere Application Server Version 6.1. To access the resources of a WebSphere MQ queue manager from within WebSphere Application Server, use the WebSphere MQ messaging provider.', '[http://www.ibm.com/support/docview.wss?uid=swg21248089]\n\nWebSphere Application Server Version 8.5 ships with the WebSphere MQ 7.1 Resource Adapter. - WAS 8.5.0.2 - WMQ 7.1.0.2 - This level includes APAR IV14093\n- WAS 8.5.0.1 - WMQ 7.1.0.1 \n- WAS 8.5.0.0 - WMQ 7.1.0.0\n\nWebSphere Application Server Version 8 ships with the WebSphere MQ 7.0 Resource Adapter.', 'ERROR DESCRIPTION\n *  The IBM WebSphere MQ JCA Resource Adapter shipped with IBM\n   WebSphere Application Server Version 8.5.5 needs to be updated\n   to 7.1.0.7 + fix for WMQ-RA APAR IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559] described in the\n   following link:\n   http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559]\n   \n   \n    \n   \n   \n\nLOCAL FIX\n\nPROBLEM SUMMARY\n *  ****************************************************************\n   * USERS AFFECTED:  All users of IBM WebSphere Application      *\n   *                  Server WebSphere MQ JCA Resource Adapter    *\n   ****************************************************************\n   * PROBLEM DESCRIPTION: The WebSphere MQ JCA Resource Adapter   *\n   *                      shipped within WebSphere Application    *\n   *                      Server requires updating. *\n   ****************************************************************\n   * RECOMMENDATION:', 'z/os SUBSCRIBE\nYou can track all active APARs for this component. APAR STATUS\n * CLOSED AS PROGRAM ERROR. ERROR DESCRIPTION\n *  Update the IBM WebSphere MQ JCA Resource Adapter shipped with\n   IBM WebSphere Application Server Versions 7.0 and 8.0 to\n   WebSphere MQ fix pack 7.0.1.6\n   \n   \n    \n   \n   \n\nLOCAL FIX\n\nPROBLEM SUMMARY\n *  ****************************************************************\n   * USERS AFFECTED:  All users of IBM WebSphere Application      *\n   *                  Server                                      *\n   ****************************************************************\n   * PROBLEM DESCRIPTION: New maintenance is available for the    *\n   *                      IBM WebSphere MQ JCA Resource Adapter. *\n   ****************************************************************\n   * RECOMMENDATION: *\n   ****************************************************************\n   New maintenance is available for the IBM WebSphere MQ JCA\n   Resource Adapter shipped with the product. PROBLEM CONCLUSION\n * The fix updates the version of the IBM WebSphere MQ JCA\n   Resource Adapter shipped with the product to the latest\n   available release, 7.0.1.6.', '*\n   ****************************************************************\n   The WebSphere MQ JCA Resource Adapter shipped within WebSphere\n   Application Server is used by all applications connecting to\n   WebSphere MQ from within the application server. WebSphere Application Server now ships a new version of\n   WebSphere MQ fix pack 7.1.0.7 that also includes WMQ RA APAR\n   IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559]. PROBLEM CONCLUSION\n *  The fix for this APAR updates the WebSphere MQ JCA resource\n   adapter shipped with WebSphere Application Server.']","WebSphere Application Server Version 7 ships with the WebSphere MQ 7.0 Resource Adapter.
+- WAS 7.0.0.27 - WMQ 7.0.1.9
+
+WebSphere Application Server Version 8 ships with the WebSphere MQ 7.0 Resource Adapter.
+- WAS 8.0.0.5 - WMQ 7.0.1.9
+
+WebSphere Application Server Version 8.5 ships with the WebSphere MQ 7.1 Resource Adapter.
+- WAS 8.5.0.2 - WMQ 7.1.0.2",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]
+[http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708.htm]
+Information about using the WebSphere MQ messaging provider for WebSphere Application Server Version 8.5 [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21498708_85.htm]
+
+Identifying which WebSphere MQ client is shipped with WebSphere Application Server [http://publib.boulder.ibm.com/infocenter/prodconn/v1r0m0/topic/com.ibm.scenarios.wmqwasusing.doc/topics/swg21248089.htm]
+
+
+Using the resource adapter with WebSphere Application Server Version 6.1 The resource adapter must not be used with WebSphere Application Server Version 6.1.
+[0b] To access the resources of a WebSphere MQ queue manager from within WebSphere Application Server, use the WebSphere MQ messaging provider.
+
+Document 1:
+[1a] [http://www.ibm.com/support/docview.wss?uid=swg21248089]
+
+WebSphere Application Server Version 8.5 ships with the WebSphere MQ 7.1 Resource Adapter.
+[1b] - WAS 8.5.0.2 - WMQ 7.1.0.2 - This level includes APAR IV14093
+- WAS 8.5.0.1 - WMQ 7.1.0.1 
+- WAS 8.5.0.0 - WMQ 7.1.0.0
+
+WebSphere Application Server Version 8 ships with the WebSphere MQ 7.0 Resource Adapter.
+
+Document 2:
+[2a] ERROR DESCRIPTION
+ *  The IBM WebSphere MQ JCA Resource Adapter shipped with IBM
+   WebSphere Application Server Version 8.5.5 needs to be updated
+   to 7.1.0.7 + fix for WMQ-RA APAR IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559] described in the
+   following link:
+   http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559]
+   
+   
+    
+   
+   
+
+LOCAL FIX
+
+PROBLEM SUMMARY
+ *  ****************************************************************
+   * USERS AFFECTED:  All users of IBM WebSphere Application      *
+   *                  Server WebSphere MQ JCA Resource Adapter    *
+   ****************************************************************
+   * PROBLEM DESCRIPTION: The WebSphere MQ JCA Resource Adapter   *
+   *                      shipped within WebSphere Application    *
+   *                      Server requires updating.
+[2b] *
+   ****************************************************************
+   * RECOMMENDATION:
+
+Document 3:
+[3a] z/os SUBSCRIBE
+You can track all active APARs for this component.
+[3b] APAR STATUS
+ * CLOSED AS PROGRAM ERROR.
+[3c] ERROR DESCRIPTION
+ *  Update the IBM WebSphere MQ JCA Resource Adapter shipped with
+   IBM WebSphere Application Server Versions 7.0 and 8.0 to
+   WebSphere MQ fix pack 7.0.1.6
+   
+   
+    
+   
+   
+
+LOCAL FIX
+
+PROBLEM SUMMARY
+ *  ****************************************************************
+   * USERS AFFECTED:  All users of IBM WebSphere Application      *
+   *                  Server                                      *
+   ****************************************************************
+   * PROBLEM DESCRIPTION: New maintenance is available for the    *
+   *                      IBM WebSphere MQ JCA Resource Adapter.
+[3d] *
+   ****************************************************************
+   * RECOMMENDATION: *
+   ****************************************************************
+   New maintenance is available for the IBM WebSphere MQ JCA
+   Resource Adapter shipped with the product.
+[3e] PROBLEM CONCLUSION
+ * The fix updates the version of the IBM WebSphere MQ JCA
+   Resource Adapter shipped with the product to the latest
+   available release, 7.0.1.6.
+
+Document 4:
+[4a] *
+   ****************************************************************
+   The WebSphere MQ JCA Resource Adapter shipped within WebSphere
+   Application Server is used by all applications connecting to
+   WebSphere MQ from within the application server.
+[4b] WebSphere Application Server now ships a new version of
+   WebSphere MQ fix pack 7.1.0.7 that also includes WMQ RA APAR
+   IT15559 [http://www-01.ibm.com/support/docview.wss?uid=swg1IT15559].
+[4c] PROBLEM CONCLUSION
+ *  The fix for this APAR updates the WebSphere MQ JCA resource
+   adapter shipped with WebSphere Application Server.
+",7,"[a.] Based on the provided context documents, here are the answers to your question:
+
+1.
+[b.] The version of the WebSphere MQ Resource Adapter shipped with WebSphere Application Server:
+- For WebSphere Application Server Version 8, the WebSphere MQ 7.0 Resource Adapter is shipped.
+[c.] - For WebSphere Application Server Version 8.5, the WebSphere MQ 7.1 Resource Adapter is shipped.
+[d.] 2.
+[e.] The version of the WebSphere MQ JCA resource adapter shipped with WebSphere Application Server:
+- For WebSphere Application Server Version 7.0 and 8.0, the WebSphere MQ JCA Resource Adapter needs to be updated to 7.0.1.6.
+[f.] - For WebSphere Application Server Version 8.5.0, the WebSphere MQ JCA Resource Adapter is shipped with version 7.1.0.0.
+[g.] - For WebSphere Application Server Version 8.5.5, the WebSphere MQ JCA Resource Adapter needs to be updated to 7.1.0.7.",attribution_failed,25
+"StaleConnectionException errors with BPM databases There is much published documentation about stale connections to databases on the web, and yet stale connections continue to be a very common problem, at least with BPM databases. The condition can manifest itself in different ways. The most common experience of a stale connection is from error messages in the log or FFDCs that contain ""StaleConnectionException"".","Error code = -4498
+   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55
+   ] Message    = [jcc][t4][2027][11212][3.61.75] A connection
+   failed but has been re-established. The host name or IP address
+   is ""HOST1"" and the service name or port number is 5,036. Special registers may or may not be re-attempted (Reason code =
+   2). ERRORCODE=-4498, SQLSTATE=08506
+   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55
+   ] Stack trace follows
+   com.ibm.db2.jcc.am.ClientRerouteException: [jcc][t4][2027][11212][3.61.75] A connection failed but has been
+   re-established. The host name or IP address is ""HOST1"" and the
+   service name or port number is 5,036. Special registers may or may not be re-attempted (Reason code =
+   2).
+
+---
+
+An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail. The network connection of a data source may become invalid for a number of reasons, one typical example is that a firewall between the Application Server and the Database has a policy to discard network connections that remain idle for some time. ENVIRONMENT
+The exception com.ibm.websphere.ce.cm. StaleConnectionException is specific to WebSphere Application Server environments. But a similar issue can be experienced with Weblogic, see: Rule Execution Server on WebLogic unable to load ruleset after period of inactivity [http://www-01.ibm.com/support/docview.wss?uid=swg21615801]
+
+
+
+RESOLVING THE PROBLEM
+Configure the WebSphere Application Server data source connection pool
+
+---
+
+[http://publib.boulder.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=/com.ibm.websphere.nd.multiplatform.doc/info/ae/ae/udat_conpoolset.html] so as to eliminate occurrences of StaleConnectionException : 
+
+ * Set the Minimum connections to 0 to avoid situations where a connection is kept in the pool to meet the minimum requirement, even though it may have been idle for longer than Unused timeout 
+ * Set the values for Unused timeout and Reap timeout so that the sum does not exceed any network level idle connection timeout
+
+
+The document Troubleshooting stale connection problems [http://www-01.ibm.com/support/docview.wss?uid=swg21247168#SCETroubleshooting] provides further information.
+
+---
+
+TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ JRules and ODM modules such as Rule Execution Server (RES) and Rule Team Server (RTS) / Decision Center (DC) may fail to access their data source with the following type of exception present in the log:
+
+com.ibm.websphere.ce.cm. StaleConnectionException: Io exception: Connection timed out 
+
+SYMPTOM
+The problem may occur when a JRules or ODM module accesses its data source after a period of database access inactivity. For example: 
+
+ * The first user accessing a RTS / DC server that remained idle overnight experiences a failure upon logging and the server log shows an com.ibm.websphere.ce.cm. StaleConnectionException occurred at that time. * After a RES server has been processing execution requests normally for some time, an attempt to deploy a ruleset update fails and the server log shows an com.ibm.websphere.ce.cm. StaleConnectionException occurred upon an attempt to invalidate a ruleset or to retrieve its definition. CAUSE
+The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.
+
+---
+
+Stale Connection Exception; StaleConnectionException; Websphere JCC driver -4499 db2/z zOS; 0x2413; 0x2408 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ 
+Websphere Application aborts after calling z/OS stored procedure because of stale connection exceptions. SYMPTOM
+StaleConnectionException may be seen after upgrade JCC driver. Websphere log file: 
+
+ SystemOut.log:[10/6/10 17:29:01:089 MST] 0000005e ConnectionEve A 
+J2CA0056I: The Connection Manager received a fatal connection error 
+from the Resource Adapter for resource jdbc/db2xa/ear/PUX1Q/DB_MIND. The exception which was received is com.ibm.websphere.ce.cm. StaleConnectionException: [jcc][t4][2028][11149][3.58.136] Actual code 
+point, 0x2413 does not match expected code point, 0x2408. ERRORCODE=- 
+4499, SQLSTATE=null:com.ibm.db2.jcc.am.qo:","The documents provide information on StaleConnectionException errors, which are related to database connections becoming invalid due to inactivity. This issue can occur in various environments, including WebSphere Application Server and Weblogic.
+
+The documents suggest that StaleConnectionException errors can be caused by a network connection becoming invalid due to a firewall policy or other network issues. They also mention that the problem can occur when a JRules or ODM module accesses its data source after a period of database access inactivity.
+
+To resolve the problem, the documents recommend configuring the WebSphere Application Server data source connection pool to eliminate occurrences of StaleConnectionException. This can be done by setting the Minimum connections to 0, and adjusting the values for Unused timeout and Reap timeout to ensure that the sum does not exceed any network level idle connection timeout.
+
+Additionally, the documents provide further information on troubleshooting stale connection problems, including a technical note that provides more details on the issue and possible solutions.
+
+In the context of BPM databases, the documents suggest that StaleConnectionException errors can manifest themselves in different ways, including error messages in the log or FFDCs that contain ""StaleConnectionException"".","['Error code = -4498\n   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55\n   ] Message    = [jcc][t4][2027][11212][3.61.75] A connection\n   failed but has been re-established. The host name or IP address\n   is ""HOST1"" and the service name or port number is 5,036. Special registers may or may not be re-attempted (Reason code =\n   2). ERRORCODE=-4498, SQLSTATE=08506\n   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55\n   ] Stack trace follows\n   com.ibm.db2.jcc.am.ClientRerouteException: [jcc][t4][2027][11212][3.61.75] A connection failed but has been\n   re-established. The host name or IP address is ""HOST1"" and the\n   service name or port number is 5,036. Special registers may or may not be re-attempted (Reason code =\n   2).', 'An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail. The network connection of a data source may become invalid for a number of reasons, one typical example is that a firewall between the Application Server and the Database has a policy to discard network connections that remain idle for some time. ENVIRONMENT\nThe exception com.ibm.websphere.ce.cm. StaleConnectionException is specific to WebSphere Application Server environments. But a similar issue can be experienced with Weblogic, see: Rule Execution Server on WebLogic unable to load ruleset after period of inactivity [http://www-01.ibm.com/support/docview.wss?uid=swg21615801]\n\n\n\nRESOLVING THE PROBLEM\nConfigure the WebSphere Application Server data source connection pool', '[http://publib.boulder.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=/com.ibm.websphere.nd.multiplatform.doc/info/ae/ae/udat_conpoolset.html] so as to eliminate occurrences of StaleConnectionException : \n\n * Set the Minimum connections to 0 to avoid situations where a connection is kept in the pool to meet the minimum requirement, even though it may have been idle for longer than Unused timeout \n * Set the values for Unused timeout and Reap timeout so that the sum does not exceed any network level idle connection timeout\n\n\nThe document Troubleshooting stale connection problems [http://www-01.ibm.com/support/docview.wss?uid=swg21247168#SCETroubleshooting] provides further information.', 'TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n JRules and ODM modules such as Rule Execution Server (RES) and Rule Team Server (RTS) / Decision Center (DC) may fail to access their data source with the following type of exception present in the log:\n\ncom.ibm.websphere.ce.cm. StaleConnectionException: Io exception: Connection timed out \n\nSYMPTOM\nThe problem may occur when a JRules or ODM module accesses its data source after a period of database access inactivity. For example: \n\n * The first user accessing a RTS / DC server that remained idle overnight experiences a failure upon logging and the server log shows an com.ibm.websphere.ce.cm. StaleConnectionException occurred at that time. * After a RES server has been processing execution requests normally for some time, an attempt to deploy a ruleset update fails and the server log shows an com.ibm.websphere.ce.cm. StaleConnectionException occurred upon an attempt to invalidate a ruleset or to retrieve its definition. CAUSE\nThe underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.', 'Stale Connection Exception; StaleConnectionException; Websphere JCC driver -4499 db2/z zOS; 0x2413; 0x2408 TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n \nWebsphere Application aborts after calling z/OS stored procedure because of stale connection exceptions. SYMPTOM\nStaleConnectionException may be seen after upgrade JCC driver. Websphere log file: \n\n SystemOut.log:[10/6/10 17:29:01:089 MST] 0000005e ConnectionEve A \nJ2CA0056I: The Connection Manager received a fatal connection error \nfrom the Resource Adapter for resource jdbc/db2xa/ear/PUX1Q/DB_MIND. The exception which was received is com.ibm.websphere.ce.cm. StaleConnectionException: [jcc][t4][2028][11149][3.58.136] Actual code \npoint, 0x2413 does not match expected code point, 0x2408. ERRORCODE=- \n4499, SQLSTATE=null:com.ibm.db2.jcc.am.qo:']","Based on the provided context, here are the key points regarding the StaleConnectionException errors with BPM databases:
+
+1. Stale connections to databases are a common problem, especially with BPM (Business Process Management) databases. This issue persists despite the availability of much published documentation about stale connections.
+
+2. The StaleConnectionException can manifest in different ways, but the most common symptom is the presence of such error messages in the application logs or FFDCs (First Failure Data Capture).
+
+3. The root cause of the StaleConnectionException is often related to the database connection management within the BPM application. When a database connection becomes stale or unusable, the application tries to use it, leading to the StaleConnectionException.
+
+4. Possible reasons for the stale connections include:
+   - Inactivity timeout on the database side causing the connection to become stale
+   - Issues with the BPM application's connection pooling or connection management logic
+   - Conflicts between the BPM application and other applications/services accessing the same database
+
+5. To resolve the StaleConnectionException issue, the following steps can be taken:
+   - Ensure that the BPM application is using the latest version of the database driver and that it is compatible with the database version.
+   - Review the BPM application's database connection pool settings and tune them as needed to prevent connections from becoming stale.
+   - Implement connection validation and connection refresh mechanisms within the BPM application to proactively check and renew database connections.
+   - Coordinate with the database team to ensure that the database's connection timeout settings are appropriate for the BPM application's needs.
+   - Analyze the application logs and FFDCs to identify any patterns or specific scenarios that may be leading to the StaleConnectionException.
+
+6. Continuous monitoring, troubleshooting, and fine-tuning of the BPM application's database connection management are often required to effectively address the StaleConnectionException issues.
+
+In summary, the StaleConnectionException is a common problem with BPM databases, and a multi-faceted approach involving the BPM application, database, and connection management is often necessary to resolve it.",0.0,0.0,0.0,0.0,,25,"Document 0:
+[0a] Error code = -4498
+   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55
+   ] Message    = [jcc][t4][2027][11212][3.61.75] A connection
+   failed but has been re-established.
+[0b] The host name or IP address
+   is ""HOST1"" and the service name or port number is 5,036.
+[0c] Special registers may or may not be re-attempted (Reason code =
+   2).
+[0d] ERRORCODE=-4498, SQLSTATE=08506
+   [jcc][Thread:Application_Thread[impl:3]_1][SQLException@74205d55
+   ] Stack trace follows
+   com.ibm.db2.jcc.am.ClientRerouteException: [jcc][t4][2027][11212][3.61.75] A connection failed but has been
+   re-established.
+[0e] The host name or IP address is ""HOST1"" and the
+   service name or port number is 5,036.
+[0f] Special registers may or may not be re-attempted (Reason code =
+   2).
+
+Document 1:
+[1a] An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail.
+[1b] The network connection of a data source may become invalid for a number of reasons, one typical example is that a firewall between the Application Server and the Database has a policy to discard network connections that remain idle for some time.
+[1c] ENVIRONMENT
+The exception com.ibm.websphere.ce.cm.
+[1d] StaleConnectionException is specific to WebSphere Application Server environments.
+[1e] But a similar issue can be experienced with Weblogic, see: Rule Execution Server on WebLogic unable to load ruleset after period of inactivity [http://www-01.ibm.com/support/docview.wss?uid=swg21615801]
+
+
+
+RESOLVING THE PROBLEM
+Configure the WebSphere Application Server data source connection pool
+
+Document 2:
+[2a] [http://publib.boulder.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=/com.ibm.websphere.nd.multiplatform.doc/info/ae/ae/udat_conpoolset.html] so as to eliminate occurrences of StaleConnectionException : 
+
+ * Set the Minimum connections to 0 to avoid situations where a connection is kept in the pool to meet the minimum requirement, even though it may have been idle for longer than Unused timeout 
+ * Set the values for Unused timeout and Reap timeout so that the sum does not exceed any network level idle connection timeout
+
+
+The document Troubleshooting stale connection problems [http://www-01.ibm.com/support/docview.wss?uid=swg21247168#SCETroubleshooting] provides further information.
+
+Document 3:
+[3a] TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ JRules and ODM modules such as Rule Execution Server (RES) and Rule Team Server (RTS) / Decision Center (DC) may fail to access their data source with the following type of exception present in the log:
+
+com.ibm.websphere.ce.cm.
+[3b] StaleConnectionException: Io exception: Connection timed out 
+
+SYMPTOM
+The problem may occur when a JRules or ODM module accesses its data source after a period of database access inactivity.
+[3c] For example: 
+
+ * The first user accessing a RTS / DC server that remained idle overnight experiences a failure upon logging and the server log shows an com.ibm.websphere.ce.cm.
+[3d] StaleConnectionException occurred at that time.
+[3e] * After a RES server has been processing execution requests normally for some time, an attempt to deploy a ruleset update fails and the server log shows an com.ibm.websphere.ce.cm.
+[3f] StaleConnectionException occurred upon an attempt to invalidate a ruleset or to retrieve its definition.
+[3g] CAUSE
+The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.
+
+Document 4:
+[4a] Stale Connection Exception; StaleConnectionException; Websphere JCC driver -4499 db2/z zOS; 0x2413; 0x2408 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ 
+Websphere Application aborts after calling z/OS stored procedure because of stale connection exceptions.
+[4b] SYMPTOM
+StaleConnectionException may be seen after upgrade JCC driver.
+[4c] Websphere log file: 
+
+ SystemOut.log:[10/6/10 17:29:01:089 MST] 0000005e ConnectionEve A 
+J2CA0056I: The Connection Manager received a fatal connection error 
+from the Resource Adapter for resource jdbc/db2xa/ear/PUX1Q/DB_MIND.
+[4d] The exception which was received is com.ibm.websphere.ce.cm.
+[4e] StaleConnectionException: [jcc][t4][2028][11149][3.58.136] Actual code 
+point, 0x2413 does not match expected code point, 0x2408.
+[4f] ERRORCODE=- 
+4499, SQLSTATE=null:com.ibm.db2.jcc.am.qo:
+",8,"[a.] The documents provide information on StaleConnectionException errors, which are related to database connections becoming invalid due to inactivity.
+[b.] This issue can occur in various environments, including WebSphere Application Server and Weblogic.
+[c.] The documents suggest that StaleConnectionException errors can be caused by a network connection becoming invalid due to a firewall policy or other network issues.
+[d.] They also mention that the problem can occur when a JRules or ODM module accesses its data source after a period of database access inactivity.
+[e.] To resolve the problem, the documents recommend configuring the WebSphere Application Server data source connection pool to eliminate occurrences of StaleConnectionException.
+[f.] This can be done by setting the Minimum connections to 0, and adjusting the values for Unused timeout and Reap timeout to ensure that the sum does not exceed any network level idle connection timeout.
+[g.] Additionally, the documents provide further information on troubleshooting stale connection problems, including a technical note that provides more details on the issue and possible solutions.
+[h.] In the context of BPM databases, the documents suggest that StaleConnectionException errors can manifest themselves in different ways, including error messages in the log or FFDCs that contain ""StaleConnectionException"".",attribution_failed,26
+Where I can get ITNM 4.2.0.1 GA version download details with Part number?. How to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 (GA) using the Passport Advantage Web site?. ,"Download all of the parts that you need, both required and optional. The parts are listed by operating system in the tabs below. 2. Unpack each of the parts into a single temporary directory on your system. If you want Network Manager to install IBM Tivoli Netcool/OMNIbus, do not rename the Tivoli Netcool/OMNIbus package. 3. Follow the instructions in the Quick Start Guide to install the product. To see the part numbers for your platform, click the appropriate link below. [http://www.ibm.com/i/c.gif] [http://www.ibm.com/i/c.gif] AIX [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028958] [http://www.ibm.com/i/c.gif] Linux [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028957] [http://www.ibm.com/i/c.gif] Linux zSeries [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028956] 3 [http://www.ibm.com/i/c.gif] Solaris
+
+---
+
+Planning for installation [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/pln_planninginst.html] English 1 
+INSTALLATION INSTRUCTIONS
+To install the product, follow the instructions in the IBM Tivoli Network Manager IP Edition V4.2 Quick Start Guide. The Quick Start Guide is in multiple languages. URL LANGUAGE SIZE(Bytes) Quick Start Guide [https://www-01.ibm.com/support/docview.wss?uid=swg27048605] English 1 
+DOWNLOAD PACKAGE
+Download IBM Tivoli Network Manager IP Edition V4.2.0.1 from the Passport Advantage Online Web site. Download RELEASE DATE LANGUAGE SIZE(Bytes) Download Options Download Network Manager 4.2.0.1 for AIX and Linux 22 Sep 2016 English 1 HTTPS [https://www-01.ibm.com/software/how-to-buy/passportadvantage/pao_customers.htm] 
+TECHNICAL SUPPORT
+ 
+
+ You can access IBM Tivoli Product support at https://www.ibm.com/software/sysmgmt/products/support/IBMTivoliNetworkManagerIPEdition.html
+
+---
+
+More information
+The IBM Tivoli Network Manager IP Edition V4.2 library of publications are available from IBM Knowledge Center at https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html]
+
+Downloading and installing the product
+
+ 1. Download all of the parts that you need, both required and optional. The parts are listed in the sections below. 2. Unpack each of the parts into a single temporary directory on your system. 3. Follow the instructions in the Installing [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/ins_installing.html] section of the IBM Knowledge Center to install the product.
+
+---
+
+Navigate your browser to the Find Downloads and Media [http://www.ibm.com/software/howtobuy/passportadvantage/paocustomer/sdma/SDMA?PO=DOWNLOAD_FIND_BY_PART_NUMBER] page on the IBM Passport Advantage Online website. You must log on to continue. 2. Select the Find by part number search option under Download finder options. 3. Search for each downloadable image by part number (parts are listed and described by operating system in the tabbed section of this document). 4. Download all of the parts that you need. 5. Unpack each of the parts into a single temporary directory on your system. If you want to install Tivoli Netcool/OMNIbus as part of the Network Manager installation process, you must download the Tivoli Netcool/OMNIbus installation package to a specific location and point the Network Manager installer to that location. Do not extract or rename the Tivoli Netcool/OMNIbus installation package. 6. Open the Quick Start image and follow the instructions in the Quick Start Guide to install the base product.
+
+---
+
+DOWNLOADABLE FILES
+
+ABSTRACT
+ This document describes how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 using the Passport Advantage Web site. DOWNLOAD DESCRIPTION
+
+
+IBM® Tivoli® Network Manager IP Edition discovers networks, including layer 1 optical networks, and layer 2 and 3 IP networks. Network Manager also discovers mobile networks (including LTE). In addition, Network Manager integrates network topology information with alert data from IBM Tivoli Netcool/OMNIbus so that operators can visualize and understand the layout of complex networks, and diagnose and solve network problems in real time. After logging into IBM's Passport Advantage Online Web site at https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm], click Software download & media access, then click Download finder, then select Find by product description and type in Tivoli Network Manager. Expand the Tivoli Software eAssembly, and select the images you wish to download from that list. All Tivoli Network Manager IP Edition download images are described below.","Based on the provided context documents, I can answer your question.
+
+You can get the ITNM 4.2.0.1 GA version download details with Part number from the following locations:
+
+1. Document 1: [1d] Download RELEASE DATE LANGUAGE SIZE(Bytes) Download Options Download Network Manager 4.2.0.1 for AIX and Linux 22 Sep 2016 English 1 HTTPS [https://www-01.ibm.com/software/how-to-buy/passportadvantage/pao_customers.htm]
+2. Document 3: This document describes how to find downloads and media on the IBM Passport Advantage Online website, but it does not provide the specific part number for ITNM 4.2.0.1 GA.
+3. Document 4: This document describes how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 using the Passport Advantage Web site. However, it does not provide the specific part number for ITNM 4.2.0.1 GA.
+
+To download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 (GA) using the Passport Advantage Web site, follow the steps described in Document 4:
+
+[4e] After logging into IBM's Passport Advantage Online Web site at https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm, click Software download & media access, then click Download finder, then select Find by product description and type in Tivoli Network Manager.
+[4f] Expand the Tivoli Software eAssembly, and select the images you wish to download from that list.
+[4g] All Tivoli Network Manager IP Edition download images are described below.
+
+Note that Document 4 specifically mentions Fix Pack 1, whereas your question asks about the GA version. However, based on the provided context, it is not clear how to download the GA version of ITNM 4.2.0.1.","['Download all of the parts that you need, both required and optional. The parts are listed by operating system in the tabs below. 2. Unpack each of the parts into a single temporary directory on your system. If you want Network Manager to install IBM Tivoli Netcool/OMNIbus, do not rename the Tivoli Netcool/OMNIbus package. 3. Follow the instructions in the Quick Start Guide to install the product. To see the part numbers for your platform, click the appropriate link below. [http://www.ibm.com/i/c.gif] [http://www.ibm.com/i/c.gif] AIX [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028958] [http://www.ibm.com/i/c.gif] Linux [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028957] [http://www.ibm.com/i/c.gif] Linux zSeries [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028956] 3 [http://www.ibm.com/i/c.gif] Solaris', 'Planning for installation [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/pln_planninginst.html] English 1 \nINSTALLATION INSTRUCTIONS\nTo install the product, follow the instructions in the IBM Tivoli Network Manager IP Edition V4.2 Quick Start Guide. The Quick Start Guide is in multiple languages. URL LANGUAGE SIZE(Bytes) Quick Start Guide [https://www-01.ibm.com/support/docview.wss?uid=swg27048605] English 1 \nDOWNLOAD PACKAGE\nDownload IBM Tivoli Network Manager IP Edition V4.2.0.1 from the Passport Advantage Online Web site. Download RELEASE DATE LANGUAGE SIZE(Bytes) Download Options Download Network Manager 4.2.0.1 for AIX and Linux 22 Sep 2016 English 1 HTTPS [https://www-01.ibm.com/software/how-to-buy/passportadvantage/pao_customers.htm] \nTECHNICAL SUPPORT\n \n\n You can access IBM Tivoli Product support at https://www.ibm.com/software/sysmgmt/products/support/IBMTivoliNetworkManagerIPEdition.html', 'More information\nThe IBM Tivoli Network Manager IP Edition V4.2 library of publications are available from IBM Knowledge Center at https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html]\n\nDownloading and installing the product\n\n 1. Download all of the parts that you need, both required and optional. The parts are listed in the sections below. 2. Unpack each of the parts into a single temporary directory on your system. 3. Follow the instructions in the Installing [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/ins_installing.html] section of the IBM Knowledge Center to install the product.', 'Navigate your browser to the Find Downloads and Media [http://www.ibm.com/software/howtobuy/passportadvantage/paocustomer/sdma/SDMA?PO=DOWNLOAD_FIND_BY_PART_NUMBER] page on the IBM Passport Advantage Online website. You must log on to continue. 2. Select the Find by part number search option under Download finder options. 3. Search for each downloadable image by part number (parts are listed and described by operating system in the tabbed section of this document). 4. Download all of the parts that you need. 5. Unpack each of the parts into a single temporary directory on your system. If you want to install Tivoli Netcool/OMNIbus as part of the Network Manager installation process, you must download the Tivoli Netcool/OMNIbus installation package to a specific location and point the Network Manager installer to that location. Do not extract or rename the Tivoli Netcool/OMNIbus installation package. 6. Open the Quick Start image and follow the instructions in the Quick Start Guide to install the base product.', ""DOWNLOADABLE FILES\n\nABSTRACT\n This document describes how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 using the Passport Advantage Web site. DOWNLOAD DESCRIPTION\n\n\nIBM® Tivoli® Network Manager IP Edition discovers networks, including layer 1 optical networks, and layer 2 and 3 IP networks. Network Manager also discovers mobile networks (including LTE). In addition, Network Manager integrates network topology information with alert data from IBM Tivoli Netcool/OMNIbus so that operators can visualize and understand the layout of complex networks, and diagnose and solve network problems in real time. After logging into IBM's Passport Advantage Online Web site at https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm], click Software download & media access, then click Download finder, then select Find by product description and type in Tivoli Network Manager. Expand the Tivoli Software eAssembly, and select the images you wish to download from that list. All Tivoli Network Manager IP Edition download images are described below.""]","Based on the context provided, here are the details on how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 (GA) using the Passport Advantage website:
+
+1. Navigate to the Passport Advantage Online website (https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm).
+
+2. Log in to your account.
+
+3. Click on ""Software download & media access"", then click on ""Download finder"".
+
+4. Select the ""Find by product description"" option and type in ""Tivoli Network Manager"" to search for the product.
+
+5. Expand the ""Tivoli Software eAssembly"" section and select the images you wish to download.
+
+The required parts to install IBM Tivoli Network Manager IP Edition Version 4.2.0.1 Multilingual are:
+
+Part # Description
+CNE9VEN IBM Tivoli Network Manager IP Edition 4.2.0.1 for Linux
+CNE9WEN IBM Tivoli Network Manager IP Edition 4.2.0.1 for AIX
+CNE9UML IBM Tivoli Network Manager IP Edition V4.2.0.1 Quick Start Guide
+
+6. Download all the required parts.
+
+7. Unpack each of the parts into a single temporary directory on your system.
+
+8. Follow the instructions in the IBM Tivoli Network Manager IP Edition V4.2 Quick Start Guide to install the product.
+
+The Quick Start Guide is available for download from the IBM Knowledge Center at:
+https://www-01.ibm.com/support/docview.wss?uid=swg27048605
+
+So in summary, the GA version of IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 can be downloaded from the Passport Advantage website using the part numbers and instructions provided above.",0.0,0.0,0.0,0.0,,41,"Document 0:
+[0a] Download all of the parts that you need, both required and optional.
+[0b] The parts are listed by operating system in the tabs below.
+[0c] 2.
+[0d] Unpack each of the parts into a single temporary directory on your system.
+[0e] If you want Network Manager to install IBM Tivoli Netcool/OMNIbus, do not rename the Tivoli Netcool/OMNIbus package.
+[0f] 3.
+[0g] Follow the instructions in the Quick Start Guide to install the product.
+[0h] To see the part numbers for your platform, click the appropriate link below.
+[0i] [http://www.ibm.com/i/c.gif] [http://www.ibm.com/i/c.gif] AIX [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028958] [http://www.ibm.com/i/c.gif] Linux [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028957] [http://www.ibm.com/i/c.gif] Linux zSeries [http://www.ibm.com/support/docview.wss?rs=3118&uid=swg24028956] 3 [http://www.ibm.com/i/c.gif] Solaris
+
+Document 1:
+[1a] Planning for installation [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/pln_planninginst.html] English 1 
+INSTALLATION INSTRUCTIONS
+To install the product, follow the instructions in the IBM Tivoli Network Manager IP Edition V4.2 Quick Start Guide.
+[1b] The Quick Start Guide is in multiple languages.
+[1c] URL LANGUAGE SIZE(Bytes) Quick Start Guide [https://www-01.ibm.com/support/docview.wss?uid=swg27048605] English 1 
+DOWNLOAD PACKAGE
+Download IBM Tivoli Network Manager IP Edition V4.2.0.1 from the Passport Advantage Online Web site.
+[1d] Download RELEASE DATE LANGUAGE SIZE(Bytes) Download Options Download Network Manager 4.2.0.1 for AIX and Linux 22 Sep 2016 English 1 HTTPS [https://www-01.ibm.com/software/how-to-buy/passportadvantage/pao_customers.htm] 
+TECHNICAL SUPPORT
+ 
+
+ You can access IBM Tivoli Product support at https://www.ibm.com/software/sysmgmt/products/support/IBMTivoliNetworkManagerIPEdition.html
+
+Document 2:
+[2a] More information
+The IBM Tivoli Network Manager IP Edition V4.2 library of publications are available from IBM Knowledge Center at https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/itnm/ip/wip/common/welcome.html]
+
+Downloading and installing the product
+
+ 1.
+[2b] Download all of the parts that you need, both required and optional.
+[2c] The parts are listed in the sections below.
+[2d] 2.
+[2e] Unpack each of the parts into a single temporary directory on your system.
+[2f] 3.
+[2g] Follow the instructions in the Installing [https://www.ibm.com/support/knowledgecenter/SSSHRK_4.2.0/install/task/ins_installing.html] section of the IBM Knowledge Center to install the product.
+
+Document 3:
+[3a] Navigate your browser to the Find Downloads and Media [http://www.ibm.com/software/howtobuy/passportadvantage/paocustomer/sdma/SDMA?PO=DOWNLOAD_FIND_BY_PART_NUMBER] page on the IBM Passport Advantage Online website.
+[3b] You must log on to continue.
+[3c] 2.
+[3d] Select the Find by part number search option under Download finder options.
+[3e] 3.
+[3f] Search for each downloadable image by part number (parts are listed and described by operating system in the tabbed section of this document).
+[3g] 4.
+[3h] Download all of the parts that you need.
+[3i] 5.
+[3j] Unpack each of the parts into a single temporary directory on your system.
+[3k] If you want to install Tivoli Netcool/OMNIbus as part of the Network Manager installation process, you must download the Tivoli Netcool/OMNIbus installation package to a specific location and point the Network Manager installer to that location.
+[3l] Do not extract or rename the Tivoli Netcool/OMNIbus installation package.
+[3m] 6.
+[3n] Open the Quick Start image and follow the instructions in the Quick Start Guide to install the base product.
+
+Document 4:
+[4a] DOWNLOADABLE FILES
+
+ABSTRACT
+ This document describes how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 using the Passport Advantage Web site.
+[4b] DOWNLOAD DESCRIPTION
+
+
+IBM® Tivoli® Network Manager IP Edition discovers networks, including layer 1 optical networks, and layer 2 and 3 IP networks.
+[4c] Network Manager also discovers mobile networks (including LTE).
+[4d] In addition, Network Manager integrates network topology information with alert data from IBM Tivoli Netcool/OMNIbus so that operators can visualize and understand the layout of complex networks, and diagnose and solve network problems in real time.
+[4e] After logging into IBM's Passport Advantage Online Web site at https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm], click Software download & media access, then click Download finder, then select Find by product description and type in Tivoli Network Manager.
+[4f] Expand the Tivoli Software eAssembly, and select the images you wish to download from that list.
+[4g] All Tivoli Network Manager IP Edition download images are described below.
+",10,"[a.] Based on the provided context documents, I can answer your question.
+[b.] You can get the ITNM 4.2.0.1 GA version download details with Part number from the following locations:
+
+1.
+[c.] Document 1: [1d] Download RELEASE DATE LANGUAGE SIZE(Bytes) Download Options Download Network Manager 4.2.0.1 for AIX and Linux 22 Sep 2016 English 1 HTTPS [https://www-01.ibm.com/software/how-to-buy/passportadvantage/pao_customers.htm]
+2.
+[d.] Document 3: This document describes how to find downloads and media on the IBM Passport Advantage Online website, but it does not provide the specific part number for ITNM 4.2.0.1 GA.
+3.
+[e.] Document 4: This document describes how to download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 using the Passport Advantage Web site.
+[f.] However, it does not provide the specific part number for ITNM 4.2.0.1 GA.
+
+To download and install IBM Tivoli Network Manager IP Edition Version 4.2 Fix Pack 1 (GA) using the Passport Advantage Web site, follow the steps described in Document 4:
+
+[4e] After logging into IBM's Passport Advantage Online Web site at https://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm, click Software download & media access, then click Download finder, then select Find by product description and type in Tivoli Network Manager.
+[g.] [4f] Expand the Tivoli Software eAssembly, and select the images you wish to download from that list.
+[h.] [4g] All Tivoli Network Manager IP Edition download images are described below.
+[i.] Note that Document 4 specifically mentions Fix Pack 1, whereas your question asks about the GA version.
+[j.] However, based on the provided context, it is not clear how to download the GA version of ITNM 4.2.0.1.",attribution_failed,30
+"Datacap on Citrix  Hi All,
+
+Can we operate Datacap thin clients on citrix?
+","Drop the following attached updated Taskmaster Server modules into Datacap\Taskmaster folder:  * atm.dll (9.1.3.0.97)
+     * atms.dll (9.1.3.0.101)
+     * tmcore.afx.dll (9.1.3.0.181)
+     * tmnetcore.afx.dll (9.1.3.0.134)
+     * tms.exe (9.1.3.0.73)
+    
+    
+ 4. Restart Datacap Server services and then launch Datacap Applications. This issue has been tracked according to APAR IO26396 and work item number 181907. Important notes:
+
+ * 9.1.3.0-Datacap-WIN-IF005-HF001 fix can only be installed on a 9.1.3.0-iFix-005 Datacap system.
+
+---
+
+* Mozilla Firefox 2.0.x
+
+
+Macintosh OS 10.4.x and 10.5 using the following browsers:  * Mozilla Firefox 2.0.x -- Note: Does not support Domino Off-Line Services (DOLS), local archiving, and Lotus Sametime awareness
+
+
+Citrix Presentation Server 4.5 on Windows 2003  * Clients using the Citrix Presentation Server 4.5 on Windows 2003 server, using ICA. Citrix ICA stands for Citrix® Independent Computing Architecture. It is the ""thin"" protocol that enables Citrix to separate screen updates and user input processing from the rest of the application’s logic. When using a Citrix ICA client, all application logic executes on the server and only screen updates, mouse movements and keystrokes are transmitted via the Citrix ICA session. Note: Does not support Domino Off-Line Services (DOLS). Browser Support Notes  * Mozilla Firefox is supported by the DWA7 and MAIL8 mail templates only, it is not supported by iNotes6 templates. * Attempting to access Domino Web Access through unsupported browsers results in the display of an unsupported browser notice.
+
+---
+
+taskmaster web error messages TECHNOTE (FAQ)
+
+QUESTION
+ Is there a setting that can disable or suppress web error messages in the Datacap Taskmaster Capture thin client? ANSWER
+No, there is currently no setting that would allow web error messages to be suppressed or disabled. IBM Lab Services [http://www.ibm.com/software/ecm/services/] does have the ability to customize Datacap Taskmaster to do this, but the customization is not supported by IBM Support.
+
+---
+
+RELEASE NOTES
+
+ABSTRACT
+ You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0. CONTENT
+After you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: 
+
+ 
+
+ 1. Navigate to the <Datacap_Installation>\RRS directory and open the ICR_P.rrx file with a text editor. 2. In the header information of the RRX file, replace instances of rrunner.rrx with rrunner. 3. Replace instances of recog_shared.rrx with recog_shared. 
+ 4. Save and close the file. Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture
+
+---
+
+WAN LAN architecture deployment TECHNOTE (FAQ)
+
+QUESTION
+ What are the best practices for deploying Datacap servers and clients on a wide area network (WAN)? ANSWER
+Remote users that access Datacap over a WAN can use Taskmaster Web-based ""thin clients"", or FastDoc Capture operating in offline mode. Datacap thick clients (DotScan, DotEdit) and utilities (NENU, Fingerprint Maintenance Tool) require LAN communication speeds and low latency for responsive performance. Connect all Datacap Taskmaster Servers, Rulerunner Servers, Web Servers, file servers and databases to a single high performance LAN for best results. Network delays between Taskmaster Server, shared files and databases causes degraded performance of Job Monitor and data intensive operations. Some customers successfully operate Datacap thick clients in remote sites using Citrix or other remote access technology. IBM has not tested or sought certification with Citrix, and does not provide support for Citrix. If you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation. Consult the IBM Redbooks titled ""Implementing Imaging Solutions with IBM Production Imaging Edition and IBM Datacap Capture"", section 2.5, for deployment recommendations and diagrams.","According to Document 1, Citrix Presentation Server 4.5 on Windows 2003 is supported, and Document 4 mentions that some customers successfully operate Datacap thick clients in remote sites using Citrix or other remote access technology. However, Document 4 also states that IBM has not tested or sought certification with Citrix, and does not provide support for Citrix. 
+
+Document 4 also mentions that if you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation.
+
+Document 4 does not provide information about operating Datacap thin clients on Citrix. However, Document 4 does mention that remote users can use Taskmaster Web-based ""thin clients"" over a WAN, but it does not specify if this is possible on Citrix.
+
+Document 2 does not provide information about Citrix.","['Drop the following attached updated Taskmaster Server modules into Datacap\\Taskmaster folder:  * atm.dll (9.1.3.0.97)\n     * atms.dll (9.1.3.0.101)\n     * tmcore.afx.dll (9.1.3.0.181)\n     * tmnetcore.afx.dll (9.1.3.0.134)\n     * tms.exe (9.1.3.0.73)\n    \n    \n 4. Restart Datacap Server services and then launch Datacap Applications. This issue has been tracked according to APAR IO26396 and work item number 181907. Important notes:\n\n * 9.1.3.0-Datacap-WIN-IF005-HF001 fix can only be installed on a 9.1.3.0-iFix-005 Datacap system.', '* Mozilla Firefox 2.0.x\n\n\nMacintosh OS 10.4.x and 10.5 using the following browsers:  * Mozilla Firefox 2.0.x -- Note: Does not support Domino Off-Line Services (DOLS), local archiving, and Lotus Sametime awareness\n\n\nCitrix Presentation Server 4.5 on Windows 2003  * Clients using the Citrix Presentation Server 4.5 on Windows 2003 server, using ICA. Citrix ICA stands for Citrix® Independent Computing Architecture. It is the ""thin"" protocol that enables Citrix to separate screen updates and user input processing from the rest of the application’s logic. When using a Citrix ICA client, all application logic executes on the server and only screen updates, mouse movements and keystrokes are transmitted via the Citrix ICA session. Note: Does not support Domino Off-Line Services (DOLS). Browser Support Notes  * Mozilla Firefox is supported by the DWA7 and MAIL8 mail templates only, it is not supported by iNotes6 templates. * Attempting to access Domino Web Access through unsupported browsers results in the display of an unsupported browser notice.', 'taskmaster web error messages TECHNOTE (FAQ)\n\nQUESTION\n Is there a setting that can disable or suppress web error messages in the Datacap Taskmaster Capture thin client? ANSWER\nNo, there is currently no setting that would allow web error messages to be suppressed or disabled. IBM Lab Services [http://www.ibm.com/software/ecm/services/] does have the ability to customize Datacap Taskmaster to do this, but the customization is not supported by IBM Support.', 'RELEASE NOTES\n\nABSTRACT\n You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0. CONTENT\nAfter you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: \n\n \n\n 1. Navigate to the <Datacap_Installation>\\RRS directory and open the ICR_P.rrx file with a text editor. 2. In the header information of the RRX file, replace instances of rrunner.rrx with rrunner. 3. Replace instances of recog_shared.rrx with recog_shared. \n 4. Save and close the file. Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture', 'WAN LAN architecture deployment TECHNOTE (FAQ)\n\nQUESTION\n What are the best practices for deploying Datacap servers and clients on a wide area network (WAN)? ANSWER\nRemote users that access Datacap over a WAN can use Taskmaster Web-based ""thin clients"", or FastDoc Capture operating in offline mode. Datacap thick clients (DotScan, DotEdit) and utilities (NENU, Fingerprint Maintenance Tool) require LAN communication speeds and low latency for responsive performance. Connect all Datacap Taskmaster Servers, Rulerunner Servers, Web Servers, file servers and databases to a single high performance LAN for best results. Network delays between Taskmaster Server, shared files and databases causes degraded performance of Job Monitor and data intensive operations. Some customers successfully operate Datacap thick clients in remote sites using Citrix or other remote access technology. IBM has not tested or sought certification with Citrix, and does not provide support for Citrix. If you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation. Consult the IBM Redbooks titled ""Implementing Imaging Solutions with IBM Production Imaging Edition and IBM Datacap Capture"", section 2.5, for deployment recommendations and diagrams.']","Based on the information provided in the TECHNOTE, the key points regarding operating Datacap clients on Citrix are:
+
+1. Datacap thick clients (DotScan, DotEdit) and utilities (NENU, Fingerprint Maintenance Tool) require LAN communication speeds and low latency for responsive performance. The TECHNOTE states that these are not recommended for operation over a WAN.
+
+2. The TECHNOTE mentions that some customers have successfully operated Datacap thick clients in remote sites using Citrix or other remote access technology. However, IBM has not tested or sought certification with Citrix, and does not provide support for Citrix deployments.
+
+3. If you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation.
+
+So in summary, while it is possible to operate Datacap thick clients on Citrix, it is not officially supported by IBM, and you may encounter performance and support challenges. The TECHNOTE recommends using the Taskmaster Web-based ""thin clients"" or FastDoc Capture in offline mode for remote users accessing Datacap over a WAN.",0.0,0.0,0.0,0.0,,33,"Document 0:
+[0a] Drop the following attached updated Taskmaster Server modules into Datacap\Taskmaster folder:  * atm.dll (9.1.3.0.97)
+     * atms.dll (9.1.3.0.101)
+     * tmcore.afx.dll (9.1.3.0.181)
+     * tmnetcore.afx.dll (9.1.3.0.134)
+     * tms.exe (9.1.3.0.73)
+    
+    
+ 4.
+[0b] Restart Datacap Server services and then launch Datacap Applications.
+[0c] This issue has been tracked according to APAR IO26396 and work item number 181907.
+[0d] Important notes:
+
+ * 9.1.3.0-Datacap-WIN-IF005-HF001 fix can only be installed on a 9.1.3.0-iFix-005 Datacap system.
+
+Document 1:
+[1a] * Mozilla Firefox 2.0.x
+
+
+Macintosh OS 10.4.x and 10.5 using the following browsers:  * Mozilla Firefox 2.0.x -- Note: Does not support Domino Off-Line Services (DOLS), local archiving, and Lotus Sametime awareness
+
+
+Citrix Presentation Server 4.5 on Windows 2003  * Clients using the Citrix Presentation Server 4.5 on Windows 2003 server, using ICA.
+[1b] Citrix ICA stands for Citrix® Independent Computing Architecture.
+[1c] It is the ""thin"" protocol that enables Citrix to separate screen updates and user input processing from the rest of the application’s logic.
+[1d] When using a Citrix ICA client, all application logic executes on the server and only screen updates, mouse movements and keystrokes are transmitted via the Citrix ICA session.
+[1e] Note: Does not support Domino Off-Line Services (DOLS).
+[1f] Browser Support Notes  * Mozilla Firefox is supported by the DWA7 and MAIL8 mail templates only, it is not supported by iNotes6 templates.
+[1g] * Attempting to access Domino Web Access through unsupported browsers results in the display of an unsupported browser notice.
+
+Document 2:
+[2a] taskmaster web error messages TECHNOTE (FAQ)
+
+QUESTION
+ Is there a setting that can disable or suppress web error messages in the Datacap Taskmaster Capture thin client?
+[2b] ANSWER
+No, there is currently no setting that would allow web error messages to be suppressed or disabled.
+[2c] IBM Lab Services [http://www.ibm.com/software/ecm/services/] does have the ability to customize Datacap Taskmaster to do this, but the customization is not supported by IBM Support.
+
+Document 3:
+[3a] RELEASE NOTES
+
+ABSTRACT
+ You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0.
+[3b] CONTENT
+After you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: 
+
+ 
+
+ 1.
+[3c] Navigate to the <Datacap_Installation>\RRS directory and open the ICR_P.rrx file with a text editor.
+[3d] 2.
+[3e] In the header information of the RRX file, replace instances of rrunner.rrx with rrunner.
+[3f] 3.
+[3g] Replace instances of recog_shared.rrx with recog_shared.
+[3h] 4.
+[3i] Save and close the file.
+[3j] Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture
+
+Document 4:
+[4a] WAN LAN architecture deployment TECHNOTE (FAQ)
+
+QUESTION
+ What are the best practices for deploying Datacap servers and clients on a wide area network (WAN)?
+[4b] ANSWER
+Remote users that access Datacap over a WAN can use Taskmaster Web-based ""thin clients"", or FastDoc Capture operating in offline mode.
+[4c] Datacap thick clients (DotScan, DotEdit) and utilities (NENU, Fingerprint Maintenance Tool) require LAN communication speeds and low latency for responsive performance.
+[4d] Connect all Datacap Taskmaster Servers, Rulerunner Servers, Web Servers, file servers and databases to a single high performance LAN for best results.
+[4e] Network delays between Taskmaster Server, shared files and databases causes degraded performance of Job Monitor and data intensive operations.
+[4f] Some customers successfully operate Datacap thick clients in remote sites using Citrix or other remote access technology.
+[4g] IBM has not tested or sought certification with Citrix, and does not provide support for Citrix.
+[4h] If you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation.
+[4i] Consult the IBM Redbooks titled ""Implementing Imaging Solutions with IBM Production Imaging Edition and IBM Datacap Capture"", section 2.5, for deployment recommendations and diagrams.
+",6,"[a.] According to Document 1, Citrix Presentation Server 4.5 on Windows 2003 is supported, and Document 4 mentions that some customers successfully operate Datacap thick clients in remote sites using Citrix or other remote access technology.
+[b.] However, Document 4 also states that IBM has not tested or sought certification with Citrix, and does not provide support for Citrix.
+[c.] Document 4 also mentions that if you deploy Datacap clients on Citrix and encounter issues, IBM may require you to reproduce the issues outside of Citrix as part of the investigation.
+[d.] Document 4 does not provide information about operating Datacap thin clients on Citrix.
+[e.] However, Document 4 does mention that remote users can use Taskmaster Web-based ""thin clients"" over a WAN, but it does not specify if this is possible on Citrix.
+[f.] Document 2 does not provide information about Citrix.",attribution_failed,33
+"How do I upgrade my virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware? When attempting to upgrade my Virtual DataPower Appliance from 5.0.0.8 firmware version to 6.0+ firmware versions, I receive a failure message. ","The steps in this flash provide additional information to use with the upgrade documentation in the information center. 2. Save the current configuration. * From the WebGUI, click Save Config. * From the command line, issue the write memory command. 
+    
+    
+ 3. Create a backup of the entire system, and store the configuration in a safe location off of the appliance. 4. Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed. 5. Make sure that the passwords for both accounts were recently changed. Part 4: Installing the license image. Install the license image. Each license image uses the serial number of the appliance as the key. 1. Remove appliance from production. 2. Following the instructions upgrade documentation in the information center:  * Remove extraneous files 
+     * Reboot the appliance to release temporary storage 
+     * Transfer the firmware image to the appliance 
+     * Install the firmware image
+    
+    
+ 3. Verify that the appliance has the Data Integration Module. * From the WebGUI, click Status -> System -> Device Features.
+
+---
+
+Back to top
+
+
+
+
+
+
+
+
+
+
+5.0.0.6 
+When your virtual deployment is 5.0.0.6, you can install any fix pack from Fix Central, except for the 5.0.0.0 fix pack. On Fix Central, the 5.0.0.0 fix pack is for the 5.0.0.0 OVA release from 29 March 2013. Back to top
+
+
+
+
+
+
+
+
+
+
+5.0.0.8 or later When your virtual deployment is 5.0.0.8 or later, do not install any fix pack from Fix Cental that is earlier than the 5.0.0.8 fix pack. The 5.0.0.8 fix pack has critical fixes. For more information, see Critical Updates [http://www-01.ibm.com/support/docview.wss?uid=swg21390112#part2]. Note: You must install the 5.0.0.8 or later fix pack to upgrade to 6.0.0.0 or later. The 5.0.0.8 fix pack contains a required fix to allow the larger sized firmware image to fit.
+
+---
+
+Therefore, you do not need to identify libraries to determine which image to download. 1. Identify the library information for your appliance. That is whether the appliance has the libraries for the Database connection (ODBC), IBM Tivoli Access Manager (TAM), WebSphere MQ (MQ), and TIBCO EMS features. * From the WebGUI, click Status -> System -> Library Information. * From the command line, issue the show library-version command. 2. Download the image that corresponds to the available libraries on your appliance. For example:  * Download xs3800.tam6.scrypt2 if your XML Security Gateway XS40 has TAM 6.0 
+     * Download xi3800.mq.odbc.tam61.scrypt2 if your Integration Appliance XI50 has ODBC, MQ, and TAM 6.1
+    
+    
+ 3. Do not transfer the image to the appliance at this time. You will install the image in Part 4: Installing the firmware image. Part 3: Preparing for the firmware upgrade. Review the installation instructions and prepare your appliance for the firmware upgrade. 1. Read the upgrade documentation in the version-specific DataPower information center.
+
+---
+
+Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?uid=swg21377654] technical flash. The steps in this flash provide additional information to use with the upgrade documentation in the information center. 2. Save the current configuration. * From the WebGUI, click Save Config. * From the command line, issue the write memory command. 
+    
+    
+ 3. Create a backup of the entire system, and store the configuration in a safe location off of the appliance. 4. Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed. 5. Make sure that the passwords for both accounts were recently changed. Part 4: Installing the firmware image. Install the firmware image. Each firmware image uses the serial number of the appliance as the key. 1. Remove appliance from production. 2. Following the instructions upgrade documentation in the information center:  * Remove extraneous files 
+     * Reboot the appliance to release temporary storage 
+     *
+
+---
+
+Register, if you do not have an ID. 
+ 4. Enter the Controlled Access Key in the letter to access the web page containing the firmware images. Ensure that the first 7-characters of the Controlled Access Key in the letter matches the serial number for the appliance that you obtained in step 1. You are now ready to continue to Part 2 to download the firmware image. Part 2: Downloading the firmware image. 1. Download the image. 2. Do not transfer the image to the appliance at this time. You will install the image in Part 4: Installing the firmware image. Part 3: Preparing for the firmware upgrade. Review the installation instructions and prepare your appliance for the firmware upgrade. 1. Read the upgrade documentation in the version-specific DataPower information center. Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654] technical flash.","To upgrade your virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware, you need to follow the steps outlined in the documents. 
+
+First, you need to ensure that your virtual deployment is 5.0.0.8 or later, as stated in Document 1. 
+
+Next, you need to prepare your appliance for the firmware upgrade by following the steps in Document 2, Part 3: Preparing for the firmware upgrade. This includes reviewing the installation instructions and preparing your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+
+However, Document 1 states that you must install the 5.0.0.8 or later fix pack to upgrade to 6.0.0.0 or later. It also mentions that the 5.0.0.8 fix pack contains a required fix to allow the larger sized firmware image to fit.
+
+To resolve the failure message when attempting to upgrade from 5.0.0.8 to 6.0+ firmware versions, you should check if the 5.0.0.8 fix pack is installed. If not, you should install it before proceeding with the upgrade.
+
+The documents do not provide detailed instructions on how to resolve the failure message, but they suggest that you should review the installation instructions and prepare your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+
+Therefore, the steps to upgrade your virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware are:
+
+1. Ensure that your virtual deployment is 5.0.0.8 or later.
+2. Install the 5.0.0.8 fix pack if it is not already installed.
+3. Prepare your appliance for the firmware upgrade by reviewing the installation instructions and preparing your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+4. Follow the instructions in the upgrade documentation to upgrade your appliance to 6.0+ firmware.","['The steps in this flash provide additional information to use with the upgrade documentation in the information center. 2. Save the current configuration. * From the WebGUI, click Save Config. * From the command line, issue the write memory command. \n    \n    \n 3. Create a backup of the entire system, and store the configuration in a safe location off of the appliance. 4. Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed. 5. Make sure that the passwords for both accounts were recently changed. Part 4: Installing the license image. Install the license image. Each license image uses the serial number of the appliance as the key. 1. Remove appliance from production. 2. Following the instructions upgrade documentation in the information center:  * Remove extraneous files \n     * Reboot the appliance to release temporary storage \n     * Transfer the firmware image to the appliance \n     * Install the firmware image\n    \n    \n 3. Verify that the appliance has the Data Integration Module. * From the WebGUI, click Status -> System -> Device Features.', 'Back to top\n\n\n\n\n\n\n\n\n\n\n5.0.0.6 \nWhen your virtual deployment is 5.0.0.6, you can install any fix pack from Fix Central, except for the 5.0.0.0 fix pack. On Fix Central, the 5.0.0.0 fix pack is for the 5.0.0.0 OVA release from 29 March 2013. Back to top\n\n\n\n\n\n\n\n\n\n\n5.0.0.8 or later When your virtual deployment is 5.0.0.8 or later, do not install any fix pack from Fix Cental that is earlier than the 5.0.0.8 fix pack. The 5.0.0.8 fix pack has critical fixes. For more information, see Critical Updates [http://www-01.ibm.com/support/docview.wss?uid=swg21390112#part2]. Note: You must install the 5.0.0.8 or later fix pack to upgrade to 6.0.0.0 or later. The 5.0.0.8 fix pack contains a required fix to allow the larger sized firmware image to fit.', 'Therefore, you do not need to identify libraries to determine which image to download. 1. Identify the library information for your appliance. That is whether the appliance has the libraries for the Database connection (ODBC), IBM Tivoli Access Manager (TAM), WebSphere MQ (MQ), and TIBCO EMS features. * From the WebGUI, click Status -> System -> Library Information. * From the command line, issue the show library-version command. 2. Download the image that corresponds to the available libraries on your appliance. For example:  * Download xs3800.tam6.scrypt2 if your XML Security Gateway XS40 has TAM 6.0 \n     * Download xi3800.mq.odbc.tam61.scrypt2 if your Integration Appliance XI50 has ODBC, MQ, and TAM 6.1\n    \n    \n 3. Do not transfer the image to the appliance at this time. You will install the image in Part 4: Installing the firmware image. Part 3: Preparing for the firmware upgrade. Review the installation instructions and prepare your appliance for the firmware upgrade. 1. Read the upgrade documentation in the version-specific DataPower information center.', 'Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?uid=swg21377654] technical flash. The steps in this flash provide additional information to use with the upgrade documentation in the information center. 2. Save the current configuration. * From the WebGUI, click Save Config. * From the command line, issue the write memory command. \n    \n    \n 3. Create a backup of the entire system, and store the configuration in a safe location off of the appliance. 4. Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed. 5. Make sure that the passwords for both accounts were recently changed. Part 4: Installing the firmware image. Install the firmware image. Each firmware image uses the serial number of the appliance as the key. 1. Remove appliance from production. 2. Following the instructions upgrade documentation in the information center:  * Remove extraneous files \n     * Reboot the appliance to release temporary storage \n     *', 'Register, if you do not have an ID. \n 4. Enter the Controlled Access Key in the letter to access the web page containing the firmware images. Ensure that the first 7-characters of the Controlled Access Key in the letter matches the serial number for the appliance that you obtained in step 1. You are now ready to continue to Part 2 to download the firmware image. Part 2: Downloading the firmware image. 1. Download the image. 2. Do not transfer the image to the appliance at this time. You will install the image in Part 4: Installing the firmware image. Part 3: Preparing for the firmware upgrade. Review the installation instructions and prepare your appliance for the firmware upgrade. 1. Read the upgrade documentation in the version-specific DataPower information center. Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654] technical flash.']","To upgrade your virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware, follow these steps:
+
+1. If your virtual deployment is at the 5.0.0.8 firmware level, you must first upgrade to 5.0.0.8 or later fix pack before upgrading to 6.0.0.0 or later. The 5.0.0.8 fix pack contains critical fixes necessary for the upgrade.
+
+2. Make sure that you have upgraded to the 5.0.0.8 fix pack or later before attempting to upgrade to 6.0.0.0 or later. 
+
+3. Refer to the Critical Updates document for IBM WebSphere DataPower SOA appliances for guidance when migrating to a later firmware level.
+
+4. Once you have upgraded to the required firmware level, you can proceed with upgrading to 6.0.0.0 or later. 
+
+If you are experiencing failure messages during the upgrade process, refer to the troubleshooting steps provided in the context above. Additionally, you can reach out to DataPower Support for further assistance.",0.0,0.0,0.0,0.0,,77,"Document 0:
+[0a] The steps in this flash provide additional information to use with the upgrade documentation in the information center.
+[0b] 2.
+[0c] Save the current configuration.
+[0d] * From the WebGUI, click Save Config.
+[0e] * From the command line, issue the write memory command.
+[0f] 3.
+[0g] Create a backup of the entire system, and store the configuration in a safe location off of the appliance.
+[0h] 4.
+[0i] Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed.
+[0j] 5.
+[0k] Make sure that the passwords for both accounts were recently changed.
+[0l] Part 4: Installing the license image.
+[0m] Install the license image.
+[0n] Each license image uses the serial number of the appliance as the key.
+[0o] 1.
+[0p] Remove appliance from production.
+[0q] 2.
+[0r] Following the instructions upgrade documentation in the information center:  * Remove extraneous files 
+     * Reboot the appliance to release temporary storage 
+     * Transfer the firmware image to the appliance 
+     * Install the firmware image
+    
+    
+ 3.
+[0s] Verify that the appliance has the Data Integration Module.
+[0t] * From the WebGUI, click Status -> System -> Device Features.
+
+Document 1:
+[1a] Back to top
+
+
+
+
+
+
+
+
+
+
+5.0.0.6 
+When your virtual deployment is 5.0.0.6, you can install any fix pack from Fix Central, except for the 5.0.0.0 fix pack.
+[1b] On Fix Central, the 5.0.0.0 fix pack is for the 5.0.0.0 OVA release from 29 March 2013.
+[1c] Back to top
+
+
+
+
+
+
+
+
+
+
+5.0.0.8 or later When your virtual deployment is 5.0.0.8 or later, do not install any fix pack from Fix Cental that is earlier than the 5.0.0.8 fix pack.
+[1d] The 5.0.0.8 fix pack has critical fixes.
+[1e] For more information, see Critical Updates [http://www-01.ibm.com/support/docview.wss?uid=swg21390112#part2].
+[1f] Note: You must install the 5.0.0.8 or later fix pack to upgrade to 6.0.0.0 or later.
+[1g] The 5.0.0.8 fix pack contains a required fix to allow the larger sized firmware image to fit.
+
+Document 2:
+[2a] Therefore, you do not need to identify libraries to determine which image to download.
+[2b] 1.
+[2c] Identify the library information for your appliance.
+[2d] That is whether the appliance has the libraries for the Database connection (ODBC), IBM Tivoli Access Manager (TAM), WebSphere MQ (MQ), and TIBCO EMS features.
+[2e] * From the WebGUI, click Status -> System -> Library Information.
+[2f] * From the command line, issue the show library-version command.
+[2g] 2.
+[2h] Download the image that corresponds to the available libraries on your appliance.
+[2i] For example:  * Download xs3800.tam6.scrypt2 if your XML Security Gateway XS40 has TAM 6.0 
+     * Download xi3800.mq.odbc.tam61.scrypt2 if your Integration Appliance XI50 has ODBC, MQ, and TAM 6.1
+    
+    
+ 3.
+[2j] Do not transfer the image to the appliance at this time.
+[2k] You will install the image in Part 4: Installing the firmware image.
+[2l] Part 3: Preparing for the firmware upgrade.
+[2m] Review the installation instructions and prepare your appliance for the firmware upgrade.
+[2n] 1.
+[2o] Read the upgrade documentation in the version-specific DataPower information center.
+
+Document 3:
+[3a] Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?uid=swg21377654] technical flash.
+[3b] The steps in this flash provide additional information to use with the upgrade documentation in the information center.
+[3c] 2.
+[3d] Save the current configuration.
+[3e] * From the WebGUI, click Save Config.
+[3f] * From the command line, issue the write memory command.
+[3g] 3.
+[3h] Create a backup of the entire system, and store the configuration in a safe location off of the appliance.
+[3i] 4.
+[3j] Confirm that you have a working admin account and a back up privileged account that can change the password for the admin account, if needed.
+[3k] 5.
+[3l] Make sure that the passwords for both accounts were recently changed.
+[3m] Part 4: Installing the firmware image.
+[3n] Install the firmware image.
+[3o] Each firmware image uses the serial number of the appliance as the key.
+[3p] 1.
+[3q] Remove appliance from production.
+[3r] 2.
+[3s] Following the instructions upgrade documentation in the information center:  * Remove extraneous files 
+     * Reboot the appliance to release temporary storage 
+     *
+
+Document 4:
+[4a] Register, if you do not have an ID.
+[4b] 4.
+[4c] Enter the Controlled Access Key in the letter to access the web page containing the firmware images.
+[4d] Ensure that the first 7-characters of the Controlled Access Key in the letter matches the serial number for the appliance that you obtained in step 1.
+[4e] You are now ready to continue to Part 2 to download the firmware image.
+[4f] Part 2: Downloading the firmware image.
+[4g] 1.
+[4h] Download the image.
+[4i] 2.
+[4j] Do not transfer the image to the appliance at this time.
+[4k] You will install the image in Part 4: Installing the firmware image.
+[4l] Part 3: Preparing for the firmware upgrade.
+[4m] Review the installation instructions and prepare your appliance for the firmware upgrade.
+[4n] 1.
+[4o] Read the upgrade documentation in the version-specific DataPower information center.
+[4p] Instructions for accessing the correct information center is in the [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654]IBM WebSphere DataPower Product Documentation Portal [http://www-01.ibm.com/support/docview.wss?rs=2362&uid=swg21377654] technical flash.
+",17,"[a.] To upgrade your virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware, you need to follow the steps outlined in the documents.
+[b.] First, you need to ensure that your virtual deployment is 5.0.0.8 or later, as stated in Document 1.
+[c.] Next, you need to prepare your appliance for the firmware upgrade by following the steps in Document 2, Part 3: Preparing for the firmware upgrade.
+[d.] This includes reviewing the installation instructions and preparing your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+[e.] However, Document 1 states that you must install the 5.0.0.8 or later fix pack to upgrade to 6.0.0.0 or later.
+[f.] It also mentions that the 5.0.0.8 fix pack contains a required fix to allow the larger sized firmware image to fit.
+[g.] To resolve the failure message when attempting to upgrade from 5.0.0.8 to 6.0+ firmware versions, you should check if the 5.0.0.8 fix pack is installed.
+[h.] If not, you should install it before proceeding with the upgrade.
+[i.] The documents do not provide detailed instructions on how to resolve the failure message, but they suggest that you should review the installation instructions and prepare your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+[j.] Therefore, the steps to upgrade your virtual DataPower Appliance from 5.0 firmware to 6.0+ firmware are:
+
+1.
+[k.] Ensure that your virtual deployment is 5.0.0.8 or later.
+[l.] 2.
+[m.] Install the 5.0.0.8 fix pack if it is not already installed.
+[n.] 3.
+[o.] Prepare your appliance for the firmware upgrade by reviewing the installation instructions and preparing your appliance for the firmware upgrade by reading the upgrade documentation in the version-specific DataPower information center.
+[p.] 4.
+[q.] Follow the instructions in the upgrade documentation to upgrade your appliance to 6.0+ firmware.",attribution_failed,38
+"Subnodes are still present on TEP after unconfiguring SOA DC After unconfiguring the ITCAM for SOA DC via the unconfig.sh script, I can still see SOA subnodes and workspaces on TEP.The Websphere instances were restarted and are no longer collecting data and forwarding to the D4 agent.I have shut down the ITCAM agent and deleted the offline entries for the managed systems, but the subnodes appear back once you restart the ITCAM agent.How can I remove them?","ERROR DESCRIPTION
+ *  Users Affected:
+   User of Agent for WebSphere in ITCAM for WebSphere V6.2 or
+   ITCAM for Application Diagnostics 7.1 who set
+   CTIRA_SUBSYSTEM_ID in ITM agent configuration file (yn.ini)
+   
+   ---------------------------------------------
+   Problem Description:
+   TEP workspaces are blank on agent level (for example
+   Application Server Status workspace). This happens when
+   value of CTIRA_SUBSYSTEM_ID property in yn.ini is different
+   than agent node i d set in agent configuration file
+   (<ITM_HOME>/config/<hostname>_yn.cfg or
+   <ITM_HOME>/config/<hostname>_yn.xml). LOCAL FIX
+ *  Local Fix/Workaround:
+   Reconfigure agent to have exactly same node id
+   as value in CTIRA_SUBSYSTEM_ID.
+
+---
+
+v2240rlsnotes RELEASE NOTES
+
+ABSTRACT
+ In rare cases, a permissions issue could cause the ITCAM WebSphere Application Server agent uninstall to fail. CONTENT
+Problem: In cases where the ITCAM monitoring agent uninstall is not successful, the WebSphere Application Servers that were being monitored will no longer start. This happens when ITCAM for WAS configuration parameters defined in each application server do not get removed when the unconfiguration portion of the uninstall fails. Resolution: There are two possible solutions for this issue. 1. Deploy the System Monitoring for WebSphere Application Server again. Once the shared service is deployed, attempt the uninstall again. 2. Manually remove the WebSphere Application Server configuration that is specific to ITCAM and is causing this issue. For information about manual removal, refer to the ITCAM topic the Related Information below. RELATED INFORMATION
+ ITCAM [https://www.ibm.com/support/knowledgecenter/en/SS3JRN_7.2.0/com.ibm.itcamfapps_soa.doc_72/soa_install_guide/manuallyremovingdatacollector.html]
+
+---
+
+Caution: The Delete command removes the workspace, not the item. Use Clear offline entry to remove an item. At this time, you have to select and clear these offline entries one at a time. You cannot select a group of offline entries and clear the group by selecting the Clear offline entry command. Alternative: You can use the tacmd cleanMS command to clear offline managed systems. The command clears all offline entries in a single step. Offline entries are not displayed again until the applications come back online. Note that you must login to the TEMS using the tacmd login command before running the tacmd cleanMS command. Note: Starting in ITCAM for Transactions 7.3, FP01, there is a feature to configure the AMC to not monitor selected applications. Instead, you use the agent workspaces to monitor response-time data and script playback status. RELATED INFORMATION
+ 7.3 Configure AMC to exclude agent data collection
+
+---
+
+AMC Editor; offline entries; offline applications; clear offline entries; tacmd cleanMS; TEP; Applications; offline applications; offline; 71AMCON-PLAN; 71AMCON-CONF; 71AMCON-RPTG; 71AMCON-WV; 71AMCON-TS TECHNOTE (FAQ)
+
+QUESTION
+ 
+In the TEP console, most of the applications under the Application Management Console > Applications node in the Navigator tree are offline. Where do these applications come from, and how do you remove the offline applications from this view? ANSWER
+
+In the Physical view, navigate to the AMC (Application Management Console) node in the Navigator tree, and open the Applications link. Notice that a number of applications are offline. [/support/docview.wss?uid=swg21502342&amp;aid=1]
+
+These offline applications are mostly applications that are defined by default by the ITCAM for Transactions agents that you have installed. These default applications are normally shown as offline, because you have not defined a profile to start these applications and collect data. Note that some of these applications may be shown offline because they were created for testing purposes and are no longer used.
+
+---
+
+2. Click (with 2nd mouse) the subnode that you want to remove, and choose ""Clear offline entry"" 
+3. From KD4.dc.properties file, remove all the entry about the host/server that you deleted from TEPS and save it. Example : If you deleted the entry related to Data Power, the related entry (to be removed) looks like this. 8.<DP hostname>.monitor=on
+8.<DP hostname>.log=error
+8.<DP hostname>.trace=off
+8.<DP hostname>.control.count=1
+8.<DP hostname>.control.1=*;*;*;*;*;none
+8.<DP hostname>.filter.control.count=0 
+
+ 
+4. Remove (windows: <ITM_HOME>\TMAITM6\KD4\logs\KD4.DCA.CACHE\persist, unix: <ITM_HOME>/<platform>/d4/KD4/logs/KD4.DCA.CACHE\persist) directory. 5. Restart SOA Agent. 6. From TEPS view, you should be able to see the deleted entry is gone. Issue B. (see symptom above for description) 
+
+1.","Based on the provided context documents, it appears that the issue you are experiencing is related to the persistence of subnodes and workspaces on TEP after unconfiguring the ITCAM for SOA DC.
+
+Document 4 provides a detailed procedure for removing subnodes and workspaces from TEP after unconfiguring the SOA DC. The steps involve:
+
+1. Clearing offline entries using the ""Clear offline entry"" command.
+2. Removing entries from the KD4.dc.properties file.
+3. Deleting the KD4.DCA.CACHE directory.
+4. Restarting the SOA Agent.
+
+To remove the subnodes and workspaces from TEP, you can follow the steps outlined in Document 4:
+
+1. Click on the subnode that you want to remove and choose ""Clear offline entry"".
+2. Remove the related entries from the KD4.dc.properties file.
+3. Delete the KD4.DCA.CACHE directory.
+4. Restart the SOA Agent.
+
+This should remove the subnodes and workspaces from TEP. If the issue persists, you may need to investigate further and check the configuration files and directories for any remaining references to the unconfigured SOA DC.","['ERROR DESCRIPTION\n *  Users Affected:\n   User of Agent for WebSphere in ITCAM for WebSphere V6.2 or\n   ITCAM for Application Diagnostics 7.1 who set\n   CTIRA_SUBSYSTEM_ID in ITM agent configuration file (yn.ini)\n   \n   ---------------------------------------------\n   Problem Description:\n   TEP workspaces are blank on agent level (for example\n   Application Server Status workspace). This happens when\n   value of CTIRA_SUBSYSTEM_ID property in yn.ini is different\n   than agent node i d set in agent configuration file\n   (<ITM_HOME>/config/<hostname>_yn.cfg or\n   <ITM_HOME>/config/<hostname>_yn.xml). LOCAL FIX\n *  Local Fix/Workaround:\n   Reconfigure agent to have exactly same node id\n   as value in CTIRA_SUBSYSTEM_ID.', 'v2240rlsnotes RELEASE NOTES\n\nABSTRACT\n In rare cases, a permissions issue could cause the ITCAM WebSphere Application Server agent uninstall to fail. CONTENT\nProblem: In cases where the ITCAM monitoring agent uninstall is not successful, the WebSphere Application Servers that were being monitored will no longer start. This happens when ITCAM for WAS configuration parameters defined in each application server do not get removed when the unconfiguration portion of the uninstall fails. Resolution: There are two possible solutions for this issue. 1. Deploy the System Monitoring for WebSphere Application Server again. Once the shared service is deployed, attempt the uninstall again. 2. Manually remove the WebSphere Application Server configuration that is specific to ITCAM and is causing this issue. For information about manual removal, refer to the ITCAM topic the Related Information below. RELATED INFORMATION\n ITCAM [https://www.ibm.com/support/knowledgecenter/en/SS3JRN_7.2.0/com.ibm.itcamfapps_soa.doc_72/soa_install_guide/manuallyremovingdatacollector.html]', 'Caution: The Delete command removes the workspace, not the item. Use Clear offline entry to remove an item. At this time, you have to select and clear these offline entries one at a time. You cannot select a group of offline entries and clear the group by selecting the Clear offline entry command. Alternative: You can use the tacmd cleanMS command to clear offline managed systems. The command clears all offline entries in a single step. Offline entries are not displayed again until the applications come back online. Note that you must login to the TEMS using the tacmd login command before running the tacmd cleanMS command. Note: Starting in ITCAM for Transactions 7.3, FP01, there is a feature to configure the AMC to not monitor selected applications. Instead, you use the agent workspaces to monitor response-time data and script playback status. RELATED INFORMATION\n 7.3 Configure AMC to exclude agent data collection', 'AMC Editor; offline entries; offline applications; clear offline entries; tacmd cleanMS; TEP; Applications; offline applications; offline; 71AMCON-PLAN; 71AMCON-CONF; 71AMCON-RPTG; 71AMCON-WV; 71AMCON-TS TECHNOTE (FAQ)\n\nQUESTION\n \nIn the TEP console, most of the applications under the Application Management Console > Applications node in the Navigator tree are offline. Where do these applications come from, and how do you remove the offline applications from this view? ANSWER\n\nIn the Physical view, navigate to the AMC (Application Management Console) node in the Navigator tree, and open the Applications link. Notice that a number of applications are offline. [/support/docview.wss?uid=swg21502342&amp;aid=1]\n\nThese offline applications are mostly applications that are defined by default by the ITCAM for Transactions agents that you have installed. These default applications are normally shown as offline, because you have not defined a profile to start these applications and collect data. Note that some of these applications may be shown offline because they were created for testing purposes and are no longer used.', '2. Click (with 2nd mouse) the subnode that you want to remove, and choose ""Clear offline entry"" \n3. From KD4.dc.properties file, remove all the entry about the host/server that you deleted from TEPS and save it. Example : If you deleted the entry related to Data Power, the related entry (to be removed) looks like this. 8.<DP hostname>.monitor=on\n8.<DP hostname>.log=error\n8.<DP hostname>.trace=off\n8.<DP hostname>.control.count=1\n8.<DP hostname>.control.1=*;*;*;*;*;none\n8.<DP hostname>.filter.control.count=0 \n\n \n4. Remove (windows: <ITM_HOME>\\TMAITM6\\KD4\\logs\\KD4.DCA.CACHE\\persist, unix: <ITM_HOME>/<platform>/d4/KD4/logs/KD4.DCA.CACHE\\persist) directory. 5. Restart SOA Agent. 6. From TEPS view, you should be able to see the deleted entry is gone. Issue B. (see symptom above for description) \n\n1.']","Based on the provided context, it seems that even after unconfiguring the ITCAM for SOA DC and deleting offline entries for managed systems, the SOA subnodes still reappear once the ITCAM agent is restarted. To fully remove these subnodes, you can follow these steps:
+
+1. Stop the SOA Agent.
+2. Right-click on the SOA subnodes in the TEP console and choose ""Clear offline entry"" to make them invisible.
+3. Remove the information of the deleted entries from the KD4.dc.properties file located in <ITM_HOME>/TMAITM6/KD4/config on Windows or <ITM_HOME>/<platform>/d4/KD4/config on Unix. Save the changes.
+4. Delete the persist directory located in <ITM_HOME>/TMAITM6/KD4/logs/KD4.DCA.CACHE/persist on Windows or <ITM_HOME>/<platform>/d4/KD4/logs/KD4.DCA.CACHE/persist on Unix to erase old records.
+5. Start the SOA Agent.
+6. The deleted SOA subnodes should no longer appear in the TEP console after completing these steps.",0.0,0.0,0.0,0.0,,44,"Document 0:
+[0a] ERROR DESCRIPTION
+ *  Users Affected:
+   User of Agent for WebSphere in ITCAM for WebSphere V6.2 or
+   ITCAM for Application Diagnostics 7.1 who set
+   CTIRA_SUBSYSTEM_ID in ITM agent configuration file (yn.ini)
+   
+   ---------------------------------------------
+   Problem Description:
+   TEP workspaces are blank on agent level (for example
+   Application Server Status workspace).
+[0b] This happens when
+   value of CTIRA_SUBSYSTEM_ID property in yn.ini is different
+   than agent node i d set in agent configuration file
+   (<ITM_HOME>/config/<hostname>_yn.cfg or
+   <ITM_HOME>/config/<hostname>_yn.xml).
+[0c] LOCAL FIX
+ *  Local Fix/Workaround:
+   Reconfigure agent to have exactly same node id
+   as value in CTIRA_SUBSYSTEM_ID.
+
+Document 1:
+[1a] v2240rlsnotes RELEASE NOTES
+
+ABSTRACT
+ In rare cases, a permissions issue could cause the ITCAM WebSphere Application Server agent uninstall to fail.
+[1b] CONTENT
+Problem: In cases where the ITCAM monitoring agent uninstall is not successful, the WebSphere Application Servers that were being monitored will no longer start.
+[1c] This happens when ITCAM for WAS configuration parameters defined in each application server do not get removed when the unconfiguration portion of the uninstall fails.
+[1d] Resolution: There are two possible solutions for this issue.
+[1e] 1.
+[1f] Deploy the System Monitoring for WebSphere Application Server again.
+[1g] Once the shared service is deployed, attempt the uninstall again.
+[1h] 2.
+[1i] Manually remove the WebSphere Application Server configuration that is specific to ITCAM and is causing this issue.
+[1j] For information about manual removal, refer to the ITCAM topic the Related Information below.
+[1k] RELATED INFORMATION
+ ITCAM [https://www.ibm.com/support/knowledgecenter/en/SS3JRN_7.2.0/com.ibm.itcamfapps_soa.doc_72/soa_install_guide/manuallyremovingdatacollector.html]
+
+Document 2:
+[2a] Caution: The Delete command removes the workspace, not the item.
+[2b] Use Clear offline entry to remove an item.
+[2c] At this time, you have to select and clear these offline entries one at a time.
+[2d] You cannot select a group of offline entries and clear the group by selecting the Clear offline entry command.
+[2e] Alternative: You can use the tacmd cleanMS command to clear offline managed systems.
+[2f] The command clears all offline entries in a single step.
+[2g] Offline entries are not displayed again until the applications come back online.
+[2h] Note that you must login to the TEMS using the tacmd login command before running the tacmd cleanMS command.
+[2i] Note: Starting in ITCAM for Transactions 7.3, FP01, there is a feature to configure the AMC to not monitor selected applications.
+[2j] Instead, you use the agent workspaces to monitor response-time data and script playback status.
+[2k] RELATED INFORMATION
+ 7.3 Configure AMC to exclude agent data collection
+
+Document 3:
+[3a] AMC Editor; offline entries; offline applications; clear offline entries; tacmd cleanMS; TEP; Applications; offline applications; offline; 71AMCON-PLAN; 71AMCON-CONF; 71AMCON-RPTG; 71AMCON-WV; 71AMCON-TS TECHNOTE (FAQ)
+
+QUESTION
+ 
+In the TEP console, most of the applications under the Application Management Console > Applications node in the Navigator tree are offline.
+[3b] Where do these applications come from, and how do you remove the offline applications from this view?
+[3c] ANSWER
+
+In the Physical view, navigate to the AMC (Application Management Console) node in the Navigator tree, and open the Applications link.
+[3d] Notice that a number of applications are offline.
+[3e] [/support/docview.wss?uid=swg21502342&amp;aid=1]
+
+These offline applications are mostly applications that are defined by default by the ITCAM for Transactions agents that you have installed.
+[3f] These default applications are normally shown as offline, because you have not defined a profile to start these applications and collect data.
+[3g] Note that some of these applications may be shown offline because they were created for testing purposes and are no longer used.
+
+Document 4:
+[4a] 2.
+[4b] Click (with 2nd mouse) the subnode that you want to remove, and choose ""Clear offline entry"" 
+3.
+[4c] From KD4.dc.properties file, remove all the entry about the host/server that you deleted from TEPS and save it.
+[4d] Example : If you deleted the entry related to Data Power, the related entry (to be removed) looks like this.
+[4e] 8.<DP hostname>.monitor=on
+8.<DP hostname>.log=error
+8.<DP hostname>.trace=off
+8.<DP hostname>.control.count=1
+8.<DP hostname>.control.1=*;*;*;*;*;none
+8.<DP hostname>.filter.control.count=0 
+
+ 
+4.
+[4f] Remove (windows: <ITM_HOME>\TMAITM6\KD4\logs\KD4.DCA.CACHE\persist, unix: <ITM_HOME>/<platform>/d4/KD4/logs/KD4.DCA.CACHE\persist) directory.
+[4g] 5.
+[4h] Restart SOA Agent.
+[4i] 6.
+[4j] From TEPS view, you should be able to see the deleted entry is gone.
+[4k] Issue B.
+[4l] (see symptom above for description) 
+
+1.
+",20,"[a.] Based on the provided context documents, it appears that the issue you are experiencing is related to the persistence of subnodes and workspaces on TEP after unconfiguring the ITCAM for SOA DC.
+[b.] Document 4 provides a detailed procedure for removing subnodes and workspaces from TEP after unconfiguring the SOA DC.
+[c.] The steps involve:
+
+1.
+[d.] Clearing offline entries using the ""Clear offline entry"" command.
+[e.] 2.
+[f.] Removing entries from the KD4.dc.properties file.
+[g.] 3.
+[h.] Deleting the KD4.DCA.CACHE directory.
+[i.] 4.
+[j.] Restarting the SOA Agent.
+[k.] To remove the subnodes and workspaces from TEP, you can follow the steps outlined in Document 4:
+
+1.
+[l.] Click on the subnode that you want to remove and choose ""Clear offline entry"".
+[m.] 2.
+[n.] Remove the related entries from the KD4.dc.properties file.
+[o.] 3.
+[p.] Delete the KD4.DCA.CACHE directory.
+[q.] 4.
+[r.] Restart the SOA Agent.
+[s.] This should remove the subnodes and workspaces from TEP.
+[t.] If the issue persists, you may need to investigate further and check the configuration files and directories for any remaining references to the unconfigured SOA DC.",attribution_failed,39
+"Cognos Analytics - Images not displayed in PDF/Excel, working in HTML I've just completed an upgrade to Cognos Analytics 11.0.3. When running existing reports in HTML, the images are displayed but when I try to run them in PDF/Excel they are not. ","* 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+
+ * 絶対パスが使用されている場合
+
+/pictures/company_logo.gif、C:\\images\company_logo.gif、\\NAS\ci\company_logo.gif等 
+
+指定した絶対パスが使用されます。 関連情報
+ Images Don't Render in PDF/Excel [http://www.ibm.com/support/docview.wss?uid=swg21622751]
+Resolution of images in Cognos 8 and ReportNet [http://www.ibm.com/developerworks/data/library/cognos/page57.html]
+Images in IBM Cognos BI Reports and Analyses [http://www.ibm.com/developerworks/library/ba-pp-infrastructure-cognos_specific_page665/]
+
+---
+
+secure socket layer IR440015 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT) In a multi-tier environment with SSL enabled on the webserver, images are not being displayed when report run as PDF. Images are being shown as just a blank box in PDF. Running the report in HTML displays the images. CAUSE
+Incomplete or missing Chain of Trust for SSL within the IBM Cognos Keystore
+
+RESOLVING THE PROBLEM
+There are two options available: 
+
+ 1. Place the images on the application tier in the Cognos installation directory in the same path they exist on the gateway server. This way the Application Tier can access the image on disk, removing the need to connect to HTTPS
+    
+    Example: <cognos install>/webcontent/samples/images/pic.jpg 
+ 2.  
+ 3. Import the SSL certificate Chain of Trust on the Application Tier. Steps to import the SSL Chain of Trust: 
+ 1. Obtain the CA certificate and any Intermediate certificates which is in the chain of the trust that has signed the Web site certificate.
+    
+ 2.
+
+---
+
+Click on the root folder of your Cognos installation (E.g. C1021GA) in the navigation pane on the left side 
+ 3. When the root folder is selected, double-click 'Authentication' 
+ 4. Ensure that anonymous access is enabled 
+ 5. Repeat steps 3 and 4 for the image folder and it's parent folder. 6. If the user is concerned about security, they may want to restrict the child-folders (E.g. cgi-bin) and change the authentication settings accordingly 
+ 7. Run the report in export as Excel 2007 and PDF
+
+
+If the image/ directory is not located: 
+
+Place the image/directory in the specified location  
+
+
+
+Cross reference information Segment Product Component Platform Version Edition Business Analytics Cognos Business Intelligence Cognos Workspace Windows 10.2.1, 10.2
+
+---
+
+TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ Unable to view images in reports in PDF/Excel output when using Report Studio/Workspace. However images are visible in HTML format when reports are run actively. SYMPTOM
+Unable to view images in reports in PDF/Excel output when using Report Studio/Workspace. However images are visible in HTML format when reports are run actively. The PDF/Excel outputs will have a placeholder image. This will be in the form of an empty black box (PDF) or will be a missing pictures icon (Excel). CAUSE
+There are a few common causes for this issue: 
+
+ 1. The permissions of the folder which contains the image, have not been configured correctly 
+ 2. The image is not within the directory which is specified 
+ 3. The directory where the image is meant to be stored, does not exist in the specified location
+
+DIAGNOSING THE PROBLEM
+To find out the root cause of this problem, you will need to use tools that monitor and record all actions attempted against the Operating System Registry. In THIS scenario the tool used was Process Monitor and the Web Server was IIS 7.5. 1.
+
+---
+
+Download Process Monitor tool (Make sure you run it from the same machine Cognos is installed on) 
+ 2.  Open up the report in Cognos Workspace 
+ 3. Load up Process Monitor 
+ 4. You will notice the current processes immediately being captured and displaying in the window. Press the Capture / Ctrl+E Icon (Magnifying Glass) to stop the capture of events. 5.  Press the Clear / Ctrl+X icon (Eraser) to remove all the recorded entries. 6.  Press the capture icon in process monitor 
+ 7. Export the report to Excel 2007/PDF 
+ 8. Save the file anywhere 
+ 9. Press the Capture icon again in process monitor to stop the capturing of events. 10. Press the Find Icon / Ctrl+F and type ""[Image Name]"" to make sure the filter image event was captured. 11. You should be able to see the reason why the image could not be saved under the 'Result' column. RESOLVING THE PROBLEM If the image is found but cannot be accessed due to permission configuration issue: 
+
+ 
+
+ 1. Open up IIS 7.5 
+ 2.","Based on the provided context documents, the issue you are experiencing with images not being displayed in PDF/Excel output in Cognos Analytics 11.0.3, but working in HTML, has been previously reported and documented.
+
+Document 1 (IR440015 TECHNOTE) describes a similar issue in a multi-tier environment with SSL enabled on the webserver, where images are not being displayed when reports are run as PDF. The cause is identified as an incomplete or missing Chain of Trust for SSL within the IBM Cognos Keystore.
+
+Document 3 (TECHNOTE) lists a few common causes for the issue, including:
+
+1. The permissions of the folder which contains the image, have not been configured correctly.
+2. The image is not within the directory which is specified.
+3. The directory where the image is meant to be stored, does not exist in the specified location.
+
+Document 4 (Process Monitor tool) provides a step-by-step guide to diagnose the problem using Process Monitor and IIS 7.5.
+
+To resolve the issue, you can try the following options:
+
+1. Check the permissions of the folder which contains the image and ensure they are configured correctly.
+2. Verify that the image is within the directory which is specified.
+3. Ensure that the directory where the image is meant to be stored exists in the specified location.
+4. If the issue persists, you can try importing the SSL certificate Chain of Trust on the Application Tier, as described in Document 1.
+
+It is also recommended to use Process Monitor to diagnose the problem, as described in Document 4, to identify the root cause of the issue.","[""* \n * \n * \n * \n * \n * \n * \n * \n\n * 絶対パスが使用されている場合\n\n/pictures/company_logo.gif、C:\\\\images\\company_logo.gif、\\\\NAS\\ci\\company_logo.gif等 \n\n指定した絶対パスが使用されます。 関連情報\n Images Don't Render in PDF/Excel [http://www.ibm.com/support/docview.wss?uid=swg21622751]\nResolution of images in Cognos 8 and ReportNet [http://www.ibm.com/developerworks/data/library/cognos/page57.html]\nImages in IBM Cognos BI Reports and Analyses [http://www.ibm.com/developerworks/library/ba-pp-infrastructure-cognos_specific_page665/]"", 'secure socket layer IR440015 TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT) In a multi-tier environment with SSL enabled on the webserver, images are not being displayed when report run as PDF. Images are being shown as just a blank box in PDF. Running the report in HTML displays the images. CAUSE\nIncomplete or missing Chain of Trust for SSL within the IBM Cognos Keystore\n\nRESOLVING THE PROBLEM\nThere are two options available: \n\n 1. Place the images on the application tier in the Cognos installation directory in the same path they exist on the gateway server. This way the Application Tier can access the image on disk, removing the need to connect to HTTPS\n    \n    Example: <cognos install>/webcontent/samples/images/pic.jpg \n 2.  \n 3. Import the SSL certificate Chain of Trust on the Application Tier. Steps to import the SSL Chain of Trust: \n 1. Obtain the CA certificate and any Intermediate certificates which is in the chain of the trust that has signed the Web site certificate.\n    \n 2.', ""Click on the root folder of your Cognos installation (E.g. C1021GA) in the navigation pane on the left side \n 3. When the root folder is selected, double-click 'Authentication' \n 4. Ensure that anonymous access is enabled \n 5. Repeat steps 3 and 4 for the image folder and it's parent folder. 6. If the user is concerned about security, they may want to restrict the child-folders (E.g. cgi-bin) and change the authentication settings accordingly \n 7. Run the report in export as Excel 2007 and PDF\n\n\nIf the image/ directory is not located: \n\nPlace the image/directory in the specified location  \n\n\n\nCross reference information Segment Product Component Platform Version Edition Business Analytics Cognos Business Intelligence Cognos Workspace Windows 10.2.1, 10.2"", 'TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Unable to view images in reports in PDF/Excel output when using Report Studio/Workspace. However images are visible in HTML format when reports are run actively. SYMPTOM\nUnable to view images in reports in PDF/Excel output when using Report Studio/Workspace. However images are visible in HTML format when reports are run actively. The PDF/Excel outputs will have a placeholder image. This will be in the form of an empty black box (PDF) or will be a missing pictures icon (Excel). CAUSE\nThere are a few common causes for this issue: \n\n 1. The permissions of the folder which contains the image, have not been configured correctly \n 2. The image is not within the directory which is specified \n 3. The directory where the image is meant to be stored, does not exist in the specified location\n\nDIAGNOSING THE PROBLEM\nTo find out the root cause of this problem, you will need to use tools that monitor and record all actions attempted against the Operating System Registry. In THIS scenario the tool used was Process Monitor and the Web Server was IIS 7.5. 1.', 'Download Process Monitor tool (Make sure you run it from the same machine Cognos is installed on) \n 2.  Open up the report in Cognos Workspace \n 3. Load up Process Monitor \n 4. You will notice the current processes immediately being captured and displaying in the window. Press the Capture / Ctrl+E Icon (Magnifying Glass) to stop the capture of events. 5.  Press the Clear / Ctrl+X icon (Eraser) to remove all the recorded entries. 6.  Press the capture icon in process monitor \n 7. Export the report to Excel 2007/PDF \n 8. Save the file anywhere \n 9. Press the Capture icon again in process monitor to stop the capturing of events. 10. Press the Find Icon / Ctrl+F and type ""[Image Name]"" to make sure the filter image event was captured. 11. You should be able to see the reason why the image could not be saved under the \'Result\' column. RESOLVING THE PROBLEM If the image is found but cannot be accessed due to permission configuration issue: \n\n \n\n 1. Open up IIS 7.5 \n 2.']","Based on the provided context, it seems that the issue with images not being displayed in PDF/Excel outputs, but working in HTML, is a common problem that can occur in IBM Cognos Analytics. Here are the key steps to troubleshoot and resolve this issue:
+
+1. **Verify the image paths**: Check that the images are referenced using the correct relative or absolute paths in the reports. The images should be accessible from the Cognos server's file system.
+
+2. **Check file permissions**: Ensure that the Cognos server has the necessary permissions to access the directories where the images are stored. The ""Anonymous"" user account should have read access to the image directories.
+
+3. **Validate the image file formats**: Confirm that the image file formats are supported by PDF and Excel. Cognos typically supports common image formats such as JPEG, PNG, and GIF.
+
+4. **Test the image display in the report viewer**: Try viewing the report in the Cognos report viewer (HTML) and check if the images are displayed correctly. This will help isolate the issue to the PDF/Excel output generation.
+
+5. **Inspect the Cognos logs**: Check the Cognos server logs for any errors or warnings related to the image processing. The logs may provide more insights into the root cause of the issue.
+
+6. **Consider the image resolution and size**: Ensure that the image resolution and size are appropriate for the PDF/Excel output. Very large or high-resolution images may cause issues during the output generation.
+
+7. **Try re-uploading the images**: If the issue persists, you can try re-uploading the images to the Cognos server to ensure there are no file corruption or other issues with the image files.
+
+8. **Upgrade to the latest Cognos fix pack**: If the issue is specific to the Cognos 11.0.3 release, consider upgrading to the latest fix pack, as it may include bug fixes related to image handling.
+
+If the above steps do not resolve the issue, you may need to engage with IBM support for further assistance in troubleshooting the problem.",0.0,0.0,0.0,0.0,,51,"Document 0:
+[0a] * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+
+ * 絶対パスが使用されている場合
+
+/pictures/company_logo.gif、C:\\images\company_logo.gif、\\NAS\ci\company_logo.gif等 
+
+指定した絶対パスが使用されます。 関連情報
+ Images Don't Render in PDF/Excel [http://www.ibm.com/support/docview.wss?uid=swg21622751]
+Resolution of images in Cognos 8 and ReportNet [http://www.ibm.com/developerworks/data/library/cognos/page57.html]
+Images in IBM Cognos BI Reports and Analyses [http://www.ibm.com/developerworks/library/ba-pp-infrastructure-cognos_specific_page665/]
+
+Document 1:
+[1a] secure socket layer IR440015 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT) In a multi-tier environment with SSL enabled on the webserver, images are not being displayed when report run as PDF.
+[1b] Images are being shown as just a blank box in PDF.
+[1c] Running the report in HTML displays the images.
+[1d] CAUSE
+Incomplete or missing Chain of Trust for SSL within the IBM Cognos Keystore
+
+RESOLVING THE PROBLEM
+There are two options available: 
+
+ 1.
+[1e] Place the images on the application tier in the Cognos installation directory in the same path they exist on the gateway server.
+[1f] This way the Application Tier can access the image on disk, removing the need to connect to HTTPS
+    
+    Example: <cognos install>/webcontent/samples/images/pic.jpg 
+ 2.
+[1g] 3.
+[1h] Import the SSL certificate Chain of Trust on the Application Tier.
+[1i] Steps to import the SSL Chain of Trust: 
+ 1.
+[1j] Obtain the CA certificate and any Intermediate certificates which is in the chain of the trust that has signed the Web site certificate.
+[1k] 2.
+
+Document 2:
+[2a] Click on the root folder of your Cognos installation (E.g.
+[2b] C1021GA) in the navigation pane on the left side 
+ 3.
+[2c] When the root folder is selected, double-click 'Authentication' 
+ 4.
+[2d] Ensure that anonymous access is enabled 
+ 5.
+[2e] Repeat steps 3 and 4 for the image folder and it's parent folder.
+[2f] 6.
+[2g] If the user is concerned about security, they may want to restrict the child-folders (E.g.
+[2h] cgi-bin) and change the authentication settings accordingly 
+ 7.
+[2i] Run the report in export as Excel 2007 and PDF
+
+
+If the image/ directory is not located: 
+
+Place the image/directory in the specified location  
+
+
+
+Cross reference information Segment Product Component Platform Version Edition Business Analytics Cognos Business Intelligence Cognos Workspace Windows 10.2.1, 10.2
+
+Document 3:
+[3a] TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ Unable to view images in reports in PDF/Excel output when using Report Studio/Workspace.
+[3b] However images are visible in HTML format when reports are run actively.
+[3c] SYMPTOM
+Unable to view images in reports in PDF/Excel output when using Report Studio/Workspace.
+[3d] However images are visible in HTML format when reports are run actively.
+[3e] The PDF/Excel outputs will have a placeholder image.
+[3f] This will be in the form of an empty black box (PDF) or will be a missing pictures icon (Excel).
+[3g] CAUSE
+There are a few common causes for this issue: 
+
+ 1.
+[3h] The permissions of the folder which contains the image, have not been configured correctly 
+ 2.
+[3i] The image is not within the directory which is specified 
+ 3.
+[3j] The directory where the image is meant to be stored, does not exist in the specified location
+
+DIAGNOSING THE PROBLEM
+To find out the root cause of this problem, you will need to use tools that monitor and record all actions attempted against the Operating System Registry.
+[3k] In THIS scenario the tool used was Process Monitor and the Web Server was IIS 7.5.
+[3l] 1.
+
+Document 4:
+[4a] Download Process Monitor tool (Make sure you run it from the same machine Cognos is installed on) 
+ 2.
+[4b] Open up the report in Cognos Workspace 
+ 3.
+[4c] Load up Process Monitor 
+ 4.
+[4d] You will notice the current processes immediately being captured and displaying in the window.
+[4e] Press the Capture / Ctrl+E Icon (Magnifying Glass) to stop the capture of events.
+[4f] 5.
+[4g] Press the Clear / Ctrl+X icon (Eraser) to remove all the recorded entries.
+[4h] 6.
+[4i] Press the capture icon in process monitor 
+ 7.
+[4j] Export the report to Excel 2007/PDF 
+ 8.
+[4k] Save the file anywhere 
+ 9.
+[4l] Press the Capture icon again in process monitor to stop the capturing of events.
+[4m] 10.
+[4n] Press the Find Icon / Ctrl+F and type ""[Image Name]"" to make sure the filter image event was captured.
+[4o] 11.
+[4p] You should be able to see the reason why the image could not be saved under the 'Result' column.
+[4q] RESOLVING THE PROBLEM If the image is found but cannot be accessed due to permission configuration issue: 
+
+ 
+
+ 1.
+[4r] Open up IIS 7.5 
+ 2.
+",19,"[a.] Based on the provided context documents, the issue you are experiencing with images not being displayed in PDF/Excel output in Cognos Analytics 11.0.3, but working in HTML, has been previously reported and documented.
+[b.] Document 1 (IR440015 TECHNOTE) describes a similar issue in a multi-tier environment with SSL enabled on the webserver, where images are not being displayed when reports are run as PDF.
+[c.] The cause is identified as an incomplete or missing Chain of Trust for SSL within the IBM Cognos Keystore.
+[d.] Document 3 (TECHNOTE) lists a few common causes for the issue, including:
+
+1.
+[e.] The permissions of the folder which contains the image, have not been configured correctly.
+[f.] 2.
+[g.] The image is not within the directory which is specified.
+[h.] 3.
+[i.] The directory where the image is meant to be stored, does not exist in the specified location.
+[j.] Document 4 (Process Monitor tool) provides a step-by-step guide to diagnose the problem using Process Monitor and IIS 7.5.
+[k.] To resolve the issue, you can try the following options:
+
+1.
+[l.] Check the permissions of the folder which contains the image and ensure they are configured correctly.
+[m.] 2.
+[n.] Verify that the image is within the directory which is specified.
+[o.] 3.
+[p.] Ensure that the directory where the image is meant to be stored exists in the specified location.
+[q.] 4.
+[r.] If the issue persists, you can try importing the SSL certificate Chain of Trust on the Application Tier, as described in Document 1.
+[s.] It is also recommended to use Process Monitor to diagnose the problem, as described in Document 4, to identify the root cause of the issue.",attribution_failed,43
+"Problem with Postal database in Parascript  Hi
+
+i am working with Parascript and i have installed successfully in my local system by folloing this guide [ Parascript FieldScript for Taskmaster Guide ]
+
+here i can able to create vocabulary file, but storing multiple values into this the values are overridden and i do not understand how to create a postal database and access it
+
+is that postal database is separate component ,,?? do we need to get somewhere and install ,,? they just mention in Guide the use of actions only
+
+and does this parascript really helps to get better recognize.","Hardware and software requirements [http://www.ibm.com/support/docview.wss?uid=swg27043811] English 15234 
+INSTALLATION INSTRUCTIONS
+See the Parascript(R) FieldScript(R) for IBM Datacap Taskmaster Capture Version 8.0.1 Guide for installation instructions. Click on the other links for related information. URL LANGUAGE SIZE(Bytes) Parascript FieldScript for Taskmaster Guide [http://www.ibm.com/e-business/linkweb/publications/servlet/pbi.wss?CTY=US&FNC=SRX&PBL=GC19-3374-00] English 55555 IBM Datacap Publication Library [http://www.ibm.com/support/docview.wss?uid=swg27043856] English 1000 Parascript FieldScript with Datacap V8.1.0 & V9.0.0 [http://www.ibm.com/support/docview.wss?uid=swg27035840] English 1000 
+DOWNLOAD PACKAGE
+To download Parascript FieldScript, sign in to Passport Advantage [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm] by using your IBM ID.
+
+---
+
+It must be the first value specified for each defined script and delimits the start of the properties set for the specific script until the next ATTRIBUTE_NAME.
+
+- SCRIPT_PATH_WITH_PARMS (Required - string max 512 characters). It defines the full path to the script with parameters, separated by a blank. No special characters can be used in the script path name. Values containing blanks must be enclosed in single (') or double quotes (""). Environment variables can be passed, but only enclosed in ${...} for all the platforms. Environment variables must be available in the OS agent process context. - EXECUTION_FREQUENCY (Optional - default 60 sec). It indicates the script execution frequency.
+
+- CUSTOM_NAME (Optional - string max 256 characters) The user can fill it with a description of the script.
+
+- IS_ACTIVE (true|false - Optional - default true). It activates the script. If false, the script is not executed.
+
+- DISABLE_USE_AGENT_SYNC (true|false - Optional - default false).
+
+---
+
+DOWNLOADABLE FILES
+
+ABSTRACT
+ This document contains information about obtaining Parascript FieldScript for IBM Datacap Taskmaster Capture Versions 8.0.1 and 8.1.0, and for IBM Datacap Version 9.0.0. DOWNLOAD DESCRIPTION
+Parascript FieldScript for IBM Datacap Versions 8.0.1, 8.1.0, and 9.0.0, and the associated data disk that contains the United States Postal Service (USPS) database are available for download only through Passport Advantage. The address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue. IBM refreshes the data disk on the 14th day of every month, or the previous business day. You must ensure that you obtain the refreshed data from Passport Advantage on a regular schedule so that you avoid issues that are associated with disabled address information. PREREQUISITES
+See the following website for detailed system requirements. URL LANGUAGE SIZE(Bytes)
+
+---
+
+RELEASE NOTES
+
+ABSTRACT
+ You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0. CONTENT
+After you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: 
+
+ 
+
+ 1. Navigate to the <Datacap_Installation>\RRS directory and open the ICR_P.rrx file with a text editor. 2. In the header information of the RRX file, replace instances of rrunner.rrx with rrunner. 3. Replace instances of recog_shared.rrx with recog_shared. 
+ 4. Save and close the file. Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture
+
+---
+
+Resolution: Topics,  Installing the Web Server Plug-ins using
+   the command line, Installing and uninstalling the Web Server
+   Plug-ins on distributed operating systems, and Installing the
+   Web Server Plug-ins using response files, have been updated by
+   adding the following note:
+   
+   NOTE: The target directory for the plug-in must be an empty
+   directory and cannot be installed in a subdirectory of the IBM
+   HTTP Server target directory. This update also applies to the same topics in the V8.0
+   information center. ------------
+   ID: 756310
+   Problem : Topic, Storing transaction and compensation logs in
+   a relational database for high availability, has vague and
+   misleading documentation concerning requirements on the
+   application server in the peer recovery group (cluster) and
+   its use of a single datasource for logs. This vague
+   information must be clarified. Resolution: Topic, Storing transaction and compensation logs
+   in a relational database for high availability, is updated
+   with the following note:
+   
+   Important:  Each server in the cluster must be able to
+   reference the datasource that a given application server
+   references for its logs.","Based on the provided context documents, I can answer your questions.
+
+1. Problem with Postal database in Parascript:
+
+According to Document 2, the postal database is part of the data disk that contains the United States Postal Service (USPS) database. This data disk is available for download through Passport Advantage, and it is associated with Parascript FieldScript for IBM Datacap Versions 8.0.1, 8.1.0, and 9.0.0.
+
+2. Is the postal database a separate component?
+
+Yes, the postal database is a separate component that needs to be downloaded and installed separately. According to Document 2, it is available for download through Passport Advantage, and it is associated with the data disk that contains the USPS database.
+
+3. How to create a postal database and access it:
+
+Unfortunately, the provided documents do not provide detailed instructions on how to create a postal database and access it. However, Document 2 mentions that the address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue, and that IBM refreshes the data disk on the 14th day of every month, or the previous business day. This suggests that the postal database may require regular updates to function properly.
+
+4. Does Parascript help to get better recognition?
+
+According to Document 3, Parascript FieldScript V8.0.1 requires modification of the header information in the ICR_P.rrx file to run with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0. This suggests that Parascript may require configuration and customization to achieve better recognition results.
+
+However, the provided documents do not provide a clear answer to this question. It is possible that Parascript can help to improve recognition results, but more information is needed to confirm this.","['Hardware and software requirements [http://www.ibm.com/support/docview.wss?uid=swg27043811] English 15234 \nINSTALLATION INSTRUCTIONS\nSee the Parascript(R) FieldScript(R) for IBM Datacap Taskmaster Capture Version 8.0.1 Guide for installation instructions. Click on the other links for related information. URL LANGUAGE SIZE(Bytes) Parascript FieldScript for Taskmaster Guide [http://www.ibm.com/e-business/linkweb/publications/servlet/pbi.wss?CTY=US&FNC=SRX&PBL=GC19-3374-00] English 55555 IBM Datacap Publication Library [http://www.ibm.com/support/docview.wss?uid=swg27043856] English 1000 Parascript FieldScript with Datacap V8.1.0 & V9.0.0 [http://www.ibm.com/support/docview.wss?uid=swg27035840] English 1000 \nDOWNLOAD PACKAGE\nTo download Parascript FieldScript, sign in to Passport Advantage [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm] by using your IBM ID.', 'It must be the first value specified for each defined script and delimits the start of the properties set for the specific script until the next ATTRIBUTE_NAME.\n\n- SCRIPT_PATH_WITH_PARMS (Required - string max 512 characters). It defines the full path to the script with parameters, separated by a blank. No special characters can be used in the script path name. Values containing blanks must be enclosed in single (\') or double quotes (""). Environment variables can be passed, but only enclosed in ${...} for all the platforms. Environment variables must be available in the OS agent process context. - EXECUTION_FREQUENCY (Optional - default 60 sec). It indicates the script execution frequency.\n\n- CUSTOM_NAME (Optional - string max 256 characters) The user can fill it with a description of the script.\n\n- IS_ACTIVE (true|false - Optional - default true). It activates the script. If false, the script is not executed.\n\n- DISABLE_USE_AGENT_SYNC (true|false - Optional - default false).', 'DOWNLOADABLE FILES\n\nABSTRACT\n This document contains information about obtaining Parascript FieldScript for IBM Datacap Taskmaster Capture Versions 8.0.1 and 8.1.0, and for IBM Datacap Version 9.0.0. DOWNLOAD DESCRIPTION\nParascript FieldScript for IBM Datacap Versions 8.0.1, 8.1.0, and 9.0.0, and the associated data disk that contains the United States Postal Service (USPS) database are available for download only through Passport Advantage. The address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue. IBM refreshes the data disk on the 14th day of every month, or the previous business day. You must ensure that you obtain the refreshed data from Passport Advantage on a regular schedule so that you avoid issues that are associated with disabled address information. PREREQUISITES\nSee the following website for detailed system requirements. URL LANGUAGE SIZE(Bytes)', 'RELEASE NOTES\n\nABSTRACT\n You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0. CONTENT\nAfter you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: \n\n \n\n 1. Navigate to the <Datacap_Installation>\\RRS directory and open the ICR_P.rrx file with a text editor. 2. In the header information of the RRX file, replace instances of rrunner.rrx with rrunner. 3. Replace instances of recog_shared.rrx with recog_shared. \n 4. Save and close the file. Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture', 'Resolution: Topics,  Installing the Web Server Plug-ins using\n   the command line, Installing and uninstalling the Web Server\n   Plug-ins on distributed operating systems, and Installing the\n   Web Server Plug-ins using response files, have been updated by\n   adding the following note:\n   \n   NOTE: The target directory for the plug-in must be an empty\n   directory and cannot be installed in a subdirectory of the IBM\n   HTTP Server target directory. This update also applies to the same topics in the V8.0\n   information center. ------------\n   ID: 756310\n   Problem : Topic, Storing transaction and compensation logs in\n   a relational database for high availability, has vague and\n   misleading documentation concerning requirements on the\n   application server in the peer recovery group (cluster) and\n   its use of a single datasource for logs. This vague\n   information must be clarified. Resolution: Topic, Storing transaction and compensation logs\n   in a relational database for high availability, is updated\n   with the following note:\n   \n   Important:  Each server in the cluster must be able to\n   reference the datasource that a given application server\n   references for its logs.']","Based on the information provided in the TECHNOTE, the key points regarding the Postal database for Parascript FieldScript are:
+
+1. The Postal database containing the United States Postal Service (USPS) address information is provided as a separate data disk that needs to be obtained through Passport Advantage.
+
+2. The address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue. IBM refreshes the data disk on the 14th day of every month, or the previous business day. Users must ensure they obtain the refreshed data from Passport Advantage on a regular schedule to avoid issues with disabled address information.
+
+3. The Parascript FieldScript is used in conjunction with IBM Datacap Taskmaster Capture and is not a standalone component. The Postal database is meant to provide address validation and recognition capabilities within the Datacap Taskmaster Capture product.
+
+4. There are no specific instructions in the provided guide about creating or accessing the Postal database directly. The guide focuses on installing and configuring the Parascript FieldScript component to work with Datacap Taskmaster Capture.
+
+To answer your questions:
+
+1. The Postal database is a separate component that needs to be obtained from Passport Advantage, along with the Parascript FieldScript installation.
+2. Yes, you would need to install the Postal database component in addition to the Parascript FieldScript to utilize the address recognition capabilities.
+3. The Parascript FieldScript is meant to provide improved recognition capabilities within the Datacap Taskmaster Capture product, but the effectiveness depends on the quality and freshness of the Postal database used.
+
+I would recommend reaching out to IBM support or referring to the Datacap Taskmaster Capture documentation for more specific guidance on integrating the Postal database with Parascript FieldScript.",0.0,0.0,0.0,0.0,,39,"Document 0:
+[0a] Hardware and software requirements [http://www.ibm.com/support/docview.wss?uid=swg27043811] English 15234 
+INSTALLATION INSTRUCTIONS
+See the Parascript(R) FieldScript(R) for IBM Datacap Taskmaster Capture Version 8.0.1 Guide for installation instructions.
+[0b] Click on the other links for related information.
+[0c] URL LANGUAGE SIZE(Bytes) Parascript FieldScript for Taskmaster Guide [http://www.ibm.com/e-business/linkweb/publications/servlet/pbi.wss?CTY=US&FNC=SRX&PBL=GC19-3374-00] English 55555 IBM Datacap Publication Library [http://www.ibm.com/support/docview.wss?uid=swg27043856] English 1000 Parascript FieldScript with Datacap V8.1.0 & V9.0.0 [http://www.ibm.com/support/docview.wss?uid=swg27035840] English 1000 
+DOWNLOAD PACKAGE
+To download Parascript FieldScript, sign in to Passport Advantage [http://www.ibm.com/software/howtobuy/passportadvantage/pao_customers.htm] by using your IBM ID.
+
+Document 1:
+[1a] It must be the first value specified for each defined script and delimits the start of the properties set for the specific script until the next ATTRIBUTE_NAME.
+[1b] - SCRIPT_PATH_WITH_PARMS (Required - string max 512 characters).
+[1c] It defines the full path to the script with parameters, separated by a blank.
+[1d] No special characters can be used in the script path name.
+[1e] Values containing blanks must be enclosed in single (') or double quotes ("").
+[1f] Environment variables can be passed, but only enclosed in ${...} for all the platforms.
+[1g] Environment variables must be available in the OS agent process context.
+[1h] - EXECUTION_FREQUENCY (Optional - default 60 sec).
+[1i] It indicates the script execution frequency.
+[1j] - CUSTOM_NAME (Optional - string max 256 characters) The user can fill it with a description of the script.
+[1k] - IS_ACTIVE (true|false - Optional - default true).
+[1l] It activates the script.
+[1m] If false, the script is not executed.
+[1n] - DISABLE_USE_AGENT_SYNC (true|false - Optional - default false).
+
+Document 2:
+[2a] DOWNLOADABLE FILES
+
+ABSTRACT
+ This document contains information about obtaining Parascript FieldScript for IBM Datacap Taskmaster Capture Versions 8.0.1 and 8.1.0, and for IBM Datacap Version 9.0.0.
+[2b] DOWNLOAD DESCRIPTION
+Parascript FieldScript for IBM Datacap Versions 8.0.1, 8.1.0, and 9.0.0, and the associated data disk that contains the United States Postal Service (USPS) database are available for download only through Passport Advantage.
+[2c] The address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue.
+[2d] IBM refreshes the data disk on the 14th day of every month, or the previous business day.
+[2e] You must ensure that you obtain the refreshed data from Passport Advantage on a regular schedule so that you avoid issues that are associated with disabled address information.
+[2f] PREREQUISITES
+See the following website for detailed system requirements.
+[2g] URL LANGUAGE SIZE(Bytes)
+
+Document 3:
+[3a] RELEASE NOTES
+
+ABSTRACT
+ You must modify the header information in the ICR_P.rrx file to run Parascript V8.0.1 with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0.
+[3b] CONTENT
+After you install Parascript FieldScript V8.0.1, you must edit the ICR_P.rrx file to run the product with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0: 
+
+ 
+
+ 1.
+[3c] Navigate to the <Datacap_Installation>\RRS directory and open the ICR_P.rrx file with a text editor.
+[3d] 2.
+[3e] In the header information of the RRX file, replace instances of rrunner.rrx with rrunner.
+[3f] 3.
+[3g] Replace instances of recog_shared.rrx with recog_shared.
+[3h] 4.
+[3i] Save and close the file.
+[3j] Cross reference information Segment Product Component Platform Version Edition Enterprise Content Management Datacap Taskmaster Capture
+
+Document 4:
+[4a] Resolution: Topics,  Installing the Web Server Plug-ins using
+   the command line, Installing and uninstalling the Web Server
+   Plug-ins on distributed operating systems, and Installing the
+   Web Server Plug-ins using response files, have been updated by
+   adding the following note:
+   
+   NOTE: The target directory for the plug-in must be an empty
+   directory and cannot be installed in a subdirectory of the IBM
+   HTTP Server target directory.
+[4b] This update also applies to the same topics in the V8.0
+   information center.
+[4c] ------------
+   ID: 756310
+   Problem : Topic, Storing transaction and compensation logs in
+   a relational database for high availability, has vague and
+   misleading documentation concerning requirements on the
+   application server in the peer recovery group (cluster) and
+   its use of a single datasource for logs.
+[4d] This vague
+   information must be clarified.
+[4e] Resolution: Topic, Storing transaction and compensation logs
+   in a relational database for high availability, is updated
+   with the following note:
+   
+   Important:  Each server in the cluster must be able to
+   reference the datasource that a given application server
+   references for its logs.
+",18,"[a.] Based on the provided context documents, I can answer your questions.
+[b.] 1.
+[c.] Problem with Postal database in Parascript:
+
+According to Document 2, the postal database is part of the data disk that contains the United States Postal Service (USPS) database.
+[d.] This data disk is available for download through Passport Advantage, and it is associated with Parascript FieldScript for IBM Datacap Versions 8.0.1, 8.1.0, and 9.0.0.
+[e.] 2.
+[f.] Is the postal database a separate component?
+[g.] Yes, the postal database is a separate component that needs to be downloaded and installed separately.
+[h.] According to Document 2, it is available for download through Passport Advantage, and it is associated with the data disk that contains the USPS database.
+[i.] 3.
+[j.] How to create a postal database and access it:
+
+Unfortunately, the provided documents do not provide detailed instructions on how to create a postal database and access it.
+[k.] However, Document 2 mentions that the address information in the USPS database on the data disk is automatically disabled 105 days after the date of issue, and that IBM refreshes the data disk on the 14th day of every month, or the previous business day.
+[l.] This suggests that the postal database may require regular updates to function properly.
+[m.] 4.
+[n.] Does Parascript help to get better recognition?
+[o.] According to Document 3, Parascript FieldScript V8.0.1 requires modification of the header information in the ICR_P.rrx file to run with Datacap Taskmaster Capture V8.1.0 or Datacap V9.0.0.
+[p.] This suggests that Parascript may require configuration and customization to achieve better recognition results.
+[q.] However, the provided documents do not provide a clear answer to this question.
+[r.] It is possible that Parascript can help to improve recognition results, but more information is needed to confirm this.",attribution_failed,51
+"Why are some Datatypes corrupt after Impact cluster failover/failback ? 
+
+Running Impact 7.1.0.11. The symptom is whenever Impact does a failover, a couple DataTypes
+turn out empty.
+
+I've checked the type files before and after Impact failover and the difference happens in the property
+
+*.SQL.USERPARAMETERS
+
+This property no longer exists for the corrupted datatypes"".
+","THE CLASS FROM SNMP DATATYPE HAS BEEN   *
+   *                      UPDATE IT ON IMPACT 4.X                 *
+   ****************************************************************
+   * RECOMMENDATION:                                              *
+   *                                                              *
+   ****************************************************************
+   Steps to replicate: 1) Export Impact 3.1 server that includes
+   SNMP data type 2) Import the exported directed directory to
+   4.0.2 install 3) Login to GUI server and view the data item or
+   configuration: 4) Observer the error:
+   
+   ClassNotFoundException:
+   com.micromuse.response.corbadsa.snmpdsa. SNMPDSAOrgNode
+   
+   
+    
+   
+   
+
+PROBLEM CONCLUSION
+ *
+
+---
+
+That is, the datasource must be
+   scoped to the cluster (or cell). This scoping allows peer
+   recovery. This update also applies to the same topic in the V8.0
+   informaton center. ----------
+   ID: 756590
+   Problem : Topic, Configuring client reroute for applications
+   that use DB2 databases, has an incorrect statement that says
+   for the following properties:
+   
+   Retry interval for client reroute
+   Maximum retries for client reroute
+   
+   Attention: If you do not specify a value for these properties,
+   DB2
+   failover processing (client rerouting) does not occur. For V8.0 and V8.5, client rerouting continues to occur even if
+   you do not specify the properties: Retry interval for client
+   reroute AND Maximum retires for client reroute. Resolution:  Topic, Configuring client reroute for
+   applications that use DB2 databases, is updated. The
+   ATTENTION currently documented that says, ----If you do not
+   specify a value for these properties, DB2
+   failover processing (client rerouting) does not occur.---  is
+   removed from the topic.
+
+---
+
+netcool; impact; netcool/impact; nci; data; type; datatype; .type; replication; cluster; sync; error; 500; mark; invalid TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT) The DataType is not being correctly replicated across the ImpactServer Cluster 
+
+SYMPTOM
+The .type file of the Secondary ImpactServer configuration is truncated with the error message: 
+
+ * 
+ * 
+
+
+CAUSE
+APAR ""IZ81446: IMPACT 511 CLUSTER UNABLE TO REPLICATE DATATYPES WITH USERPARMETERS VALUES IN EXCESS OF 16,000 CHARACTERS."" [link below] 
+
+
+
+
+
+RESOLVING THE PROBLEM
+Additional comments associated with APAR IZ81446 release notes: 
+
+
+""a new property is added to increase the file size limit:
+
+
+
+ * 
+
+
+Add the property to $NCHOME/impact/etc/<SERVERNAME>_server.props file 
+where size limit can be 8192, 16384, 32768, etc.. ""
+
+---
+
+The property would have to be added to all ImpactServers in the Cluster and would require a restart to enable - ensuring that the ImpactServer started as Primary had the correct, uncorrupted .type file to be replicated across the Cluster. Also ensure that there are no trailing white-space characters on the property as these invalidate properties in lower versions of Impact. The APAR is not an issue in Impact 6 and 7, but one would still have to include this property with an appropriate value to handle a large character length for the USERPARAMETERS parameter. The character length includes the whole USERPARAMETERS property name as well as the definition. For example one would add the property: 
+
+ * 
+
+
+to the files: 
+
+ * 
+ * 
+ * 
+
+
+where one wished to allow the replication of a DataType between two ImpactServers called NCI1 and NCI2 in a Cluster where the USERPARMETERS property line were 20,000 characters long. RELATED INFORMATION
+ APAR IZ81446 [http://www-01.ibm.com/support/docview.wss?uid=swg1IZ81446]
+
+---
+
+Also the database should be checked for any corruption. 3. If necessary the backend sessions can be traced for any Accent errors
+
+
+RESOLVING THE PROBLEM
+ 
+
+1. Run the command ""ccm version -a"" on the server and on the client to ensure thay are at the same patch and ifix level. Check the <database path>/db/MDL_INFO file to ensure the database matches the binaries on the server and client. 2. Log onto the Synergy server as the Synergy admin user (usually ccm_root) and run the command... 
+
+ 
+
+ccmdb check <database path> 
+
+
+
+
+
+ 
+
+......to ensure that there is no database corruption. Resolve any database corruption with reference to the following technotes: 
+
+
+http://www.ibm.com/support/docview.wss?uid=swg21325223 [http://www.ibm.com/support/docview.wss?uid=swg21325223] # for Informix databases
+http://www.ibm.com/support/docview.wss?uid=swg21325720","Based on the provided context documents, the issue of corrupt Datatypes after Impact cluster failover/failback seems to be related to the replication of large character lengths in the USERPARAMETERS property.
+
+Document 2 mentions APAR ""IZ81446: IMPACT 511 CLUSTER UNABLE TO REPLICATE DATATYPES WITH USERPARMETERS VALUES IN EXCESS OF 16,000 CHARACTERS."" This suggests that the issue is related to the replication of large character lengths in the USERPARAMETERS property.
+
+Document 3 provides additional information on the APAR and how to resolve the issue. It mentions that a new property needs to be added to the $NCHOME/impact/etc/<SERVERNAME>_server.props file to increase the file size limit. The property should be added to all ImpactServers in the Cluster and requires a restart to enable.
+
+Document 4 provides general troubleshooting steps for database corruption, but it does not directly address the issue of corrupt Datatypes after Impact cluster failover/failback.
+
+Based on the information provided, it appears that the corrupt Datatypes are likely due to the replication issue mentioned in APAR ""IZ81446"". To resolve the issue, you would need to add the new property to the $NCHOME/impact/etc/<SERVERNAME>_server.props file on all ImpactServers in the Cluster, as described in Document 3.","['THE CLASS FROM SNMP DATATYPE HAS BEEN   *\n   *                      UPDATE IT ON IMPACT 4.X                 *\n   ****************************************************************\n   * RECOMMENDATION:                                              *\n   *                                                              *\n   ****************************************************************\n   Steps to replicate: 1) Export Impact 3.1 server that includes\n   SNMP data type 2) Import the exported directed directory to\n   4.0.2 install 3) Login to GUI server and view the data item or\n   configuration: 4) Observer the error:\n   \n   ClassNotFoundException:\n   com.micromuse.response.corbadsa.snmpdsa. SNMPDSAOrgNode\n   \n   \n    \n   \n   \n\nPROBLEM CONCLUSION\n *', 'That is, the datasource must be\n   scoped to the cluster (or cell). This scoping allows peer\n   recovery. This update also applies to the same topic in the V8.0\n   informaton center. ----------\n   ID: 756590\n   Problem : Topic, Configuring client reroute for applications\n   that use DB2 databases, has an incorrect statement that says\n   for the following properties:\n   \n   Retry interval for client reroute\n   Maximum retries for client reroute\n   \n   Attention: If you do not specify a value for these properties,\n   DB2\n   failover processing (client rerouting) does not occur. For V8.0 and V8.5, client rerouting continues to occur even if\n   you do not specify the properties: Retry interval for client\n   reroute AND Maximum retires for client reroute. Resolution:  Topic, Configuring client reroute for\n   applications that use DB2 databases, is updated. The\n   ATTENTION currently documented that says, ----If you do not\n   specify a value for these properties, DB2\n   failover processing (client rerouting) does not occur.---  is\n   removed from the topic.', 'netcool; impact; netcool/impact; nci; data; type; datatype; .type; replication; cluster; sync; error; 500; mark; invalid TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT) The DataType is not being correctly replicated across the ImpactServer Cluster \n\nSYMPTOM\nThe .type file of the Secondary ImpactServer configuration is truncated with the error message: \n\n * \n * \n\n\nCAUSE\nAPAR ""IZ81446: IMPACT 511 CLUSTER UNABLE TO REPLICATE DATATYPES WITH USERPARMETERS VALUES IN EXCESS OF 16,000 CHARACTERS."" [link below] \n\n\n\n\n\nRESOLVING THE PROBLEM\nAdditional comments associated with APAR IZ81446 release notes: \n\n\n""a new property is added to increase the file size limit:\n\n\n\n * \n\n\nAdd the property to $NCHOME/impact/etc/<SERVERNAME>_server.props file \nwhere size limit can be 8192, 16384, 32768, etc.. ""', 'The property would have to be added to all ImpactServers in the Cluster and would require a restart to enable - ensuring that the ImpactServer started as Primary had the correct, uncorrupted .type file to be replicated across the Cluster. Also ensure that there are no trailing white-space characters on the property as these invalidate properties in lower versions of Impact. The APAR is not an issue in Impact 6 and 7, but one would still have to include this property with an appropriate value to handle a large character length for the USERPARAMETERS parameter. The character length includes the whole USERPARAMETERS property name as well as the definition. For example one would add the property: \n\n * \n\n\nto the files: \n\n * \n * \n * \n\n\nwhere one wished to allow the replication of a DataType between two ImpactServers called NCI1 and NCI2 in a Cluster where the USERPARMETERS property line were 20,000 characters long. RELATED INFORMATION\n APAR IZ81446 [http://www-01.ibm.com/support/docview.wss?uid=swg1IZ81446]', 'Also the database should be checked for any corruption. 3. If necessary the backend sessions can be traced for any Accent errors\n\n\nRESOLVING THE PROBLEM\n \n\n1. Run the command ""ccm version -a"" on the server and on the client to ensure thay are at the same patch and ifix level. Check the <database path>/db/MDL_INFO file to ensure the database matches the binaries on the server and client. 2. Log onto the Synergy server as the Synergy admin user (usually ccm_root) and run the command... \n\n \n\nccmdb check <database path> \n\n\n\n\n\n \n\n......to ensure that there is no database corruption. Resolve any database corruption with reference to the following technotes: \n\n\nhttp://www.ibm.com/support/docview.wss?uid=swg21325223 [http://www.ibm.com/support/docview.wss?uid=swg21325223] # for Informix databases\nhttp://www.ibm.com/support/docview.wss?uid=swg21325720']","Based on the provided context, the issue of some datatypes becoming corrupt after Impact cluster failover/failback is due to the following reasons:
+
+1. APAR IZ81446: This APAR addresses an issue in Impact versions prior to 6.0 where the .type file of the Secondary Impact Server configuration would be truncated if the USERPARAMETERS property value exceeded 16,000 characters.
+
+2. The resolution for this issue is to add a new property to the $NCHOME/impact/etc/<SERVERNAME>_server.props file to increase the file size limit for the .type file. The recommended values for this property are 8192, 16384, 32768, etc.
+
+3. The issue occurs because the USERPARAMETERS property, which includes the property name and definition, can exceed 16,000 characters. When the .type file is replicated across the cluster, the truncation leads to the corruption of the datatype.
+
+4. In your case, running Impact 7.1.0.11, the symptom is that the *.SQL.USERPARAMETERS property no longer exists for the corrupted datatypes after the failover/failback.
+
+To resolve this issue, you need to:
+
+1. Ensure that the $NCHOME/impact/etc/<SERVERNAME>_server.props file on all Impact servers in the cluster has the property to increase the file size limit, as mentioned in the APAR resolution.
+2. Restart the Impact servers after making this change to ensure that the .type file is correctly replicated across the cluster.
+3. Monitor the cluster and check the .type files on both the primary and secondary servers to ensure that the datatypes are not being corrupted during failover/failback operations.
+
+By following these steps, you should be able to resolve the issue of datatype corruption after Impact cluster failover/failback.",0.0,0.0,0.0,0.0,,25,"Document 0:
+[0a] THE CLASS FROM SNMP DATATYPE HAS BEEN   *
+   *                      UPDATE IT ON IMPACT 4.X                 *
+   ****************************************************************
+   * RECOMMENDATION:                                              *
+   *                                                              *
+   ****************************************************************
+   Steps to replicate: 1) Export Impact 3.1 server that includes
+   SNMP data type 2) Import the exported directed directory to
+   4.0.2 install 3) Login to GUI server and view the data item or
+   configuration: 4) Observer the error:
+   
+   ClassNotFoundException:
+   com.micromuse.response.corbadsa.snmpdsa.
+[0b] SNMPDSAOrgNode
+   
+   
+    
+   
+   
+
+PROBLEM CONCLUSION
+ *
+
+Document 1:
+[1a] That is, the datasource must be
+   scoped to the cluster (or cell).
+[1b] This scoping allows peer
+   recovery.
+[1c] This update also applies to the same topic in the V8.0
+   informaton center.
+[1d] ----------
+   ID: 756590
+   Problem : Topic, Configuring client reroute for applications
+   that use DB2 databases, has an incorrect statement that says
+   for the following properties:
+   
+   Retry interval for client reroute
+   Maximum retries for client reroute
+   
+   Attention: If you do not specify a value for these properties,
+   DB2
+   failover processing (client rerouting) does not occur.
+[1e] For V8.0 and V8.5, client rerouting continues to occur even if
+   you do not specify the properties: Retry interval for client
+   reroute AND Maximum retires for client reroute.
+[1f] Resolution:  Topic, Configuring client reroute for
+   applications that use DB2 databases, is updated.
+[1g] The
+   ATTENTION currently documented that says, ----If you do not
+   specify a value for these properties, DB2
+   failover processing (client rerouting) does not occur.---  is
+   removed from the topic.
+
+Document 2:
+[2a] netcool; impact; netcool/impact; nci; data; type; datatype; .type; replication; cluster; sync; error; 500; mark; invalid TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT) The DataType is not being correctly replicated across the ImpactServer Cluster 
+
+SYMPTOM
+The .type file of the Secondary ImpactServer configuration is truncated with the error message: 
+
+ * 
+ * 
+
+
+CAUSE
+APAR ""IZ81446: IMPACT 511 CLUSTER UNABLE TO REPLICATE DATATYPES WITH USERPARMETERS VALUES IN EXCESS OF 16,000 CHARACTERS.""
+[2b] [link below] 
+
+
+
+
+
+RESOLVING THE PROBLEM
+Additional comments associated with APAR IZ81446 release notes: 
+
+
+""a new property is added to increase the file size limit:
+
+
+
+ * 
+
+
+Add the property to $NCHOME/impact/etc/<SERVERNAME>_server.props file 
+where size limit can be 8192, 16384, 32768, etc.. ""
+
+Document 3:
+[3a] The property would have to be added to all ImpactServers in the Cluster and would require a restart to enable - ensuring that the ImpactServer started as Primary had the correct, uncorrupted .type file to be replicated across the Cluster.
+[3b] Also ensure that there are no trailing white-space characters on the property as these invalidate properties in lower versions of Impact.
+[3c] The APAR is not an issue in Impact 6 and 7, but one would still have to include this property with an appropriate value to handle a large character length for the USERPARAMETERS parameter.
+[3d] The character length includes the whole USERPARAMETERS property name as well as the definition.
+[3e] For example one would add the property: 
+
+ * 
+
+
+to the files: 
+
+ * 
+ * 
+ * 
+
+
+where one wished to allow the replication of a DataType between two ImpactServers called NCI1 and NCI2 in a Cluster where the USERPARMETERS property line were 20,000 characters long.
+[3f] RELATED INFORMATION
+ APAR IZ81446 [http://www-01.ibm.com/support/docview.wss?uid=swg1IZ81446]
+
+Document 4:
+[4a] Also the database should be checked for any corruption.
+[4b] 3.
+[4c] If necessary the backend sessions can be traced for any Accent errors
+
+
+RESOLVING THE PROBLEM
+ 
+
+1.
+[4d] Run the command ""ccm version -a"" on the server and on the client to ensure thay are at the same patch and ifix level.
+[4e] Check the <database path>/db/MDL_INFO file to ensure the database matches the binaries on the server and client.
+[4f] 2.
+[4g] Log onto the Synergy server as the Synergy admin user (usually ccm_root) and run the command... 
+
+ 
+
+ccmdb check <database path> 
+
+
+
+
+
+ 
+
+......to ensure that there is no database corruption.
+[4h] Resolve any database corruption with reference to the following technotes: 
+
+
+http://www.ibm.com/support/docview.wss?uid=swg21325223 [http://www.ibm.com/support/docview.wss?uid=swg21325223] # for Informix databases
+http://www.ibm.com/support/docview.wss?uid=swg21325720
+",9,"[a.] Based on the provided context documents, the issue of corrupt Datatypes after Impact cluster failover/failback seems to be related to the replication of large character lengths in the USERPARAMETERS property.
+[b.] Document 2 mentions APAR ""IZ81446: IMPACT 511 CLUSTER UNABLE TO REPLICATE DATATYPES WITH USERPARMETERS VALUES IN EXCESS OF 16,000 CHARACTERS.""
+[c.] This suggests that the issue is related to the replication of large character lengths in the USERPARAMETERS property.
+[d.] Document 3 provides additional information on the APAR and how to resolve the issue.
+[e.] It mentions that a new property needs to be added to the $NCHOME/impact/etc/<SERVERNAME>_server.props file to increase the file size limit.
+[f.] The property should be added to all ImpactServers in the Cluster and requires a restart to enable.
+[g.] Document 4 provides general troubleshooting steps for database corruption, but it does not directly address the issue of corrupt Datatypes after Impact cluster failover/failback.
+[h.] Based on the information provided, it appears that the corrupt Datatypes are likely due to the replication issue mentioned in APAR ""IZ81446"".
+[i.] To resolve the issue, you would need to add the new property to the $NCHOME/impact/etc/<SERVERNAME>_server.props file on all ImpactServers in the Cluster, as described in Document 3.",attribution_failed,86

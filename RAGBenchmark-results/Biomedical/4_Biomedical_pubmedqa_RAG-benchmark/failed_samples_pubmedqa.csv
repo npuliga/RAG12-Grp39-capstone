@@ -1,0 +1,532 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+Does rectal examination have any value in the clinical diagnosis of cauda equina syndrome?,"A retrospective case note review was performed on all patients referred to a University Teaching Hospital over a one-year period with documented suspicion of cauda equina syndrome. All Patients underwent MRI scanning to either confirm or rule out the diagnosis.
+
+---
+
+Fifty-seven such patients were identified, 13 (23%) of whom had confirmation of cauda equina syndrome on MRI scanning. The DRE did not significantly discriminate for the outcome of MRI (p = 0.897, test accuracy 51%, diagnostic odds ratio 1.42). There was no correlation between the cumulative number of positive clinical findings in an individual patient and the likelihood of MRI diagnosis and no significant link between any individual clinical feature and the MRI result.
+
+---
+
+This paper compares the positive predictive value of an immunochemical fecal occult blood test for colorectal neoplasms between the stool specimens obtained during the digital rectal examination and those obtained during the routine screening.
+
+---
+
+Fifty-two men with clinical, electrodiagnostic and radiological signs supportive of chronic cauda equina or conus medullaris lesions were included. Clinical examination, including perianal sensation and penilo-cavernosus reflex testing, and neurophysiologic testing, including quantitative anal sphincter EMG and penilo-cavernosus reflex testing (on single and double electrical, and mechanical stimulation), were performed separately on each side. The more abnormal side on EMG and sacral reflex testing was analyzed.
+
+---
+
+This study aims to quantify the value of digital rectal examination (DRE) in the clinical diagnosis of cauda equina syndrome.","Based on the context documents, the value of digital rectal examination (DRE) in the clinical diagnosis of cauda equina syndrome is limited. 
+
+Document 1 states that the DRE did not significantly discriminate for the outcome of MRI (p = 0.897, test accuracy 51%, diagnostic odds ratio 1.42). This suggests that DRE is not a reliable method for diagnosing cauda equina syndrome.
+
+Document 4 also supports this conclusion, as its study aims to quantify the value of DRE in the clinical diagnosis of cauda equina syndrome, implying that its value may be limited.
+
+Document 3 is about a different study and does not provide information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+
+Document 2 is about a different topic altogether, comparing the positive predictive value of an immunochemical fecal occult blood test for colorectal neoplasms, and does not provide any information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+
+Document 0 and Document 1 provide information about a retrospective case note review and MRI scanning, but do not provide any information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+
+Therefore, based on the information provided in the context documents, it appears that rectal examination has limited value in the clinical diagnosis of cauda equina syndrome.","['A retrospective case note review was performed on all patients referred to a University Teaching Hospital over a one-year period with documented suspicion of cauda equina syndrome. All Patients underwent MRI scanning to either confirm or rule out the diagnosis.', 'Fifty-seven such patients were identified, 13 (23%) of whom had confirmation of cauda equina syndrome on MRI scanning. The DRE did not significantly discriminate for the outcome of MRI (p = 0.897, test accuracy 51%, diagnostic odds ratio 1.42). There was no correlation between the cumulative number of positive clinical findings in an individual patient and the likelihood of MRI diagnosis and no significant link between any individual clinical feature and the MRI result.', 'This paper compares the positive predictive value of an immunochemical fecal occult blood test for colorectal neoplasms between the stool specimens obtained during the digital rectal examination and those obtained during the routine screening.', 'Fifty-two men with clinical, electrodiagnostic and radiological signs supportive of chronic cauda equina or conus medullaris lesions were included. Clinical examination, including perianal sensation and penilo-cavernosus reflex testing, and neurophysiologic testing, including quantitative anal sphincter EMG and penilo-cavernosus reflex testing (on single and double electrical, and mechanical stimulation), were performed separately on each side. The more abnormal side on EMG and sacral reflex testing was analyzed.', 'This study aims to quantify the value of digital rectal examination (DRE) in the clinical diagnosis of cauda equina syndrome.']","Based on the provided information, digital rectal examination (DRE) does not seem to have significant value in the clinical diagnosis of cauda equina syndrome. The study found that DRE did not significantly discriminate for the outcome of MRI scanning, with a test accuracy of 51% and diagnostic odds ratio of 1.42. Additionally, there was no correlation between the cumulative number of positive clinical findings and the likelihood of MRI diagnosis. Therefore, the effectiveness of DRE in diagnosing cauda equina syndrome appears to be limited according to this study.",0.0,0.0,0.0,0.0,,10,"Document 0:
+[0a] A retrospective case note review was performed on all patients referred to a University Teaching Hospital over a one-year period with documented suspicion of cauda equina syndrome.
+[0b] All Patients underwent MRI scanning to either confirm or rule out the diagnosis.
+
+Document 1:
+[1a] Fifty-seven such patients were identified, 13 (23%) of whom had confirmation of cauda equina syndrome on MRI scanning.
+[1b] The DRE did not significantly discriminate for the outcome of MRI (p = 0.897, test accuracy 51%, diagnostic odds ratio 1.42).
+[1c] There was no correlation between the cumulative number of positive clinical findings in an individual patient and the likelihood of MRI diagnosis and no significant link between any individual clinical feature and the MRI result.
+
+Document 2:
+[2a] This paper compares the positive predictive value of an immunochemical fecal occult blood test for colorectal neoplasms between the stool specimens obtained during the digital rectal examination and those obtained during the routine screening.
+
+Document 3:
+[3a] Fifty-two men with clinical, electrodiagnostic and radiological signs supportive of chronic cauda equina or conus medullaris lesions were included.
+[3b] Clinical examination, including perianal sensation and penilo-cavernosus reflex testing, and neurophysiologic testing, including quantitative anal sphincter EMG and penilo-cavernosus reflex testing (on single and double electrical, and mechanical stimulation), were performed separately on each side.
+[3c] The more abnormal side on EMG and sacral reflex testing was analyzed.
+
+Document 4:
+[4a] This study aims to quantify the value of digital rectal examination (DRE) in the clinical diagnosis of cauda equina syndrome.
+",8,"[a.] Based on the context documents, the value of digital rectal examination (DRE) in the clinical diagnosis of cauda equina syndrome is limited.
+[b.] Document 1 states that the DRE did not significantly discriminate for the outcome of MRI (p = 0.897, test accuracy 51%, diagnostic odds ratio 1.42).
+[c.] This suggests that DRE is not a reliable method for diagnosing cauda equina syndrome.
+[d.] Document 4 also supports this conclusion, as its study aims to quantify the value of DRE in the clinical diagnosis of cauda equina syndrome, implying that its value may be limited.
+[e.] Document 3 is about a different study and does not provide information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+[f.] Document 2 is about a different topic altogether, comparing the positive predictive value of an immunochemical fecal occult blood test for colorectal neoplasms, and does not provide any information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+[g.] Document 0 and Document 1 provide information about a retrospective case note review and MRI scanning, but do not provide any information about the value of DRE in the clinical diagnosis of cauda equina syndrome.
+[h.] Therefore, based on the information provided in the context documents, it appears that rectal examination has limited value in the clinical diagnosis of cauda equina syndrome.",attribution_failed,24
+Damage control techniques for common and external iliac artery injuries: have temporary intravascular shunts replaced the need for ligation?,"Complete lower limb ischemia as a result of blunt popliteal artery injury is associated with the highest morbidity and amputation rates among all of the peripheral vascular injuries. The purpose of this study was to determine the possible benefits of routine use of a temporary intraluminal arterial shunt in patients with complete limb ischemia from blunt popliteal trauma.
+
+---
+
+The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.
+
+---
+
+The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.
+
+---
+
+Iliac artery injuries were present in 88 patients (71 external and 17 common; 72% penetrating; median Injury Severity Score, 25; mean hospital stay, 28 days). Most nonsurvivors (73%) died of refractory shock within the first 24 hours after presenting with hemodynamic instability (66%). Ligation was required in one (6%) common and 14 (20%) external iliac arteries. TIVS was used in two (12%) common and five (7%) external iliac arteries. Patients requiring ligation (1995-2005) or TIVS (2005-2008) for their common or external iliac arteries had similar demographics and injuries (p>0.05). Compared with patients who underwent ligation, patients receiving TIVS required fewer amputations (47% vs. 0%) and fasciotomies (93% vs. 43%; p<0.05). Mortality in the ligation group was 73%, versus 43% in the TIVS cohort.
+
+---
+
+Trauma to the common or external iliac arteries has a mortality rate of 24% to 60%. ""Damage control"" options for these severely injured vessels are either ligation or temporary intravascular shunts (TIVSs). Complications of ligation include a 50% amputation rate and up to 90% mortality. The primary goal of this study was to identify the consequences of using ligation versus TIVS for common or external iliac artery injuries in damage control scenarios.","Based on the provided context documents, we can see that Document 3 and Document 4 discuss damage control techniques for common and external iliac artery injuries.
+
+Document 3 mentions that patients receiving Temporary Intravascular Shunts (TIVS) required fewer amputations (47% vs. 0%) and fasciotomies (93% vs. 43%) compared to patients who underwent ligation. Additionally, mortality in the ligation group was 73%, versus 43% in the TIVS cohort.
+
+Document 4 states that complications of ligation include a 50% amputation rate and up to 90% mortality, while TIVSs are presented as a damage control option.
+
+Document 0 and Document 1 are not relevant to the question.
+
+Based on the information in Document 3 and Document 4, it appears that Temporary Intravascular Shunts (TIVS) have shown promise in reducing the need for amputations and mortality rates compared to ligation in damage control scenarios for common and external iliac artery injuries. However, it is not explicitly stated that TIVS have completely replaced the need for ligation.","['Complete lower limb ischemia as a result of blunt popliteal artery injury is associated with the highest morbidity and amputation rates among all of the peripheral vascular injuries. The purpose of this study was to determine the possible benefits of routine use of a temporary intraluminal arterial shunt in patients with complete limb ischemia from blunt popliteal trauma.', 'The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.', 'The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.', 'Iliac artery injuries were present in 88 patients (71 external and 17 common; 72% penetrating; median Injury Severity Score, 25; mean hospital stay, 28 days). Most nonsurvivors (73%) died of refractory shock within the first 24 hours after presenting with hemodynamic instability (66%). Ligation was required in one (6%) common and 14 (20%) external iliac arteries. TIVS was used in two (12%) common and five (7%) external iliac arteries. Patients requiring ligation (1995-2005) or TIVS (2005-2008) for their common or external iliac arteries had similar demographics and injuries (p>0.05). Compared with patients who underwent ligation, patients receiving TIVS required fewer amputations (47% vs. 0%) and fasciotomies (93% vs. 43%; p<0.05). Mortality in the ligation group was 73%, versus 43% in the TIVS cohort.', 'Trauma to the common or external iliac arteries has a mortality rate of 24% to 60%. ""Damage control"" options for these severely injured vessels are either ligation or temporary intravascular shunts (TIVSs). Complications of ligation include a 50% amputation rate and up to 90% mortality. The primary goal of this study was to identify the consequences of using ligation versus TIVS for common or external iliac artery injuries in damage control scenarios.']","Based on the information provided in the context, the answer to the question ""Damage control techniques for common and external iliac artery injuries: have temporary intravascular shunts replaced the need for ligation?"" is:
+
+No, temporary intravascular shunts (TIVS) have not completely replaced the need for ligation in the management of common and external iliac artery injuries in damage control scenarios.
+
+The key points from the context are:
+
+1. Ligation of common or external iliac arteries has a high complication rate, including a 50% amputation rate and up to 90% mortality.
+
+2. The use of TIVS was compared to ligation for these injuries. Patients who underwent TIVS had fewer amputations (0% vs 47%) and fasciotomies compared to those who underwent ligation.
+
+3. However, ligation was still required in 1 (6%) common iliac artery and 14 (20%) external iliac artery injuries. TIVS was used in 2 (12%) common and 5 (7%) external iliac artery injuries.
+
+4. While TIVS appears to have better outcomes than ligation, ligation is still necessary in a subset of patients with common and external iliac artery injuries as a damage control technique.
+
+Therefore, the evidence suggests that TIVS have not completely replaced the need for ligation, but they have become an important alternative damage control option for these severe vascular injuries.",0.0,0.0,0.0,0.0,,15,"Document 0:
+[0a] Complete lower limb ischemia as a result of blunt popliteal artery injury is associated with the highest morbidity and amputation rates among all of the peripheral vascular injuries.
+[0b] The purpose of this study was to determine the possible benefits of routine use of a temporary intraluminal arterial shunt in patients with complete limb ischemia from blunt popliteal trauma.
+
+Document 1:
+[1a] The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.
+
+Document 2:
+[2a] The purpose of this study is to highlight a number of key areas where there is still a high risk of serious ocular injury.
+
+Document 3:
+[3a] Iliac artery injuries were present in 88 patients (71 external and 17 common; 72% penetrating; median Injury Severity Score, 25; mean hospital stay, 28 days).
+[3b] Most nonsurvivors (73%) died of refractory shock within the first 24 hours after presenting with hemodynamic instability (66%).
+[3c] Ligation was required in one (6%) common and 14 (20%) external iliac arteries.
+[3d] TIVS was used in two (12%) common and five (7%) external iliac arteries.
+[3e] Patients requiring ligation (1995-2005) or TIVS (2005-2008) for their common or external iliac arteries had similar demographics and injuries (p>0.05).
+[3f] Compared with patients who underwent ligation, patients receiving TIVS required fewer amputations (47% vs. 0%) and fasciotomies (93% vs. 43%; p<0.05).
+[3g] Mortality in the ligation group was 73%, versus 43% in the TIVS cohort.
+
+Document 4:
+[4a] Trauma to the common or external iliac arteries has a mortality rate of 24% to 60%.
+[4b] ""Damage control"" options for these severely injured vessels are either ligation or temporary intravascular shunts (TIVSs).
+[4c] Complications of ligation include a 50% amputation rate and up to 90% mortality.
+[4d] The primary goal of this study was to identify the consequences of using ligation versus TIVS for common or external iliac artery injuries in damage control scenarios.
+",7,"[a.] Based on the provided context documents, we can see that Document 3 and Document 4 discuss damage control techniques for common and external iliac artery injuries.
+[b.] Document 3 mentions that patients receiving Temporary Intravascular Shunts (TIVS) required fewer amputations (47% vs. 0%) and fasciotomies (93% vs. 43%) compared to patients who underwent ligation.
+[c.] Additionally, mortality in the ligation group was 73%, versus 43% in the TIVS cohort.
+[d.] Document 4 states that complications of ligation include a 50% amputation rate and up to 90% mortality, while TIVSs are presented as a damage control option.
+[e.] Document 0 and Document 1 are not relevant to the question.
+[f.] Based on the information in Document 3 and Document 4, it appears that Temporary Intravascular Shunts (TIVS) have shown promise in reducing the need for amputations and mortality rates compared to ligation in damage control scenarios for common and external iliac artery injuries.
+[g.] However, it is not explicitly stated that TIVS have completely replaced the need for ligation.",attribution_failed,38
+Monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer: is it cost-effective?,"To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).
+
+---
+
+The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.
+
+---
+
+Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients. An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05). Fifty-five patients had recurrences, with 10 local and 45 distant recurrences. SCC levels were elevated in 47 patients (85%). The median lead time was 7.8 months. The cost of finding 1 recurrence was US$4750. SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence. Most of the recurrent diseases were detected too late for curative treatment. Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.
+
+---
+
+All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed. The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period. The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. Altered clinical management due to early detection was considered successful.
+
+---
+
+The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.","Based on the provided context documents, we can determine that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer is not cost-effective. 
+
+Document 2 states that SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence [2g]. Additionally, most of the recurrent diseases were detected too late for curative treatment [2h]. 
+
+Document 4 explicitly states that the aim of the study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting. However, it does not provide a conclusion on the cost-effectiveness of SCC monitoring. 
+
+Document 3 provides information on the cost of SCC monitoring and the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. However, it does not provide a conclusion on the cost-effectiveness of SCC monitoring.
+
+Document 2 also provides information on the cost of finding 1 recurrence, which is US$4750 [2f]. This suggests that SCC monitoring is not cost-effective.
+
+Therefore, based on the provided context documents, it can be concluded that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer is not cost-effective.","['To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).', 'The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.', 'Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients. An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05). Fifty-five patients had recurrences, with 10 local and 45 distant recurrences. SCC levels were elevated in 47 patients (85%). The median lead time was 7.8 months. The cost of finding 1 recurrence was US$4750. SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence. Most of the recurrent diseases were detected too late for curative treatment. Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.', 'All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed. The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period. The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings. Altered clinical management due to early detection was considered successful.', 'The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.']","Based on the provided context, the monitoring of serum squamous cell carcinoma antigen (SCC) levels in invasive cervical cancer may not be considered cost-effective. The study found that SCC monitoring did not significantly alter clinical management, did not provide advantages over clinical examination in detecting local recurrence, and most recurrent diseases were detected too late for curative treatment. Additionally, the cost of finding 1 recurrence through SCC monitoring was $4750. Therefore, based on the information provided, the cost-effectiveness of serial SCC monitoring in invasive cervical cancer is questionable.",0.0,0.0,0.0,0.0,,16,"Document 0:
+[0a] To determine whether immunohistochemical evaluation of the abatement of proliferating cells after a first course of radiotherapy could predict the final response to treatment in oral squamous cell carcinoma (SCC).
+
+Document 1:
+[1a] The aim of this study was to determine whether lymph node metastases or prognosis can be predicted by initial serum Cyfra 21-1, tissue polypeptide antigen (TPA), and squamous cell carcinoma antigen (SCC-Ag) levels in squamous cell cervical cancer.
+
+Document 2:
+[2a] Two thousand eight hundred fifty-one SCC antigen assays were performed from 384 patients.
+[2b] An elevated pretreatment SCC level was associated with poorer cumulative survival over time (P<0.05).
+[2c] Fifty-five patients had recurrences, with 10 local and 45 distant recurrences.
+[2d] SCC levels were elevated in 47 patients (85%).
+[2e] The median lead time was 7.8 months.
+[2f] The cost of finding 1 recurrence was US$4750.
+[2g] SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence.
+[2h] Most of the recurrent diseases were detected too late for curative treatment.
+[2i] Only 1 patient, in whom the diagnosis could have been made by clinical examination without SCC monitoring, may have potentially benefited from exenteration.
+
+Document 3:
+[3a] All patients with squamous cell carcinoma of the cervix and SCC measurement from 1994 to 1999 were reviewed.
+[3b] The cost of the investigations, including blood tests, X rays, and computer tomography; and clinic visits were adjusted to 2001 dollars for all cases over the 6-year study period.
+[3c] The effectiveness measure was the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings.
+[3d] Altered clinical management due to early detection was considered successful.
+
+Document 4:
+[4a] The aim of this study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.
+",10,"[a.] Based on the provided context documents, we can determine that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer is not cost-effective.
+[b.] Document 2 states that SCC monitoring does not alter clinical management and has no advantage over clinical examination in detecting local recurrence [2g].
+[c.] Additionally, most of the recurrent diseases were detected too late for curative treatment [2h].
+[d.] Document 4 explicitly states that the aim of the study was to assess the cost-effectiveness of serial squamous cell carcinoma antigen (SCC) monitoring in the clinical setting.
+[e.] However, it does not provide a conclusion on the cost-effectiveness of SCC monitoring.
+[f.] Document 3 provides information on the cost of SCC monitoring and the number of cases detected by SCC monitoring before the onset of clinical symptoms or abnormal physical examination findings.
+[g.] However, it does not provide a conclusion on the cost-effectiveness of SCC monitoring.
+[h.] Document 2 also provides information on the cost of finding 1 recurrence, which is US$4750 [2f].
+[i.] This suggests that SCC monitoring is not cost-effective.
+[j.] Therefore, based on the provided context documents, it can be concluded that monitoring of serum squamous cell carcinoma antigen levels in invasive cervical cancer is not cost-effective.",attribution_failed,46
+Can round ligament of the liver patch decrease the rate and the grade of postoperative pancreatic fistula?,"The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+---
+
+Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically. Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours. Abdominal tenderness was a common finding, but it was not specific for bowel perforation. Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative. Persistence of abdominal signs indicated peritoneal lavage. By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.
+
+---
+
+Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit. Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF). The trial design and power analysis (α = 0.05, β = 0.2, power 80 %, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30 % to 15 % and targeted an accrual goal of 190 patients. Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C).
+
+---
+
+10 patients with pancreatic tumors of different location were operated. The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal. Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient. Distant complications occurred in one patient. None of the patients required a reoperation and no deaths were reported. The average hospital stay was 22.4 days. The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.
+
+---
+
+The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula. In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient. Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).","Based on the context documents, the answer to the question is not directly stated, but there are some relevant information that can be inferred.
+
+Document 3 mentions that the round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal in 10 patients with pancreatic tumors of different location. However, it does not provide information on the rate of postoperative pancreatic fistula before and after the grafting.
+
+Document 4 mentions that grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. However, it does not provide any data or evidence to support this claim.
+
+Document 3 also mentions that pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient. However, it does not provide any information on the rate of postoperative pancreatic fistula before the grafting.
+
+Document 4 mentions that the aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas. However, it does not provide any data or results from the study.
+
+Therefore, based on the provided documents, it is not possible to determine whether the round ligament of the liver patch can decrease the rate and the grade of postoperative pancreatic fistula.","['The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).', 'Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically. Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours. Abdominal tenderness was a common finding, but it was not specific for bowel perforation. Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative. Persistence of abdominal signs indicated peritoneal lavage. By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.', ""Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit. Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF). The trial design and power analysis (α\u2009=\u20090.05, β\u2009=\u20090.2, power 80\xa0%, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30\xa0% to 15\xa0% and targeted an accrual goal of 190 patients. Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C)."", '10 patients with pancreatic tumors of different location were operated. The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal. Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient. Distant complications occurred in one patient. None of the patients required a reoperation and no deaths were reported. The average hospital stay was 22.4 days. The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.', 'The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula. In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient. Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula. The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).']","Based on the context provided, the evidence suggests that grafting the round ligament of the liver on the pancreatic stump or the area of the pancreatic anastomosis can potentially decrease the severity and shorten the healing time of postoperative pancreatic fistula, but it may not fully prevent the formation of pancreatic fistula.
+
+The key points from the context are:
+
+1. The study aimed to assess the impact of grafting a round ligament patch on the pancreatic stump or area of pancreatic anastomosis on the severity and healing of pancreatic fistula.
+
+2. In the study, 10 patients underwent this procedure, and pancreatic fistula developed in 9 of them, including 5 patients with grade A fistula, 3 with grade B fistula, and 1 with grade C fistula.
+
+3. The hospital stay was shorter for patients with grade A fistula compared to those with grade B and C fistula.
+
+4. This suggests that the round ligament patch may have helped reduce the severity of the pancreatic fistulas, even though it did not completely prevent their formation in this small study.
+
+Therefore, the available evidence indicates that the round ligament of the liver patch may be a promising approach to decrease the rate and grade of postoperative pancreatic fistula, but further research with larger sample sizes is needed to confirm its efficacy.",0.0,0.0,0.0,0.0,,26,"Document 0:
+[0a] The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy.
+[0b] Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%.
+[0c] Perioperative mortality was 9,5% (2).
+[0d] There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002).
+[0e] We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+Document 1:
+[1a] Delay in surgery for more than 24 hours did not significantly increase the mortality with modern method of treatment; however, complications increased dramatically.
+[1b] Hospital stay and time to resume oral intake increased significantly when surgery was delayed for more than 24 hours.
+[1c] Abdominal tenderness was a common finding, but it was not specific for bowel perforation.
+[1d] Only 40% of the computed tomographic scans were diagnostic for bowel perforations: 50% of them showed suggestive signs, and 10% were considered as negative.
+[1e] Persistence of abdominal signs indicated peritoneal lavage.
+[1f] By using cell count ratio in diagnostic peritoneal lavage and/or increased lavage amylase activity, presence of particulate matter and/or bacteria in the lavage fluid, all patients with intraperitoneal bowel perforation were diagnosed accurately before operation.
+
+Document 2:
+[2a] Between April 2008 and October 2011, all willing patients scheduled to undergo distal pancreatectomy at the authors' institutions were consented and enrolled at the preoperative office visit.
+[2b] Patients were intraoperatively stratified as having hard or soft glands and randomized to one of two groups: (1) closure utilizing stapling or suturing (SS) versus (2) stapled or sutured plus falciform ligament patch and fibrin glue (FF).
+[2c] The trial design and power analysis (α = 0.05, β = 0.2, power 80 %, chi-square test) hypothesized that the FF intervention would reduce the primary endpoint (pancreatic fistula) from 30 % to 15 % and targeted an accrual goal of 190 patients.
+[2d] Secondary endpoints included length of postoperative hospital stay, 30-day mortality, hospital readmission, and ISGPF fistula grade (A, B, and C).
+
+Document 3:
+[3a] 10 patients with pancreatic tumors of different location were operated.
+[3b] The round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal.
+[3c] Pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient.
+[3d] Distant complications occurred in one patient.
+[3e] None of the patients required a reoperation and no deaths were reported.
+[3f] The average hospital stay was 22.4 days.
+[3g] The hospital stay of patients with grade A fistula was shorter than in case of patients with grade B and C fistula.
+
+Document 4:
+[4a] The most serious complication after pancreatic surgical procedures is still a postoperative pancreatic fistula.
+[4b] In clinical practice there are various methods to prevent the formation of pancreatic fistula, but none of them is fully efficient.
+[4c] Recently, the role of grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula.
+[4d] The aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas (alternatively on prevention of pancreatic fistula formation).
+",10,"[a.] Based on the context documents, the answer to the question is not directly stated, but there are some relevant information that can be inferred.
+[b.] Document 3 mentions that the round ligament was grafted on the pancreatic stump, the area of the pancreatic anastomosis or on the site of the local tumor removal in 10 patients with pancreatic tumors of different location.
+[c.] However, it does not provide information on the rate of postoperative pancreatic fistula before and after the grafting.
+[d.] Document 4 mentions that grafting the round ligament of the liver on the pancreas is emphasized as a promising procedure which reduces the severity and shortens the healing time of postoperative pancreatic fistula.
+[e.] However, it does not provide any data or evidence to support this claim.
+[f.] Document 3 also mentions that pancreatic fistula developed in 9 patients, including grade A pancreatic fistula in 5 patients, grade B fistula in 3 patients, and grade C fistula in 1 patient.
+[g.] However, it does not provide any information on the rate of postoperative pancreatic fistula before the grafting.
+[h.] Document 4 mentions that the aim of the study was to assess the impact of grafting a round ligament patch on the pancreatic stump or the area of the pancreatic anastomosis on the severity and healing of pancreatic fistula after surgical treatment of the pancreas.
+[i.] However, it does not provide any data or results from the study.
+[j.] Therefore, based on the provided documents, it is not possible to determine whether the round ligament of the liver patch can decrease the rate and the grade of postoperative pancreatic fistula.",attribution_failed,53
+Do the adjacent level intervertebral discs degenerate after a lumbar spinal fusion?,"Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.
+
+---
+
+The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+---
+
+In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+---
+
+The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+---
+
+The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.","Based on the context documents, it appears that the adjacent level intervertebral discs do degenerate after a lumbar spinal fusion. 
+
+Document 1 states that at 12 months postoperatively, the intervertebral disc height decreased at the caudad adjacent level, and the MRI scores showed severe loss of signal intensity at both the caudad and cephalad adjacent levels. Additionally, histologic analysis showed severe degenerative changes at the caudad adjacent level.
+
+Document 2 states that in 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs. However, this does not necessarily mean that the adjacent level discs did not degenerate.
+
+Document 3 mentions that adjacent segment degeneration has become more widespread, and its exact mechanism remains uncertain.
+
+Document 4 suggests that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain.
+
+Document 0 describes the treatment of patients with one level lumbar DSD and initial disc degeneration at the adjacent level, but it does not provide information on the outcome of the treatment.
+
+Overall, while the documents do not provide a definitive answer, they suggest that adjacent level intervertebral discs may degenerate after a lumbar spinal fusion.","['Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated. Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused. Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.', 'The results at 6 months are less clear than those at 12 months. The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group. This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level. At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.', 'In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.', 'The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration. While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread. Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.', 'The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict. It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain. In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.']","Yes, the adjacent level intervertebral discs do show signs of degeneration after a lumbar spinal fusion. The results at 12 months for the experimental group showed a decrease in disc height, loss of signal intensity on MRI, and severe degenerative changes in the histologic analysis at the caudad adjacent level. This suggests that adjacent segment degeneration can occur following lumbar fusion surgery.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] Forty-one patients with one level lumbar DSD and initial disc degeneration at the adjacent level were treated.
+[0b] Circumferential lumbar arthrodesis and posterior hybrid instrumentation were performed to preserve an initial disc degeneration above the segment that has to be fused.
+[0c] Clinical and spino-pelvic parameters were evaluated pre- and postoperatively.
+
+Document 1:
+[1a] The results at 6 months are less clear than those at 12 months.
+[1b] The results at 12 months for the experimental group are (1) the intervertebral disc height decreased at the caudad adjacent level and to a lesser extent at the cephalad adjacent level; (2) the MRI scores for the discs at the caudad and cephalad adjacent levels showed severe loss of signal intensity as compared to the discs at the same levels in the control group.
+[1c] This loss was more pronounced at the caudad level where the loss of signal intensity was similar to that seen at the fused levels; (3) the histologic analysis showed severe degenerative changes with a lack of live cells in the nucleus pulposus and in the endplate at the caudad adjacent level.
+[1d] At the cephalad level, live cells were apparent (albeit few) in the nucleus pulposus, and there was a more normal looking endplate with live cells.
+
+Document 2:
+[2a] In the 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+
+Document 3:
+[3a] The increase in the number of anterior lumbar interbody fusions being performed carries with it the potential for the long-term complication of adjacent segmental degeneration.
+[3b] While its exact mechanism remains uncertain, adjacent segment degeneration has become much more widespread.
+[3c] Using a nonlinear, three-dimensional finite element model to analyze and compare the biomechanical influence of anterior lumbar interbody fusion and lumbar disc degeneration on the superior adjacent intervertebral disc, we attempt to determine if anterior lumbar interbody fusion aggravates adjacent segment degeneration.
+
+Document 4:
+[4a] The results of lumbar fusion in chronic LBP patients vary considerably and are hard to predict.
+[4b] It is believed that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain.
+[4c] In this respect, it is important to know whether preoperative degenerative or symptomatic adjacent levels have an adverse effect on patient outcomes after lumbar fusion.
+",9,"[a.] Based on the context documents, it appears that the adjacent level intervertebral discs do degenerate after a lumbar spinal fusion.
+[b.] Document 1 states that at 12 months postoperatively, the intervertebral disc height decreased at the caudad adjacent level, and the MRI scores showed severe loss of signal intensity at both the caudad and cephalad adjacent levels.
+[c.] Additionally, histologic analysis showed severe degenerative changes at the caudad adjacent level.
+[d.] Document 2 states that in 82 patients who underwent a lumbar fusion, no difference in outcome was found between those patients with degenerative or symptomatic discs adjacent to the fusion and those with normal adjacent discs.
+[e.] However, this does not necessarily mean that the adjacent level discs did not degenerate.
+[f.] Document 3 mentions that adjacent segment degeneration has become more widespread, and its exact mechanism remains uncertain.
+[g.] Document 4 suggests that degenerative levels adjacent to a fused spinal segment may be a cause of continuing pain.
+[h.] Document 0 describes the treatment of patients with one level lumbar DSD and initial disc degeneration at the adjacent level, but it does not provide information on the outcome of the treatment.
+[i.] Overall, while the documents do not provide a definitive answer, they suggest that adjacent level intervertebral discs may degenerate after a lumbar spinal fusion.",attribution_failed,88
+Pulmonary resection for malignancy in the elderly: is age still a risk factor?,"Early diagnosis can be life-saving in acute pulmonary embolism (PE). It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.
+
+---
+
+There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy. The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.
+
+---
+
+The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+---
+
+Between 1971 and 1996, 1506 patients underwent lung resection for malignancy. We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy. Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%). The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients. We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.
+
+---
+
+We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer. Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years). Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.","Based on the provided context documents, the answer to the question is not a simple yes or no. However, the documents suggest that age may still be a risk factor for pulmonary resection for malignancy in the elderly.
+
+Document 2 [2d] states that there was a significant association between mortality and age (P=.023). This suggests that age is a risk factor for mortality in patients undergoing pulmonary resection for malignancy.
+
+Document 3 [3e] compares the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger. However, it does not provide a clear conclusion on whether age is a risk factor.
+
+Document 4 [4c] analyzes morbidity, mortality, and survival in patients older than 75 years of age undergoing pulmonary resection. However, it does not provide information on whether age is a risk factor.
+
+Document 2 [2e] also found a statistically significant relation between COPD and the need for ICU and the appearance of complications. This suggests that underlying health conditions, such as COPD, may be a more significant risk factor than age alone.
+
+Therefore, while the documents suggest that age may be a risk factor for pulmonary resection for malignancy in the elderly, they do not provide a clear conclusion on the matter.","['Early diagnosis can be life-saving in acute pulmonary embolism (PE). It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.', 'There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy. The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.', 'The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy. Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%. Perioperative mortality was 9,5% (2). There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002). We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).', 'Between 1971 and 1996, 1506 patients underwent lung resection for malignancy. We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy. Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%). The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients. We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.', 'We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer. Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years). Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.']","Based on the provided context, the following can be concluded regarding pulmonary resection for malignancy in the elderly:
+
+1. Age is a risk factor for perioperative morbidity and mortality:
+   - The study reviewed 385 patients aged 70 years and older who underwent lung resection for malignancy.
+   - The results showed a significant association between mortality and increased age (p=0.023).
+
+2. Older patients (over 80 years) have higher perioperative risks:
+   - The study analyzed two groups: 75-79 years (group I) and over 80 years (group II).
+   - The mean age of patients in the study was 82 ± 2 years.
+   - The perioperative mortality rate was 9.5%, which is higher compared to the younger cohort.
+
+3. Pre-existing conditions like COPD increase the risk:
+   - The study found a statistically significant relationship between COPD and the need for ICU admission (p<0.007) and the development of complications (p<0.044).
+
+In conclusion, based on the presented evidence, age does appear to be a significant risk factor for perioperative morbidity and mortality in elderly patients undergoing pulmonary resection for malignancy. The risk is particularly high for patients over 80 years of age and those with comorbidities like COPD. Careful patient selection and risk assessment are important when considering surgical treatment in this population.",0.0,0.0,0.0,0.0,,17,"Document 0:
+[0a] Early diagnosis can be life-saving in acute pulmonary embolism (PE).
+[0b] It is unknown, whether patients with recurrent PE are diagnosed earlier than those with their first episode.
+
+Document 1:
+[1a] There is an increasing number of elderly patients presenting with potentially-resectable lung malignancy.
+[1b] The objective of this study is to evaluate the modern perioperative morbidity and mortality in patients undergoing oncologic lung resection and to analyse the trend over a 26-year period in our experience.
+
+Document 2:
+[2a] The mean age of the patients was 82 ± 2; 13 lobectomies were performed,5 transegmental resections, 2 segmentectomies, and 1 pneumonectomy.
+[2b] Postoperative complications (28.6%) were: respiratory 66.6%, cardiological 16.7% and digestive 16,7%.
+[2c] Perioperative mortality was 9,5% (2).
+[2d] There was a significant association between mortality and age (P=.023), or pneumonectomy (P=.002).
+[2e] We studied COPD as a risk factor for mortality and found a statistically significant relation with the need for ICU (P<.007), and the appearance of complications (P<.044).
+
+Document 3:
+[3a] Between 1971 and 1996, 1506 patients underwent lung resection for malignancy.
+[3b] We reviewed the 30-day perioperative risk in a group of 385 (25.6%) patients aged 70 years and older operated on for intended cure of lung malignancy.
+[3c] Operations included 293 (77%) lobectomies, 24 pneumonectomies (6%), 16 bilobectomies (4%) and 52 wedge or segmental resections (13%).
+[3d] The pathology was bronchogenic carcinoma in 89% and metastasis or other tumours in 11% of patients.
+[3e] We compared the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.
+
+Document 4:
+[4a] We retrospectively reviewed our prospective database of patients older than 75 years of age undergoing pulmonary resection in anatomic units with systematic lymph node dissection for non-small cell lung cancer.
+[4b] Patients were classified as follows: group I (age 75-79 years) and group II (age>80 years).
+[4c] Morbidity, mortality and survival were analyzed in the overall collective and within both groups, respectively.
+",11,"[a.] Based on the provided context documents, the answer to the question is not a simple yes or no.
+[b.] However, the documents suggest that age may still be a risk factor for pulmonary resection for malignancy in the elderly.
+[c.] Document 2 [2d] states that there was a significant association between mortality and age (P=.023).
+[d.] This suggests that age is a risk factor for mortality in patients undergoing pulmonary resection for malignancy.
+[e.] Document 3 [3e] compares the 30-day perioperative risk between the elderly group (age 70 or greater) and a cohort of 180 patients (control) 69 years and younger.
+[f.] However, it does not provide a clear conclusion on whether age is a risk factor.
+[g.] Document 4 [4c] analyzes morbidity, mortality, and survival in patients older than 75 years of age undergoing pulmonary resection.
+[h.] However, it does not provide information on whether age is a risk factor.
+[i.] Document 2 [2e] also found a statistically significant relation between COPD and the need for ICU and the appearance of complications.
+[j.] This suggests that underlying health conditions, such as COPD, may be a more significant risk factor than age alone.
+[k.] Therefore, while the documents suggest that age may be a risk factor for pulmonary resection for malignancy in the elderly, they do not provide a clear conclusion on the matter.",attribution_failed,89
+"Ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth: is there a relationship with fetal growth and neonatal anthropometry?","The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.
+
+---
+
+Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+---
+
+Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+---
+
+Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+---
+
+In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context.","Based on the context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+
+Document 2 mentions that insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) influence fetal growth, and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+Document 3 provides evidence of associations between these hormones and fetal growth. Specifically, it states that birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin, and negatively associated with GH.
+
+Document 3 also provides information on the relationship between these hormones and maternal factors. For example, BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+
+Document 4 mentions that the study investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+
+Document 3d also provides information on the differences in hormone concentrations between asymmetric LGA, symmetric LGA, and AGA newborns, indicating that there are differences in hormone concentrations between different groups of newborns.
+
+Overall, the documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.","['The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease. We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.', 'Leptin concentrations were similar (p=0.915) between the groups. Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).', 'Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.', 'Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH. BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin. Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations. In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.', ""In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus. We also tried to put babies' serum glucose and GH measurements in this context.""]","Yes, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry. The study found that birth weight, birth length, head circumference, and ponderal index were positively associated with cord IGF-1, IGFBP-3, and leptin concentrations. Additionally, insulin and prepartum weight were associated with ponderal index, maternal stature was associated with birth length, and maternal ghrelin was associated with head circumference. Moreover, alterations in the GH-IGF axis, leptin, glucose concentrations, and ghrelin concentrations were observed in preterm growth-restricted babies compared to preterm AGA babies, and different concentrations of leptin, IGFBP-3, insulin, and glucose were found in asymmetric LGA newborns compared to symmetric LGA and AGA newborns.",0.0,0.0,0.0,0.0,,11,"Document 0:
+[0a] The influence of infant feeding method (breast/formula) on growth factor levels could underlie associations of breastfeeding with childhood growth and risk factors for cardiovascular disease.
+[0b] We investigated associations of having been breastfed with serum IGF-I and IGFBP-3 in childhood.
+
+Document 1:
+[1a] Leptin concentrations were similar (p=0.915) between the groups.
+[1b] Leptin levels correlated only with ponderal index (p<0.01) and gestational age of the newborns (p<0.05).
+
+Document 2:
+[2a] Insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) are known to influence fetal growth and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+
+Document 3:
+[3a] Birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin and negatively associated with GH.
+[3b] BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+[3c] Compared with preterm infants whose development was appropriate for gestational age (AGA), preterm growth-restricted babies displayed alteration in GH-IGF axis (increased GH and low IGF-1 and IGFBP-3 concentrations), low leptin and glucose concentrations, and increased ghrelin concentrations.
+[3d] In large-for-gestational-age (LGA) babies, leptin, IGFBP-3, insulin, and glucose concentrations were significantly higher in asymmetric LGA newborns than in symmetric LGA and AGA newborns.
+
+Document 4:
+[4a] In 153 delivering mothers and their offspring at birth, we prospectively investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+[4b] We also tried to put babies' serum glucose and GH measurements in this context.
+",9,"[a.] Based on the context documents, there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.
+[b.] Document 2 mentions that insulin, growth hormone (GH), and growth factors (insulin-like growth factors [IGFs] and their binding proteins [IGFBPs]) influence fetal growth, and also the synthesis/secretion of the recently discovered hormones leptin and ghrelin.
+[c.] Document 3 provides evidence of associations between these hormones and fetal growth.
+[d.] Specifically, it states that birth weight (BW), birth length, head circumference, and ponderal index (PI) were positively associated with cord IGF-1, IGFBP-3, and leptin, and negatively associated with GH.
+[e.] Document 3 also provides information on the relationship between these hormones and maternal factors.
+[f.] For example, BW was independently associated with maternal stature and prepartum weight, birth length with maternal stature, PI with maternal insulin and prepartum weight, and head circumference with maternal ghrelin.
+[g.] Document 4 mentions that the study investigated the association between mothers' and babies' serum concentrations of ghrelin, leptin, insulin, IGF-1, and IGFBP-3 and neonatal anthropometric characteristics and the growth of the fetus.
+[h.] Document 3d also provides information on the differences in hormone concentrations between asymmetric LGA, symmetric LGA, and AGA newborns, indicating that there are differences in hormone concentrations between different groups of newborns.
+[i.] Overall, the documents suggest that there is a relationship between ghrelin, leptin, IGF-1, IGFBP-3, and insulin concentrations at birth and fetal growth and neonatal anthropometry.",attribution_failed,96
+Pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer: is it necessary?,"Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected. Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks. All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT. The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT. These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).
+
+---
+
+A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS. All patients were clinically free of distant metastases and macroscopic residual tumour.
+
+---
+
+To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).
+
+---
+
+After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT. Results were verified by histology, ultrasound, or clinical follow-up. Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10 ng/ml, respectively. Impact of PET/CT on clinical management was assessed.
+
+---
+
+This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose. The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.","Based on the provided context documents, it appears that the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is being questioned.
+
+Document 1 suggests that a group of 875 consecutive patients underwent (131)I ablative therapy without a preliminary (131)I-DxWBS, and all patients were clinically free of distant metastases and macroscopic residual tumour. This implies that DxWBS may not be necessary for all patients.
+
+Document 2 explicitly states that the study aims to evaluate the risk of performing inappropriate (131)I ablative therapies in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS). This suggests that the necessity of DxWBS is being questioned.
+
+Document 3 discusses the use of (18)F-FDG-PET/CT in patients with elevated serum thyroglobulin levels and negative whole-body radioiodine scan. While this study does not directly address the necessity of DxWBS, it implies that alternative diagnostic methods may be effective in detecting residual disease.
+
+Document 0 describes a study where patients with negative US, CT, and FDG-PET/CT underwent posttherapy WBS (RxWBS) without a preliminary DxWBS. This suggests that DxWBS may not be necessary if other diagnostic methods have already been used to rule out metastases.
+
+In conclusion, based on the provided context documents, it appears that the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is being questioned, and alternative diagnostic methods may be effective in detecting residual disease.","['Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected. Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks. All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT. The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT. These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).', 'A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS. All patients were clinically free of distant metastases and macroscopic residual tumour.', 'To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).', 'After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT. Results were verified by histology, ultrasound, or clinical follow-up. Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10\xa0ng/ml, respectively. Impact of PET/CT on clinical management was assessed.', 'This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose. The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.']","Based on the provided context, the answer to the question ""Pre-ablative diagnostic whole-body scan following total thyroidectomy for well-differentiated thyroid cancer: is it necessary?"" is that a pre-ablative diagnostic whole-body scan (DxWBS) may not be necessary in all cases.
+
+The key points from the context are:
+
+1. A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent radioiodine (131I) ablative therapy without a preliminary 131I-DxWBS.
+
+2. Patients with papillary thyroid cancer, negative whole-body scanning at the time of ablation (WBS-ablation), and elevated thyroglobulin (Tg) after initial therapy were selected. These patients underwent further imaging with neck ultrasound, chest CT, and FDG-PET/CT, and those with negative results received 100 mCi of 131I and a post-therapy whole-body scan (RxWBS).
+
+3. Another study evaluated 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels, and negative whole-body radioiodine scan. These patients underwent 18F-FDG-PET/CT, which provided diagnostic accuracy and informed clinical management.
+
+The context suggests that, in selected patients with well-differentiated thyroid cancer after total thyroidectomy, a pre-ablative DxWBS may not be necessary if comprehensive imaging (e.g., neck ultrasound, chest CT, FDG-PET/CT) does not reveal any metastatic disease. The post-therapy whole-body scan (RxWBS) appears to be a more appropriate approach in these cases.",0.0,0.0,0.0,0.0,,14,"Document 0:
+[0a] Patients with papillary thyroid cancer submitted to total thyroidectomy followed by remnant ablation with (131)I in whom whole-body scanning at the time of ablation (WBS-ablation) did not reveal metastases and who had elevated Tg after initial therapy were selected.
+[0b] Included in the study were patients with basal Tg>2 ng/mL or Tg>5 ng/mL after stimulation with recombinant human thyrotropin or Tg>10 ng/mL after levothyroxine withdrawal for 4 weeks.
+[0c] All patients were first investigated by neck US and chest CT. FDG-PET/CT was performed in patients with negative US and CT.
+[0d] The final sample of this study consisted of patients with negative US, CT, and FDG-PET/CT.
+[0e] These patients received an activity of 100 mCi (131)I and were submitted to posttherapy WBS (RxWBS).
+
+Document 1:
+[1a] A group of 875 consecutive patients with previous total or near-total thyroidectomy for differentiated thyroid carcinoma underwent (131)I ablative therapy without a preliminary (131)I-DxWBS.
+[1b] All patients were clinically free of distant metastases and macroscopic residual tumour.
+
+Document 2:
+[2a] To evaluate the risk of performing inappropriate (131)I ablative therapies for thyroid carcinoma in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).
+
+Document 3:
+[3a] After total thyroidectomy followed by radioiodine ablation, 30 consecutive patients with differentiated thyroid cancer, elevated serum thyroglobulin levels and negative whole body radioiodine scan underwent (18)F-FDG-PET/CT.
+[3b] Results were verified by histology, ultrasound, or clinical follow-up.
+[3c] Diagnostic accuracy was determined for the whole study population and for subgroups with serum thyroglobulin below and above 10 ng/ml, respectively.
+[3d] Impact of PET/CT on clinical management was assessed.
+
+Document 4:
+[4a] This study reviewed the incidence of positive pre-ablative diagnostic scan after total thyroidectomy and the efficacy of the current ablative dose.
+[4b] The predictive factors for outcome using a standard ablative dose and postoperative complications of total thyroidectomy were also examined.
+",10,"[a.] Based on the provided context documents, it appears that the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is being questioned.
+[b.] Document 1 suggests that a group of 875 consecutive patients underwent (131)I ablative therapy without a preliminary (131)I-DxWBS, and all patients were clinically free of distant metastases and macroscopic residual tumour.
+[c.] This implies that DxWBS may not be necessary for all patients.
+[d.] Document 2 explicitly states that the study aims to evaluate the risk of performing inappropriate (131)I ablative therapies in patients lacking thyroid remnants or metastases, using a strategy of treatment without a preliminary iodine-131 diagnostic whole-body scan (DxWBS).
+[e.] This suggests that the necessity of DxWBS is being questioned.
+[f.] Document 3 discusses the use of (18)F-FDG-PET/CT in patients with elevated serum thyroglobulin levels and negative whole-body radioiodine scan.
+[g.] While this study does not directly address the necessity of DxWBS, it implies that alternative diagnostic methods may be effective in detecting residual disease.
+[h.] Document 0 describes a study where patients with negative US, CT, and FDG-PET/CT underwent posttherapy WBS (RxWBS) without a preliminary DxWBS.
+[i.] This suggests that DxWBS may not be necessary if other diagnostic methods have already been used to rule out metastases.
+[j.] In conclusion, based on the provided context documents, it appears that the necessity of a pre-ablative diagnostic whole-body scan (DxWBS) following total thyroidectomy for well-differentiated thyroid cancer is being questioned, and alternative diagnostic methods may be effective in detecting residual disease.",attribution_failed,98

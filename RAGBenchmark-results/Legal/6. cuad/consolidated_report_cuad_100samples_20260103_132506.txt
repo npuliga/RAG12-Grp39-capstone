@@ -1,0 +1,97 @@
+================================================================================
+               RAG EVALUATION PIPELINE - CONSOLIDATED REPORT
+================================================================================
+Generated: 2026-01-03 13:25:06
+Domain: cuad
+Configuration Category: legal
+================================================================================
+
+================================================================================
+  1. PIPELINE CONFIGURATION SUMMARY
+================================================================================
+
+Domain & Category:            
+  RAGBench Domain:             cuad
+  Configuration Category:      legal
+  Evaluation Samples:          100
+
+Chunking Strategy:             Sliding Window
+  Method:                      Fixed-stride sliding window
+  Window Size:                 300 tokens
+  Stride:                      412 tokens
+  Overlap:                     -112 tokens (~-37%)
+
+Retrieval Strategy:            Hybrid (Dense + Sparse)
+  Retriever K:                 20 candidates
+  Hybrid Alpha:                0.45 (45% dense, 55% sparse)
+  Final Context Docs:          5 documents
+
+Generation Strategy:          
+  Model (Groq API):            llama-3.1-8b-instant
+  Prompt Template:             long_cot
+  Temperature:                 0.1
+  Max Tokens:                  512
+
+================================================================================
+  2. MODEL CONFIGURATION
+================================================================================
+
+Embedding Model:               BAAI/bge-m3
+Reranker Model:                BAAI/bge-reranker-v2-m3
+Generator (Groq):              llama-3.1-8b-instant
+Judge (Groq):                  llama-3.3-70b-versatile
+
+================================================================================
+  3. EVALUATION RESULTS
+================================================================================
+
+Total Samples Processed:       100
+Clean Samples:                 100
+Error Samples:                 0
+
+TRACe Metrics (Mean ± Std):   
+--------------------------------------------------------------------------------
+  Relevance                  0.5037 ± 0.3605
+  Utilization                0.6497 ± 0.4572
+  Completeness               0.6417 ± 0.4051
+  Adherence                  0.0000 ± 0.0000
+  Composite TRACe Score:     0.4487
+
+================================================================================
+  4. VALIDATION METRICS (Ground Truth Alignment)
+================================================================================
+
+RMSE Scores (Lower = Better):
+--------------------------------------------------------------------------------
+  Relevance:    █████████████████████████████████████████████ 0.5743
+  Utilization:  █████████████████████████████████████████████████████████████ 0.7641
+  Completeness: █████████████████████████████████████████████ 0.5743
+
+Binary Classification Metrics (Adherence):
+--------------------------------------------------------------------------------
+  F1-Score:                                              0.0000
+  AUC-ROC:      N/A (insufficient variation)
+
+================================================================================
+  5. PERFORMANCE INTERPRETATION
+================================================================================
+
+Best Performing:               Utilization (0.6497)
+Needs Improvement:             Adherence (0.0000)
+
+Overall Assessment:           
+  ⚠ MODERATE - Performance acceptable but can improve (composite=0.4487)
+
+================================================================================
+  6. OUTPUT FILES GENERATED
+================================================================================
+
+  Results CSV:     /content/rag_cache_single_domain/results_cuad.csv
+  Intermediate:    /content/rag_cache_single_domain/intermediate_data/intermediate_cuad_100samples.csv
+  Original Sample: /content/rag_cache_single_domain/intermediate_data/original_ragbench_cuad_100samples.csv
+  This Report:     /content/rag_cache_single_domain/consolidated_report_cuad_100samples_20260103_132506.txt
+
+================================================================================
+                         END OF CONSOLIDATED REPORT
+================================================================================
+

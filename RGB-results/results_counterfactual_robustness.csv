@@ -1,0 +1,6 @@
+Model,ED (%),CR (%)
+llama-3.1-8b-instant,32.00,26.00
+openai/gpt-oss-20b,24.00,16.00
+qwen/qwen3-32b,29.00,13.00
+llama-3.3-70b-versatile,58.00,49.00
+openai/gpt-oss-120b,38.00,30.00

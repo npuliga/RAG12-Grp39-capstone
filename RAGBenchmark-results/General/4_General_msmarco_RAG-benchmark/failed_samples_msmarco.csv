@@ -1,0 +1,881 @@
+question,context,answer,retrieved_contexts,gold_answer,trace_relevance,trace_utilization,trace_completeness,trace_adherence,attribution_data_json,num_context_sents,context_with_keys,num_answer_sents,answer_with_keys,processing_status,sample_index
+when did the confederate states secede,"The government of the United States (the Union) rejected the claims of secession and considered the Confederacy illegitimate. The American Civil War began with the April 12, 1861 Confederate attack upon Fort Sumter, a Union fort in the harbor of Charleston, South Carolina. On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.
+
+---
+
+The Confederate States of America (CSA or C.S.), commonly referred to as the Confederacy, was a confederation of secessionist American states existing from 1861 to 1865. On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.
+
+---
+
+The most serious attempt at secession was advanced in the years 1860 and 1861 as eleven southern States each declared secession from the United States, and joined together to form the Confederate States of America. The fact that a new union was lawfully formed in the 1780s by secession from the old confederacy did not mean that a new confederacy could be lawfully formed in the 1860s by secession from the old union. ...
+
+---
+
+Between December 1860 and March 1861, seven states in the Deep South left the Union. After the southern attack on Fort Sumter, a union installation in the harbor of Charleston, South Carolina, in April 1861, another four states seceded. Read the proclamations from the southern states in the header above and then describe why the Confederate states seceded. Click to Enlarge. A political cartoon from 1861 shows Florida, Alabama, Mississippi, and Louisiana as men riding donkeys, following South Carolina's lead toward a cliff.
+
+---
+
+The Confederacy Established. South Carolina was the first to secede, on December 20, 1860, followed by Mississippi, Florida, Alabama, Georgia, Louisiana and Texas. On February 8, 1861, representatives of those states announced the formation of the Confederate States of America, with its capital at Montgomery, Alabama.","According to Document 0, the government of the United States rejected the claims of secession, but it does not provide a specific date for the secession of the Confederate States.
+
+According to Document 1, the Confederate Constitution was adopted on March 11, 1861, but it does not provide a specific date for the secession of the states.
+
+According to Document 2, the eleven southern states declared secession in the years 1860 and 1861, but it does not provide a specific date for the secession of the Confederate States.
+
+According to Document 3, between December 1860 and March 1861, seven states in the Deep South left the Union, and after the southern attack on Fort Sumter in April 1861, another four states seceded.
+
+According to Document 4, South Carolina was the first to secede on December 20, 1860, followed by the other states.
+
+Therefore, the dates for the secession of the Confederate States are:
+
+- December 20, 1860 (South Carolina)
+- Between December 1860 and March 1861 (seven states in the Deep South)
+- After April 1861 (four additional states)","['The government of the United States (the Union) rejected the claims of secession and considered the Confederacy illegitimate. The American Civil War began with the April 12, 1861 Confederate attack upon Fort Sumter, a Union fort in the harbor of Charleston, South Carolina. On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.', 'The Confederate States of America (CSA or C.S.), commonly referred to as the Confederacy, was a confederation of secessionist American states existing from 1861 to 1865. On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.', 'The most serious attempt at secession was advanced in the years 1860 and 1861 as eleven southern States each declared secession from the United States, and joined together to form the Confederate States of America. The fact that a new union was lawfully formed in the 1780s by secession from the old confederacy did not mean that a new confederacy could be lawfully formed in the 1860s by secession from the old union. ...', ""Between December 1860 and March 1861, seven states in the Deep South left the Union. After the southern attack on Fort Sumter, a union installation in the harbor of Charleston, South Carolina, in April 1861, another four states seceded. Read the proclamations from the southern states in the header above and then describe why the Confederate states seceded. Click to Enlarge. A political cartoon from 1861 shows Florida, Alabama, Mississippi, and Louisiana as men riding donkeys, following South Carolina's lead toward a cliff."", 'The Confederacy Established. South Carolina was the first to secede, on December 20, 1860, followed by Mississippi, Florida, Alabama, Georgia, Louisiana and Texas. On February 8, 1861, representatives of those states announced the formation of the Confederate States of America, with its capital at Montgomery, Alabama.']","The Confederate states seceded from the Union between December 1860 and June 1861. South Carolina was the first to secede on December 20, 1860, followed by Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas. Later, six other states also seceded, and the Confederate States of America was formed with its capital in Montgomery, Alabama.",0.0,0.0,0.0,0.0,,17,"Document 0:
+[0a] The government of the United States (the Union) rejected the claims of secession and considered the Confederacy illegitimate.
+[0b] The American Civil War began with the April 12, 1861 Confederate attack upon Fort Sumter, a Union fort in the harbor of Charleston, South Carolina.
+[0c] On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.
+
+Document 1:
+[1a] The Confederate States of America (CSA or C.S.
+[1b] ), commonly referred to as the Confederacy, was a confederation of secessionist American states existing from 1861 to 1865.
+[1c] On March 11, 1861, the Confederate Constitution of seven state signatories— South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas — replaced the February 7 provisional Confederated States constitution with one stating in its preamble a desire for a permanent federal government.
+
+Document 2:
+[2a] The most serious attempt at secession was advanced in the years 1860 and 1861 as eleven southern States each declared secession from the United States, and joined together to form the Confederate States of America.
+[2b] The fact that a new union was lawfully formed in the 1780s by secession from the old confederacy did not mean that a new confederacy could be lawfully formed in the 1860s by secession from the old union.
+[2c] ...
+
+Document 3:
+[3a] Between December 1860 and March 1861, seven states in the Deep South left the Union.
+[3b] After the southern attack on Fort Sumter, a union installation in the harbor of Charleston, South Carolina, in April 1861, another four states seceded.
+[3c] Read the proclamations from the southern states in the header above and then describe why the Confederate states seceded.
+[3d] Click to Enlarge.
+[3e] A political cartoon from 1861 shows Florida, Alabama, Mississippi, and Louisiana as men riding donkeys, following South Carolina's lead toward a cliff.
+
+Document 4:
+[4a] The Confederacy Established.
+[4b] South Carolina was the first to secede, on December 20, 1860, followed by Mississippi, Florida, Alabama, Georgia, Louisiana and Texas.
+[4c] On February 8, 1861, representatives of those states announced the formation of the Confederate States of America, with its capital at Montgomery, Alabama.
+",6,"[a.] According to Document 0, the government of the United States rejected the claims of secession, but it does not provide a specific date for the secession of the Confederate States.
+[b.] According to Document 1, the Confederate Constitution was adopted on March 11, 1861, but it does not provide a specific date for the secession of the states.
+[c.] According to Document 2, the eleven southern states declared secession in the years 1860 and 1861, but it does not provide a specific date for the secession of the Confederate States.
+[d.] According to Document 3, between December 1860 and March 1861, seven states in the Deep South left the Union, and after the southern attack on Fort Sumter in April 1861, another four states seceded.
+[e.] According to Document 4, South Carolina was the first to secede on December 20, 1860, followed by the other states.
+[f.] Therefore, the dates for the secession of the Confederate States are:
+
+- December 20, 1860 (South Carolina)
+- Between December 1860 and March 1861 (seven states in the Deep South)
+- After April 1861 (four additional states)",attribution_failed,1
+average salary of rn in ny,"Average RN salaries for job postings in New York, NY are 36% higher than average RN salaries for job postings nationwide.
+
+---
+
+In conducting their annual salary survey of 2011, Advance for NPs & PAs, a peer reviewed industry journal, showed that NPs in Syracuse and Buffalo earned an average of $86,711 and $85,227, respectively. Nurse Practitioners in New York City reported the highest salaries in the state, earning $117,775 on average. The American Academy of Nurse Practitioners reported in their 2011 National NP Compensation Survey that nurse practitioners in the Mideast region, including New York, earned an average base salary of $94,337 and enjoyed an average total income of $101,112.
+
+---
+
+The average salary for registered nurse jobs in Buffalo, NY is $12,000. Average registered nurse salaries can vary greatly due to company, location, industry, experience and benefits. This salary was calculated using the average salary for all jobs with the term registered nurse anywhere in the job listing.
+
+---
+
+Registered Nurse Salary in New York. A survey conducted by the US Bureau of Labor Statistics reveals that the mean wage of a registered nurse in New York was $75,470 and per hour salary was $36.29 in May 2013. New York employed 169,820 RNs in May 2013. Employment per 1000 jobs was 19.666. The figures in indeed.com reveal that the average RN salary in NY was. $80,000 as of Oct 2014. It was 21% greater than the average registered nurse salary for job postings throughout the nation
+
+---
+
+(United States). The average salary for a Registered Nurse (RN) in New York, New York is $69,072 per year. Most people with this job move on to other positions after 20 years in this field. The highest paying skills associated with this job are Critical Care, Oncology, and Telemetry. $48,003 - $88,775.","Based on the provided context documents, the average salary of an RN in NY can be found in multiple documents. 
+
+Document 3 states that the mean wage of a registered nurse in New York was $75,470 and per hour salary was $36.29 in May 2013. 
+
+Document 4 states that the average salary for a Registered Nurse (RN) in New York, New York is $69,072 per year.
+
+Document 3 also mentions that indeed.com reveals the average RN salary in NY was $80,000 as of Oct 2014.
+
+Document 2 mentions that the average salary for registered nurse jobs in Buffalo, NY is $12,000, but this is likely an outlier due to the specific location and job listings.
+
+Document 1 mentions average salaries for NPs in different locations, but does not provide a direct average salary for RNs in NY.
+
+Document 0 mentions that average RN salaries for job postings in New York, NY are 36% higher than average RN salaries for job postings nationwide, but does not provide a specific average salary.
+
+Therefore, the average salary of an RN in NY can be estimated to be between $69,072 and $80,000, based on the information provided in Documents 3 and 4.","['Average RN salaries for job postings in New York, NY are 36% higher than average RN salaries for job postings nationwide.', 'In conducting their annual salary survey of 2011, Advance for NPs & PAs, a peer reviewed industry journal, showed that NPs in Syracuse and Buffalo earned an average of $86,711 and $85,227, respectively. Nurse Practitioners in New York City reported the highest salaries in the state, earning $117,775 on average. The American Academy of Nurse Practitioners reported in their 2011 National NP Compensation Survey that nurse practitioners in the Mideast region, including New York, earned an average base salary of $94,337 and enjoyed an average total income of $101,112.', 'The average salary for registered nurse jobs in Buffalo, NY is $12,000. Average registered nurse salaries can vary greatly due to company, location, industry, experience and benefits. This salary was calculated using the average salary for all jobs with the term registered nurse anywhere in the job listing.', 'Registered Nurse Salary in New York. A survey conducted by the US Bureau of Labor Statistics reveals that the mean wage of a registered nurse in New York was $75,470 and per hour salary was $36.29 in May 2013. New York employed 169,820 RNs in May 2013. Employment per 1000 jobs was 19.666. The figures in indeed.com reveal that the average RN salary in NY was. $80,000 as of Oct 2014. It was 21% greater than the average registered nurse salary for job postings throughout the nation', '(United States). The average salary for a Registered Nurse (RN) in New York, New York is $69,072 per year. Most people with this job move on to other positions after 20 years in this field. The highest paying skills associated with this job are Critical Care, Oncology, and Telemetry. $48,003 - $88,775.']","The average salary of a Registered Nurse (RN) in New York, New York is $69,072 per year. However, there are also reports of higher average salaries for RNs in New York, such as $75,470 according to the US Bureau of Labor Statistics and $80,000 according to indeed.com. Additionally, there were reports of Nurse Practitioners in New York City earning $117,775 on average.",0.0,0.0,0.0,0.0,,19,"Document 0:
+[0a] Average RN salaries for job postings in New York, NY are 36% higher than average RN salaries for job postings nationwide.
+
+Document 1:
+[1a] In conducting their annual salary survey of 2011, Advance for NPs & PAs, a peer reviewed industry journal, showed that NPs in Syracuse and Buffalo earned an average of $86,711 and $85,227, respectively.
+[1b] Nurse Practitioners in New York City reported the highest salaries in the state, earning $117,775 on average.
+[1c] The American Academy of Nurse Practitioners reported in their 2011 National NP Compensation Survey that nurse practitioners in the Mideast region, including New York, earned an average base salary of $94,337 and enjoyed an average total income of $101,112.
+
+Document 2:
+[2a] The average salary for registered nurse jobs in Buffalo, NY is $12,000.
+[2b] Average registered nurse salaries can vary greatly due to company, location, industry, experience and benefits.
+[2c] This salary was calculated using the average salary for all jobs with the term registered nurse anywhere in the job listing.
+
+Document 3:
+[3a] Registered Nurse Salary in New York.
+[3b] A survey conducted by the US Bureau of Labor Statistics reveals that the mean wage of a registered nurse in New York was $75,470 and per hour salary was $36.29 in May 2013.
+[3c] New York employed 169,820 RNs in May 2013.
+[3d] Employment per 1000 jobs was 19.666.
+[3e] The figures in indeed.com reveal that the average RN salary in NY was.
+[3f] $80,000 as of Oct 2014.
+[3g] It was 21% greater than the average registered nurse salary for job postings throughout the nation
+
+Document 4:
+[4a] (United States).
+[4b] The average salary for a Registered Nurse (RN) in New York, New York is $69,072 per year.
+[4c] Most people with this job move on to other positions after 20 years in this field.
+[4d] The highest paying skills associated with this job are Critical Care, Oncology, and Telemetry.
+[4e] $48,003 - $88,775.
+",8,"[a.] Based on the provided context documents, the average salary of an RN in NY can be found in multiple documents.
+[b.] Document 3 states that the mean wage of a registered nurse in New York was $75,470 and per hour salary was $36.29 in May 2013.
+[c.] Document 4 states that the average salary for a Registered Nurse (RN) in New York, New York is $69,072 per year.
+[d.] Document 3 also mentions that indeed.com reveals the average RN salary in NY was $80,000 as of Oct 2014.
+[e.] Document 2 mentions that the average salary for registered nurse jobs in Buffalo, NY is $12,000, but this is likely an outlier due to the specific location and job listings.
+[f.] Document 1 mentions average salaries for NPs in different locations, but does not provide a direct average salary for RNs in NY.
+[g.] Document 0 mentions that average RN salaries for job postings in New York, NY are 36% higher than average RN salaries for job postings nationwide, but does not provide a specific average salary.
+[h.] Therefore, the average salary of an RN in NY can be estimated to be between $69,072 and $80,000, based on the information provided in Documents 3 and 4.",attribution_failed,3
+how to identify waste in a process,"Many lean practitioners see value stream mapping as the fundamental tool to identify waste, reduce process cycle times, and implement process improvement. Some organizations treat the value stream map as the hallmark of their lean efforts.
+
+---
+
+Description. Waste is defined as any activity that does not add value to the customer or that the customer is not willing to pay for. Waste occurs in every process and in organisation. No matter how effective or efficient a process may be, some level of waste is always present. Waste is equivalent to non-value add work and is the antithesis of that which is value adding. work and used to calculate process efficiency. To distinguish between the wastes of transport and movement; transport is the movement of. work between process steps, motion is movement within an activity step.
+
+---
+
+(+4 Page PDF). Stop. Don’t Look. Listen. 15 Sounds That Shout Waste. Waste reduction is a cornerstone of Lean. Waste is anything that does not add value to a process or serve the customer. The first step to eliminating waste is identifying it. Most people do this by observing a process and looking for inefficiency or redundancy. 15 Sounds That Shout Waste. Stop. Don’t Look. Listen. 15 Sounds That Shout Waste. Waste reduction is a cornerstone of Lean. Waste is anything that does not add value to a process or serve the customer.
+
+---
+
+1 The 7 Wastes are a great way to make waste identification a systematic process. 2  Categorizing waste into the seven forms makes you more likely to identify a greater number of problems. 3  Identifying waste is only part of the battle. Most of the Lean tools, at their core, focus on reducing waste to improve flow. The seven wastes provide a systematic way to categorize problems and identify improvement priorities. When assessing a process, looking for the seven wastes helps Lean teams find more opportunities to streamline the flow of work.
+
+---
+
+Identify inefficiency and waste in your processes. Waste is anything that does not add value to a product or service. The acronym TIM WOODS has been used as a helpful way of identifying waste: 1  T ransport-minimise movement of materials so processes are near each other. 2 I nventory (stock) - aim for 'just-in-time' production. The objective is to identify the causes of problems and solve them. 1  Look at your existing processes and identify areas where waste is a problem. 2  Get additional information from customers or suppliers if necessary.","According to Document 1, waste is defined as any activity that does not add value to the customer or that the customer is not willing to pay for. 
+
+Document 1 also mentions that waste occurs in every process and in organisation, and that no matter how effective or efficient a process may be, some level of waste is always present.
+
+Document 2 provides a similar definition of waste, stating that it is anything that does not add value to a process or serve the customer.
+
+Document 4 suggests using the TIM WOODS acronym to identify waste, which includes:
+
+- Transport: minimise movement of materials so processes are near each other.
+- Inventory (stock): aim for 'just-in-time' production.
+
+Additionally, Document 4 recommends looking at existing processes and identifying areas where waste is a problem, and getting additional information from customers or suppliers if necessary.
+
+Document 3 mentions that the 7 Wastes provide a systematic way to categorize problems and identify improvement priorities, but it does not provide a detailed description of how to identify waste.
+
+Document 0 does not provide any information on how to identify waste.
+
+Therefore, the answer to the question is based on the information provided in Documents 1, 2, 4.","['Many lean practitioners see value stream mapping as the fundamental tool to identify waste, reduce process cycle times, and implement process improvement. Some organizations treat the value stream map as the hallmark of their lean efforts.', 'Description. Waste is defined as any activity that does not add value to the customer or that the customer is not willing to pay for. Waste occurs in every process and in organisation. No matter how effective or efficient a process may be, some level of waste is always present. Waste is equivalent to non-value add work and is the antithesis of that which is value adding. work and used to calculate process efficiency. To distinguish between the wastes of transport and movement; transport is the movement of. work between process steps, motion is movement within an activity step.', '(+4 Page PDF). Stop. Don’t Look. Listen. 15 Sounds That Shout Waste. Waste reduction is a cornerstone of Lean. Waste is anything that does not add value to a process or serve the customer. The first step to eliminating waste is identifying it. Most people do this by observing a process and looking for inefficiency or redundancy. 15 Sounds That Shout Waste. Stop. Don’t Look. Listen. 15 Sounds That Shout Waste. Waste reduction is a cornerstone of Lean. Waste is anything that does not add value to a process or serve the customer.', '1 The 7 Wastes are a great way to make waste identification a systematic process. 2  Categorizing waste into the seven forms makes you more likely to identify a greater number of problems. 3  Identifying waste is only part of the battle. Most of the Lean tools, at their core, focus on reducing waste to improve flow. The seven wastes provide a systematic way to categorize problems and identify improvement priorities. When assessing a process, looking for the seven wastes helps Lean teams find more opportunities to streamline the flow of work.', ""Identify inefficiency and waste in your processes. Waste is anything that does not add value to a product or service. The acronym TIM WOODS has been used as a helpful way of identifying waste: 1  T ransport-minimise movement of materials so processes are near each other. 2 I nventory (stock) - aim for 'just-in-time' production. The objective is to identify the causes of problems and solve them. 1  Look at your existing processes and identify areas where waste is a problem. 2  Get additional information from customers or suppliers if necessary.""]","To identify waste in a process, you can:
+- Be conscious of the waste and be accountable for it.
+- Measure the waste and eliminate or reduce it.
+- Use the acronym TIM WOODS to identify waste: Transport, Inventory (stock), Motion, Waiting, Over-processing, Overproduction, and Defects.
+- Look for inefficiency or redundancy in the process, and listen for sounds that indicate waste.
+- Utilize value stream mapping to identify waste, reduce process cycle times, and implement process improvement.
+- Use the 7 Wastes framework to systematically categorize different types of waste and prioritize improvement efforts.",0.0,0.0,0.0,0.0,,39,"Document 0:
+[0a] Many lean practitioners see value stream mapping as the fundamental tool to identify waste, reduce process cycle times, and implement process improvement.
+[0b] Some organizations treat the value stream map as the hallmark of their lean efforts.
+
+Document 1:
+[1a] Description.
+[1b] Waste is defined as any activity that does not add value to the customer or that the customer is not willing to pay for.
+[1c] Waste occurs in every process and in organisation.
+[1d] No matter how effective or efficient a process may be, some level of waste is always present.
+[1e] Waste is equivalent to non-value add work and is the antithesis of that which is value adding.
+[1f] work and used to calculate process efficiency.
+[1g] To distinguish between the wastes of transport and movement; transport is the movement of.
+[1h] work between process steps, motion is movement within an activity step.
+
+Document 2:
+[2a] (+4 Page PDF).
+[2b] Stop.
+[2c] Don’t Look.
+[2d] Listen.
+[2e] 15 Sounds That Shout Waste.
+[2f] Waste reduction is a cornerstone of Lean.
+[2g] Waste is anything that does not add value to a process or serve the customer.
+[2h] The first step to eliminating waste is identifying it.
+[2i] Most people do this by observing a process and looking for inefficiency or redundancy.
+[2j] 15 Sounds That Shout Waste.
+[2k] Stop.
+[2l] Don’t Look.
+[2m] Listen.
+[2n] 15 Sounds That Shout Waste.
+[2o] Waste reduction is a cornerstone of Lean.
+[2p] Waste is anything that does not add value to a process or serve the customer.
+
+Document 3:
+[3a] 1 The 7 Wastes are a great way to make waste identification a systematic process.
+[3b] 2  Categorizing waste into the seven forms makes you more likely to identify a greater number of problems.
+[3c] 3  Identifying waste is only part of the battle.
+[3d] Most of the Lean tools, at their core, focus on reducing waste to improve flow.
+[3e] The seven wastes provide a systematic way to categorize problems and identify improvement priorities.
+[3f] When assessing a process, looking for the seven wastes helps Lean teams find more opportunities to streamline the flow of work.
+
+Document 4:
+[4a] Identify inefficiency and waste in your processes.
+[4b] Waste is anything that does not add value to a product or service.
+[4c] The acronym TIM WOODS has been used as a helpful way of identifying waste: 1  T ransport-minimise movement of materials so processes are near each other.
+[4d] 2 I nventory (stock) - aim for 'just-in-time' production.
+[4e] The objective is to identify the causes of problems and solve them.
+[4f] 1  Look at your existing processes and identify areas where waste is a problem.
+[4g] 2  Get additional information from customers or suppliers if necessary.
+",9,"[a.] According to Document 1, waste is defined as any activity that does not add value to the customer or that the customer is not willing to pay for.
+[b.] Document 1 also mentions that waste occurs in every process and in organisation, and that no matter how effective or efficient a process may be, some level of waste is always present.
+[c.] Document 2 provides a similar definition of waste, stating that it is anything that does not add value to a process or serve the customer.
+[d.] Document 4 suggests using the TIM WOODS acronym to identify waste, which includes:
+
+- Transport: minimise movement of materials so processes are near each other.
+[e.] - Inventory (stock): aim for 'just-in-time' production.
+[f.] Additionally, Document 4 recommends looking at existing processes and identifying areas where waste is a problem, and getting additional information from customers or suppliers if necessary.
+[g.] Document 3 mentions that the 7 Wastes provide a systematic way to categorize problems and identify improvement priorities, but it does not provide a detailed description of how to identify waste.
+[h.] Document 0 does not provide any information on how to identify waste.
+[i.] Therefore, the answer to the question is based on the information provided in Documents 1, 2, 4.",attribution_failed,13
+what is the average cost for new carpet,"Typical Carpet Cost: Ranges from $15 to $22 per yard Carpet Face Weight: 30 to 40 ounce Carpet Fiber: Nylon, Sorona PTT, Smartstrand Common Styles: Plush, textured plush, sculptured, Berber, Cut Pile, Saxony Typical Lifespan: 6 to 12 years Padding Cost: Ranges from $3.00 - $4.50 per square yard. A typical 2 Bedroom home requires about 100 yards of Carpet. Here's what it will likely cost you for the Carpet, Padding and Installation depending on your Traffic Level and How Long you want your Carpet to Last. Estimated Cost for 100 yards of Nylon Carpet / Pad, Installed.
+
+---
+
+Some manufacturers create temporary carpets designed for five years of use. Those carpets can cost $15 to $30 per square yard. Nylon carpets designed for 10 years of use range in price from $20 to $35 per square yard. Carpet manufacturers also release carpets designed for 15 to 20 years of use, and those carpets can cost $25 to $45 per square yard.
+
+---
+
+Labor. Labor costs are one of the most flexible aspects of carpet installation and vary depending on which installer you talk to. As of this writing, expect to pay between $9 to $12 per square yard of carpet installation for a competitive, average installer. Luxury carpets can cost three times that. Material Costs. As of 2013, carpet costs range depending on the quality you desire, with a low-end carpet ranging from $2 to $3 on average per square foot. Carpet is actually sold by the yard, but most shops advertise in square feet to avoid customer confusion
+
+---
+
+Step 2: Determining the cost of the carpet. Carpet prices range anywhere from $0.50 to over $10 per square foot. Most homes will want a carpet that is between $2-$4 per square foot, but this is by no means a rule. The carpet specifications you need for your life style and the kind of deal you strike will have a big impact on the carpet price. Carpet pad cost: $0.30 to $0.60 sq/ft. Carpet installation cost: $0.50 sq/ft. For budgeting purposes, adding $1.00 sq/ft. for padding and installation to the carpet cost gives a good estimate. Captain’s parting words: There’s no exact answer for how much carpet costs.
+
+---
+
+1 Selecting the carpet-carpeting can cost as little as $2 per square foot, or as high as $100 per square yard, but the average carpet and pad will cost between $30 and $40 per square yard-for a total of around $995 for the carpeting alone.","To find the average cost for new carpet, we need to consider the cost of the carpet itself and the cost of installation. 
+
+From Document 0, we know that a typical 2-bedroom home requires about 100 yards of carpet. The cost of carpet ranges from $15 to $22 per yard. 
+
+From Document 1, we can see that Nylon carpets designed for 10 years of use range in price from $20 to $35 per square yard. 
+
+From Document 2, we know that carpet costs range depending on the quality you desire, with a low-end carpet ranging from $2 to $3 on average per square foot. However, carpet is actually sold by the yard, so we need to convert this to a yard price. There are 9 square feet in a square yard, so $2 to $3 per square foot is $18 to $27 per square yard.
+
+From Document 3, we know that carpet prices range anywhere from $0.50 to over $10 per square foot. However, for budgeting purposes, adding $1.00 sq/ft for padding and installation to the carpet cost gives a good estimate. This would be $9 to $11 per square foot, or $81 to $99 per square yard.
+
+From Document 4, we know that the average carpet and pad will cost between $30 and $40 per square yard.
+
+Considering all the information, the average cost for new carpet is likely between $20 to $35 per square yard, as this is the range given in Document 1 for Nylon carpets designed for 10 years of use.","[""Typical Carpet Cost: Ranges from $15 to $22 per yard Carpet Face Weight: 30 to 40 ounce Carpet Fiber: Nylon, Sorona PTT, Smartstrand Common Styles: Plush, textured plush, sculptured, Berber, Cut Pile, Saxony Typical Lifespan: 6 to 12 years Padding Cost: Ranges from $3.00 - $4.50 per square yard. A typical 2 Bedroom home requires about 100 yards of Carpet. Here's what it will likely cost you for the Carpet, Padding and Installation depending on your Traffic Level and How Long you want your Carpet to Last. Estimated Cost for 100 yards of Nylon Carpet / Pad, Installed."", 'Some manufacturers create temporary carpets designed for five years of use. Those carpets can cost $15 to $30 per square yard. Nylon carpets designed for 10 years of use range in price from $20 to $35 per square yard. Carpet manufacturers also release carpets designed for 15 to 20 years of use, and those carpets can cost $25 to $45 per square yard.', 'Labor. Labor costs are one of the most flexible aspects of carpet installation and vary depending on which installer you talk to. As of this writing, expect to pay between $9 to $12 per square yard of carpet installation for a competitive, average installer. Luxury carpets can cost three times that. Material Costs. As of 2013, carpet costs range depending on the quality you desire, with a low-end carpet ranging from $2 to $3 on average per square foot. Carpet is actually sold by the yard, but most shops advertise in square feet to avoid customer confusion', 'Step 2: Determining the cost of the carpet. Carpet prices range anywhere from $0.50 to over $10 per square foot. Most homes will want a carpet that is between $2-$4 per square foot, but this is by no means a rule. The carpet specifications you need for your life style and the kind of deal you strike will have a big impact on the carpet price. Carpet pad cost: $0.30 to $0.60 sq/ft. Carpet installation cost: $0.50 sq/ft. For budgeting purposes, adding $1.00 sq/ft. for padding and installation to the carpet cost gives a good estimate. Captain’s parting words: There’s no exact answer for how much carpet costs.', '1 Selecting the carpet-carpeting can cost as little as $2 per square foot, or as high as $100 per square yard, but the average carpet and pad will cost between $30 and $40 per square yard-for a total of around $995 for the carpeting alone.']",The average cost for new carpet is between $30 and $40 per square yard.,0.0,0.0,0.0,0.0,,25,"Document 0:
+[0a] Typical Carpet Cost: Ranges from $15 to $22 per yard Carpet Face Weight: 30 to 40 ounce Carpet Fiber: Nylon, Sorona PTT, Smartstrand Common Styles: Plush, textured plush, sculptured, Berber, Cut Pile, Saxony Typical Lifespan: 6 to 12 years Padding Cost: Ranges from $3.00 - $4.50 per square yard.
+[0b] A typical 2 Bedroom home requires about 100 yards of Carpet.
+[0c] Here's what it will likely cost you for the Carpet, Padding and Installation depending on your Traffic Level and How Long you want your Carpet to Last.
+[0d] Estimated Cost for 100 yards of Nylon Carpet / Pad, Installed.
+
+Document 1:
+[1a] Some manufacturers create temporary carpets designed for five years of use.
+[1b] Those carpets can cost $15 to $30 per square yard.
+[1c] Nylon carpets designed for 10 years of use range in price from $20 to $35 per square yard.
+[1d] Carpet manufacturers also release carpets designed for 15 to 20 years of use, and those carpets can cost $25 to $45 per square yard.
+
+Document 2:
+[2a] Labor.
+[2b] Labor costs are one of the most flexible aspects of carpet installation and vary depending on which installer you talk to.
+[2c] As of this writing, expect to pay between $9 to $12 per square yard of carpet installation for a competitive, average installer.
+[2d] Luxury carpets can cost three times that.
+[2e] Material Costs.
+[2f] As of 2013, carpet costs range depending on the quality you desire, with a low-end carpet ranging from $2 to $3 on average per square foot.
+[2g] Carpet is actually sold by the yard, but most shops advertise in square feet to avoid customer confusion
+
+Document 3:
+[3a] Step 2: Determining the cost of the carpet.
+[3b] Carpet prices range anywhere from $0.50 to over $10 per square foot.
+[3c] Most homes will want a carpet that is between $2-$4 per square foot, but this is by no means a rule.
+[3d] The carpet specifications you need for your life style and the kind of deal you strike will have a big impact on the carpet price.
+[3e] Carpet pad cost: $0.30 to $0.60 sq/ft.
+[3f] Carpet installation cost: $0.50 sq/ft.
+[3g] For budgeting purposes, adding $1.00 sq/ft.
+[3h] for padding and installation to the carpet cost gives a good estimate.
+[3i] Captain’s parting words: There’s no exact answer for how much carpet costs.
+
+Document 4:
+[4a] 1 Selecting the carpet-carpeting can cost as little as $2 per square foot, or as high as $100 per square yard, but the average carpet and pad will cost between $30 and $40 per square yard-for a total of around $995 for the carpeting alone.
+",12,"[a.] To find the average cost for new carpet, we need to consider the cost of the carpet itself and the cost of installation.
+[b.] From Document 0, we know that a typical 2-bedroom home requires about 100 yards of carpet.
+[c.] The cost of carpet ranges from $15 to $22 per yard.
+[d.] From Document 1, we can see that Nylon carpets designed for 10 years of use range in price from $20 to $35 per square yard.
+[e.] From Document 2, we know that carpet costs range depending on the quality you desire, with a low-end carpet ranging from $2 to $3 on average per square foot.
+[f.] However, carpet is actually sold by the yard, so we need to convert this to a yard price.
+[g.] There are 9 square feet in a square yard, so $2 to $3 per square foot is $18 to $27 per square yard.
+[h.] From Document 3, we know that carpet prices range anywhere from $0.50 to over $10 per square foot.
+[i.] However, for budgeting purposes, adding $1.00 sq/ft for padding and installation to the carpet cost gives a good estimate.
+[j.] This would be $9 to $11 per square foot, or $81 to $99 per square yard.
+[k.] From Document 4, we know that the average carpet and pad will cost between $30 and $40 per square yard.
+[l.] Considering all the information, the average cost for new carpet is likely between $20 to $35 per square yard, as this is the range given in Document 1 for Nylon carpets designed for 10 years of use.",attribution_failed,26
+how long for good to leave your stomach,"3 to 3 hrs in stomach. 6 to 8 hrs for digestion. it stays in the stomach for 2 hours and then in the intestine for another 2 hours. the undigested food goes to the large intestine and the digested food goes to whole body through blood. Carbhydrates and proteins about 1 1/2 -2 hrs. Fats 2 hrs
+
+---
+
+Digestion time varies between individuals and between men and women. After you eat, it takes about six to eight hours for food to pass through your stomach and small intestine. Food then enters your large intestine (colon) for further digestion, absorption of water and, finally, elimination of undigested food.
+
+---
+
+It usually takes about 4 to 6 hours for a full stomach to digest the food. However, this varies from person to person, and if vomitting occurs, much less time. It takes … from 12 to 24 hours for the food to completely leave the digestive/excremetory systems. 7 people found this useful. How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day. You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.
+
+---
+
+It takes anywhere from 1 to 3 hours for food to completely exit the stomach, depending on how much food you and what food you eat (protein takes longer to digest). Large meals … take 2 to 5 hours. How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day. You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.
+
+---
+
+In the stomach, food tends to hang around in the stomach for different time scales depending on a variety of factors including the amount of food you have consumed, how much fat it contains, and also the acidity of the stomach. However, all food should have left the stomach within 2 to 4 hours. (approx. time spent in stomach before emptying) Liquid: Water-when stomach is empty, leaves immediately and goes into intestines, Juices-Fruit vegetables, vegetable broth - 15 to 20 minutes. Semi-liquid (blended salad, vegetables or fruits) - 20 to 30 min. Fruits: Watermelon - 20 min.digestion time.","Based on the context documents, the time it takes for food to leave the stomach varies. 
+
+Document 0 states that it stays in the stomach for 2 hours. 
+Document 1 does not provide a specific time frame for food to leave the stomach, but mentions that it takes about 6 to 8 hours for food to pass through the stomach and small intestine.
+Document 2 does not provide a specific time frame for food to leave the stomach.
+Document 3 states that it takes anywhere from 1 to 3 hours for food to completely exit the stomach, depending on how much food you eat and what food you eat.
+Document 4 states that all food should have left the stomach within 2 to 4 hours.
+
+Therefore, the answer to the question is that food leaves the stomach within 1 to 4 hours, depending on the factors mentioned in the documents.","['3 to 3 hrs in stomach. 6 to 8 hrs for digestion. it stays in the stomach for 2 hours and then in the intestine for another 2 hours. the undigested food goes to the large intestine and the digested food goes to whole body through blood. Carbhydrates and proteins about 1 1/2 -2 hrs. Fats 2 hrs', 'Digestion time varies between individuals and between men and women. After you eat, it takes about six to eight hours for food to pass through your stomach and small intestine. Food then enters your large intestine (colon) for further digestion, absorption of water and, finally, elimination of undigested food.', 'It usually takes about 4 to 6 hours for a full stomach to digest the food. However, this varies from person to person, and if vomitting occurs, much less time. It takes … from 12 to 24 hours for the food to completely leave the digestive/excremetory systems. 7 people found this useful. How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day. You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.', 'It takes anywhere from 1 to 3 hours for food to completely exit the stomach, depending on how much food you and what food you eat (protein takes longer to digest). Large meals … take 2 to 5 hours. How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day. You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.', 'In the stomach, food tends to hang around in the stomach for different time scales depending on a variety of factors including the amount of food you have consumed, how much fat it contains, and also the acidity of the stomach. However, all food should have left the stomach within 2 to 4 hours. (approx. time spent in stomach before emptying) Liquid: Water-when stomach is empty, leaves immediately and goes into intestines, Juices-Fruit vegetables, vegetable broth - 15 to 20 minutes. Semi-liquid (blended salad, vegetables or fruits) - 20 to 30 min. Fruits: Watermelon - 20 min.digestion time.']","Most of the food should have left the stomach within 2 to 4 hours, however, it can take several hours for all the food to completely empty.",0.0,0.0,0.0,0.0,,25,"Document 0:
+[0a] 3 to 3 hrs in stomach.
+[0b] 6 to 8 hrs for digestion.
+[0c] it stays in the stomach for 2 hours and then in the intestine for another 2 hours.
+[0d] the undigested food goes to the large intestine and the digested food goes to whole body through blood.
+[0e] Carbhydrates and proteins about 1 1/2 -2 hrs.
+[0f] Fats 2 hrs
+
+Document 1:
+[1a] Digestion time varies between individuals and between men and women.
+[1b] After you eat, it takes about six to eight hours for food to pass through your stomach and small intestine.
+[1c] Food then enters your large intestine (colon) for further digestion, absorption of water and, finally, elimination of undigested food.
+
+Document 2:
+[2a] It usually takes about 4 to 6 hours for a full stomach to digest the food.
+[2b] However, this varies from person to person, and if vomitting occurs, much less time.
+[2c] It takes … from 12 to 24 hours for the food to completely leave the digestive/excremetory systems.
+[2d] 7 people found this useful.
+[2e] How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day.
+[2f] You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.
+
+Document 3:
+[3a] It takes anywhere from 1 to 3 hours for food to completely exit the stomach, depending on how much food you and what food you eat (protein takes longer to digest).
+[3b] Large meals … take 2 to 5 hours.
+[3c] How long it takes to get a flat stomach depends on a variety of  factors such as body shape, how much exercise you do and how many  calories you consume per day.
+[3d] You would n … eed to follow a strict  diet and exercise plan to flatten your stomach, and this could take  months if not years.
+
+Document 4:
+[4a] In the stomach, food tends to hang around in the stomach for different time scales depending on a variety of factors including the amount of food you have consumed, how much fat it contains, and also the acidity of the stomach.
+[4b] However, all food should have left the stomach within 2 to 4 hours.
+[4c] (approx.
+[4d] time spent in stomach before emptying) Liquid: Water-when stomach is empty, leaves immediately and goes into intestines, Juices-Fruit vegetables, vegetable broth - 15 to 20 minutes.
+[4e] Semi-liquid (blended salad, vegetables or fruits) - 20 to 30 min.
+[4f] Fruits: Watermelon - 20 min.digestion time.
+",7,"[a.] Based on the context documents, the time it takes for food to leave the stomach varies.
+[b.] Document 0 states that it stays in the stomach for 2 hours.
+[c.] Document 1 does not provide a specific time frame for food to leave the stomach, but mentions that it takes about 6 to 8 hours for food to pass through the stomach and small intestine.
+[d.] Document 2 does not provide a specific time frame for food to leave the stomach.
+[e.] Document 3 states that it takes anywhere from 1 to 3 hours for food to completely exit the stomach, depending on how much food you eat and what food you eat.
+[f.] Document 4 states that all food should have left the stomach within 2 to 4 hours.
+[g.] Therefore, the answer to the question is that food leaves the stomach within 1 to 4 hours, depending on the factors mentioned in the documents.",attribution_failed,36
+what is frittata recipe,"Directions. 1 In a small bowl, whisk eggs; set aside. 2 In an 8-in. 3  ovenproof skillet, saute the onion, pepper and mushrooms in oil until tender. 4  Reduce heat; sprinkle with crab. 5  Top with eggs. 6  Cover and cook for 5-7 minutes or until nearly set. 7  Uncover skillet; sprinkle with cheese. 1
+
+---
+
+Season the vegetables with salt, and pepper. In a medium bowl, beat together the eggs, basil, cheese, salt, and pepper. Pour into the skillet over the vegetables. Reduce heat to medium-low and scramble the eggs for 1 minute. Return the potatoes to the skillet. Cook for an additional 2 to 3 minutes, or just until the eggs start to set around the edges.
+
+---
+
+5. Bake the Frittata: Put the entire pan in the oven and bake for 8 to 10 minutes until the eggs are set. To check, cut a small slit in the center of the frittata. If raw eggs run into the cut, bake for another few minutes; if the eggs are set, pull the frittata from the oven.
+
+---
+
+For this frittata recipe we cook everything in a cast-iron skillet because it can be heated on the stovetop and then transferred to the oven where the cooking is finished. 1 Cook the bacon in a cast iron skillet over medium-low heat. 2 When bacon is crispy, remove it from the pan, drain on paper towels and set aside. 3 When it's cool, roughly chop it into ¼ inch pieces — or just crumble it up.
+
+---
+
+Frittata is an egg-based Italian dish similar to an omelette or crustless quiche, enriched with additional ingredients such as meats, cheeses, vegetables or pasta. The word frittata is Italian and roughly translates to fried. The Italian word frittata derives from friggere and roughly means fried. This was originally a general term for cooking eggs in a skillet, anywhere on the spectrum from fried egg, through conventional omelette, to an Italian version of the Spanish tortilla de patatas, made with fried potato.","Based on the provided context documents, it appears that a frittata recipe is an Italian dish made with eggs and various additional ingredients such as meats, cheeses, vegetables, or pasta. It is similar to an omelette or crustless quiche.
+
+The documents provide several different frittata recipes, including:
+
+- A recipe that involves sautéing vegetables and crab in a skillet, then topping with eggs and cheese (Document 0).
+- A recipe that involves beating eggs with basil, cheese, salt, and pepper, then pouring over vegetables in a skillet (Document 1).
+- A recipe that involves baking a frittata in the oven after cooking the eggs and other ingredients on the stovetop (Document 2).
+- A recipe that involves cooking bacon in a cast-iron skillet, then chopping it and using it in a frittata (Document 3).
+
+These recipes suggest that frittata can be made in a variety of ways, but they all involve cooking eggs and other ingredients in a skillet, often with the addition of cheese, meats, and vegetables.","['Directions. 1 In a small bowl, whisk eggs; set aside. 2 In an 8-in. 3  ovenproof skillet, saute the onion, pepper and mushrooms in oil until tender. 4  Reduce heat; sprinkle with crab. 5  Top with eggs. 6  Cover and cook for 5-7 minutes or until nearly set. 7  Uncover skillet; sprinkle with cheese. 1', 'Season the vegetables with salt, and pepper. In a medium bowl, beat together the eggs, basil, cheese, salt, and pepper. Pour into the skillet over the vegetables. Reduce heat to medium-low and scramble the eggs for 1 minute. Return the potatoes to the skillet. Cook for an additional 2 to 3 minutes, or just until the eggs start to set around the edges.', '5. Bake the Frittata: Put the entire pan in the oven and bake for 8 to 10 minutes until the eggs are set. To check, cut a small slit in the center of the frittata. If raw eggs run into the cut, bake for another few minutes; if the eggs are set, pull the frittata from the oven.', ""For this frittata recipe we cook everything in a cast-iron skillet because it can be heated on the stovetop and then transferred to the oven where the cooking is finished. 1 Cook the bacon in a cast iron skillet over medium-low heat. 2 When bacon is crispy, remove it from the pan, drain on paper towels and set aside. 3 When it's cool, roughly chop it into ¼ inch pieces — or just crumble it up."", 'Frittata is an egg-based Italian dish similar to an omelette or crustless quiche, enriched with additional ingredients such as meats, cheeses, vegetables or pasta. The word frittata is Italian and roughly translates to fried. The Italian word frittata derives from friggere and roughly means fried. This was originally a general term for cooking eggs in a skillet, anywhere on the spectrum from fried egg, through conventional omelette, to an Italian version of the Spanish tortilla de patatas, made with fried potato.']","A frittata recipe is an egg-based Italian dish similar to an omelette or crustless quiche, enriched with additional ingredients such as meats, cheeses, vegetables, or pasta. The frittata is cooked in a skillet on the stovetop and then transferred to the oven to finish cooking. Ingredients such as bacon, asparagus, ham, potatoes, onions, peppers, mushrooms, and cheese are often used in frittata recipes.",0.0,0.0,0.0,0.0,,27,"Document 0:
+[0a] Directions.
+[0b] 1 In a small bowl, whisk eggs; set aside.
+[0c] 2 In an 8-in.
+[0d] 3  ovenproof skillet, saute the onion, pepper and mushrooms in oil until tender.
+[0e] 4  Reduce heat; sprinkle with crab.
+[0f] 5  Top with eggs.
+[0g] 6  Cover and cook for 5-7 minutes or until nearly set.
+[0h] 7  Uncover skillet; sprinkle with cheese.
+[0i] 1
+
+Document 1:
+[1a] Season the vegetables with salt, and pepper.
+[1b] In a medium bowl, beat together the eggs, basil, cheese, salt, and pepper.
+[1c] Pour into the skillet over the vegetables.
+[1d] Reduce heat to medium-low and scramble the eggs for 1 minute.
+[1e] Return the potatoes to the skillet.
+[1f] Cook for an additional 2 to 3 minutes, or just until the eggs start to set around the edges.
+
+Document 2:
+[2a] 5.
+[2b] Bake the Frittata: Put the entire pan in the oven and bake for 8 to 10 minutes until the eggs are set.
+[2c] To check, cut a small slit in the center of the frittata.
+[2d] If raw eggs run into the cut, bake for another few minutes; if the eggs are set, pull the frittata from the oven.
+
+Document 3:
+[3a] For this frittata recipe we cook everything in a cast-iron skillet because it can be heated on the stovetop and then transferred to the oven where the cooking is finished.
+[3b] 1 Cook the bacon in a cast iron skillet over medium-low heat.
+[3c] 2 When bacon is crispy, remove it from the pan, drain on paper towels and set aside.
+[3d] 3 When it's cool, roughly chop it into ¼ inch pieces — or just crumble it up.
+
+Document 4:
+[4a] Frittata is an egg-based Italian dish similar to an omelette or crustless quiche, enriched with additional ingredients such as meats, cheeses, vegetables or pasta.
+[4b] The word frittata is Italian and roughly translates to fried.
+[4c] The Italian word frittata derives from friggere and roughly means fried.
+[4d] This was originally a general term for cooking eggs in a skillet, anywhere on the spectrum from fried egg, through conventional omelette, to an Italian version of the Spanish tortilla de patatas, made with fried potato.
+",7,"[a.] Based on the provided context documents, it appears that a frittata recipe is an Italian dish made with eggs and various additional ingredients such as meats, cheeses, vegetables, or pasta.
+[b.] It is similar to an omelette or crustless quiche.
+[c.] The documents provide several different frittata recipes, including:
+
+- A recipe that involves sautéing vegetables and crab in a skillet, then topping with eggs and cheese (Document 0).
+[d.] - A recipe that involves beating eggs with basil, cheese, salt, and pepper, then pouring over vegetables in a skillet (Document 1).
+[e.] - A recipe that involves baking a frittata in the oven after cooking the eggs and other ingredients on the stovetop (Document 2).
+[f.] - A recipe that involves cooking bacon in a cast-iron skillet, then chopping it and using it in a frittata (Document 3).
+[g.] These recipes suggest that frittata can be made in a variety of ways, but they all involve cooking eggs and other ingredients in a skillet, often with the addition of cheese, meats, and vegetables.",attribution_failed,46
+what is the treatment for a strained muscle in my wrist,"1 Ice your wrist to reduce pain and swelling. 2  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone. 3  Compress the wrist with a bandage. 4  Elevate your wrist above your heart, on a pillow or the back of a chair. as often as you can. 5  Take anti-inflammatory painkillers. 1 Rest your wrist for at least 48 hours. 2  Ice your wrist to reduce pain and swelling. 3  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone. 4  Compress the wrist with a bandage. 5  Elevate your wrist above your heart, on a pillow or the back of a chair. as often as you can
+
+---
+
+Strains and sprains. Technically a strain is an injury to a muscle or tendon and is usually a small tear. Many people refer to any minor pain in the wrist as a strain, despite most cases being either ligament or tendon injuries. Injury to a ligament which joins bone to bone should be referred to as a sprain. Wrist strain symptoms. Symptoms of a wrist strain include pain in the wrist which may develope gradually or suddenly. There may be a specific area which feels tender to touch and swelling may develop. Pain is likely to be reproduced when moving the wrist against resistance
+
+---
+
+Wrist Strain. Injury to the muscles or tendons of the wrist. Muscles, tendons and attached bones comprise units. These units stabilize the wrist and allow its motion. A strain occurs at the weakest part of a unit. Strains are of 3 types: 1  Mild (Grade I)- Slightly pulled muscle without tearing of muscle or tendon fibers. 1 Tendons and muscles of the forearm. 2  Bones at the wrist, where the muscles and tendons attach. 3  Soft tissue surrounding the strain, including nerves, periosteum (covering to bone), blood vessels and lymph vessels.
+
+---
+
+A wrist strain, is an injury to the muscles or tendons of the wrist in which the fibers tear as the result of being stretched beyond capacity, and are often the result of acute or direct injury but may be the consequence of repetitive motion. Wrist Strain Categories. • Inflammation of the tendon sheath. • Calcification of the tendon or muscle (visible on X-ray) – this is common in chronic wrist strain. Your doctor will perform a physical exam of the area to determine if your wrist is strained, and they may order X-rays to help them better diagnose and treat your injuries.
+
+---
+
+A calcaneal spur (or heel spur) is a small osteophyte (bone spur) located on the calcaneus (heel bone). Calcaneal spurs are typically detected by a radiological examination (X-ray). When a foot bone is exposed to constant stress, calcium deposits build up on the bottom of the heel bone. A posterior calcaneal spur develops on the back of the heel at the insertion of the Achilles tendon. An inferior calcaneal spur consists of a calcification of the calcaneus, which lies superior to the plantar fascia at the insertion of the plantar fascia. A posterior calcaneal spur is often large and palpable through the skin and may need to be removed as part of the treatment of insertional Achilles tendonitis","Based on the provided context documents, the treatment for a strained muscle in your wrist includes:
+
+1. Resting your wrist for at least 48 hours (Document 0, [0g] and Document 2, [2f] mentions that strains are of 3 types, and one of them is a mild strain which is a slightly pulled muscle without tearing of muscle or tendon fibers, implying that the treatment for a mild strain may be similar to what is described in Document 0).
+2. Applying ice to the affected area to reduce pain and swelling (Document 0, [0a] and [0h]).
+3. Compressing the wrist with a bandage (Document 0, [0c] and [0j]).
+4. Elevating your wrist above your heart (Document 0, [0d] and [0k]).
+5. Taking anti-inflammatory painkillers (Document 0, [0f]).
+
+It's also mentioned in Document 3 that your doctor may order X-rays to help diagnose and treat your injuries, but this is not a treatment for the strain itself.","['1 Ice your wrist to reduce pain and swelling. 2  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone. 3  Compress the wrist with a bandage. 4  Elevate your wrist above your heart, on a pillow or the back of a chair. as often as you can. 5  Take anti-inflammatory painkillers. 1 Rest your wrist for at least 48 hours. 2  Ice your wrist to reduce pain and swelling. 3  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone. 4  Compress the wrist with a bandage. 5  Elevate your wrist above your heart, on a pillow or the back of a chair. as often as you can', 'Strains and sprains. Technically a strain is an injury to a muscle or tendon and is usually a small tear. Many people refer to any minor pain in the wrist as a strain, despite most cases being either ligament or tendon injuries. Injury to a ligament which joins bone to bone should be referred to as a sprain. Wrist strain symptoms. Symptoms of a wrist strain include pain in the wrist which may develope gradually or suddenly. There may be a specific area which feels tender to touch and swelling may develop. Pain is likely to be reproduced when moving the wrist against resistance', 'Wrist Strain. Injury to the muscles or tendons of the wrist. Muscles, tendons and attached bones comprise units. These units stabilize the wrist and allow its motion. A strain occurs at the weakest part of a unit. Strains are of 3 types: 1  Mild (Grade I)- Slightly pulled muscle without tearing of muscle or tendon fibers. 1 Tendons and muscles of the forearm. 2  Bones at the wrist, where the muscles and tendons attach. 3  Soft tissue surrounding the strain, including nerves, periosteum (covering to bone), blood vessels and lymph vessels.', 'A wrist strain, is an injury to the muscles or tendons of the wrist in which the fibers tear as the result of being stretched beyond capacity, and are often the result of acute or direct injury but may be the consequence of repetitive motion. Wrist Strain Categories. • Inflammation of the tendon sheath. • Calcification of the tendon or muscle (visible on X-ray) – this is common in chronic wrist strain. Your doctor will perform a physical exam of the area to determine if your wrist is strained, and they may order X-rays to help them better diagnose and treat your injuries.', 'A calcaneal spur (or heel spur) is a small osteophyte (bone spur) located on the calcaneus (heel bone). Calcaneal spurs are typically detected by a radiological examination (X-ray). When a foot bone is exposed to constant stress, calcium deposits build up on the bottom of the heel bone. A posterior calcaneal spur develops on the back of the heel at the insertion of the Achilles tendon. An inferior calcaneal spur consists of a calcification of the calcaneus, which lies superior to the plantar fascia at the insertion of the plantar fascia. A posterior calcaneal spur is often large and palpable through the skin and may need to be removed as part of the treatment of insertional Achilles tendonitis']","The treatment for a strained muscle in your wrist includes resting your wrist for at least 48 hours, icing your wrist for 20-30 minutes every three to four hours for two to three days, and compressing the wrist with a bandage. Additionally, you should elevate your wrist above your heart on a pillow or the back of a chair as often as you can, and take anti-inflammatory painkillers.",0.0,0.0,0.0,0.0,,40,"Document 0:
+[0a] 1 Ice your wrist to reduce pain and swelling.
+[0b] 2  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone.
+[0c] 3  Compress the wrist with a bandage.
+[0d] 4  Elevate your wrist above your heart, on a pillow or the back of a chair.
+[0e] as often as you can.
+[0f] 5  Take anti-inflammatory painkillers.
+[0g] 1 Rest your wrist for at least 48 hours.
+[0h] 2  Ice your wrist to reduce pain and swelling.
+[0i] 3  Do it for 20-30 minutes every three to four hours for two to three days, or until the pain is gone.
+[0j] 4  Compress the wrist with a bandage.
+[0k] 5  Elevate your wrist above your heart, on a pillow or the back of a chair.
+[0l] as often as you can
+
+Document 1:
+[1a] Strains and sprains.
+[1b] Technically a strain is an injury to a muscle or tendon and is usually a small tear.
+[1c] Many people refer to any minor pain in the wrist as a strain, despite most cases being either ligament or tendon injuries.
+[1d] Injury to a ligament which joins bone to bone should be referred to as a sprain.
+[1e] Wrist strain symptoms.
+[1f] Symptoms of a wrist strain include pain in the wrist which may develope gradually or suddenly.
+[1g] There may be a specific area which feels tender to touch and swelling may develop.
+[1h] Pain is likely to be reproduced when moving the wrist against resistance
+
+Document 2:
+[2a] Wrist Strain.
+[2b] Injury to the muscles or tendons of the wrist.
+[2c] Muscles, tendons and attached bones comprise units.
+[2d] These units stabilize the wrist and allow its motion.
+[2e] A strain occurs at the weakest part of a unit.
+[2f] Strains are of 3 types: 1  Mild (Grade I)- Slightly pulled muscle without tearing of muscle or tendon fibers.
+[2g] 1 Tendons and muscles of the forearm.
+[2h] 2  Bones at the wrist, where the muscles and tendons attach.
+[2i] 3  Soft tissue surrounding the strain, including nerves, periosteum (covering to bone), blood vessels and lymph vessels.
+
+Document 3:
+[3a] A wrist strain, is an injury to the muscles or tendons of the wrist in which the fibers tear as the result of being stretched beyond capacity, and are often the result of acute or direct injury but may be the consequence of repetitive motion.
+[3b] Wrist Strain Categories.
+[3c] • Inflammation of the tendon sheath.
+[3d] • Calcification of the tendon or muscle (visible on X-ray) – this is common in chronic wrist strain.
+[3e] Your doctor will perform a physical exam of the area to determine if your wrist is strained, and they may order X-rays to help them better diagnose and treat your injuries.
+
+Document 4:
+[4a] A calcaneal spur (or heel spur) is a small osteophyte (bone spur) located on the calcaneus (heel bone).
+[4b] Calcaneal spurs are typically detected by a radiological examination (X-ray).
+[4c] When a foot bone is exposed to constant stress, calcium deposits build up on the bottom of the heel bone.
+[4d] A posterior calcaneal spur develops on the back of the heel at the insertion of the Achilles tendon.
+[4e] An inferior calcaneal spur consists of a calcification of the calcaneus, which lies superior to the plantar fascia at the insertion of the plantar fascia.
+[4f] A posterior calcaneal spur is often large and palpable through the skin and may need to be removed as part of the treatment of insertional Achilles tendonitis
+",11,"[a.] Based on the provided context documents, the treatment for a strained muscle in your wrist includes:
+
+1.
+[b.] Resting your wrist for at least 48 hours (Document 0, [0g] and Document 2, [2f] mentions that strains are of 3 types, and one of them is a mild strain which is a slightly pulled muscle without tearing of muscle or tendon fibers, implying that the treatment for a mild strain may be similar to what is described in Document 0).
+[c.] 2.
+[d.] Applying ice to the affected area to reduce pain and swelling (Document 0, [0a] and [0h]).
+[e.] 3.
+[f.] Compressing the wrist with a bandage (Document 0, [0c] and [0j]).
+[g.] 4.
+[h.] Elevating your wrist above your heart (Document 0, [0d] and [0k]).
+[i.] 5.
+[j.] Taking anti-inflammatory painkillers (Document 0, [0f]).
+[k.] It's also mentioned in Document 3 that your doctor may order X-rays to help diagnose and treat your injuries, but this is not a treatment for the strain itself.",attribution_failed,53
+common poultry diseases,"Fowl Pox. Synonyms: chicken pox (not to be confused with chicken pox in humans; the human disease does not affect poultry and vice versa), sore head, avian diphtheria, bird pox. Species affected: Most poultry—chickens, turkeys, pheasants, quail, ducks, psittacine, and ratites—of all ages are susceptible. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+---
+
+Infectious Bronchitis. Infectious Bronchitis is a diseases respiratory based in backyard flock chickens that is relatively common. This condition is also known as Bronchitis and a Cold. This disease is specific to chickens in particular when it comes to types of poultry. This is extremely common among backyard flocks of chickens. Chicken diseases symptoms include many of the following: 1  Distinguishable smell that is relatively foul based. 2  Discharge from the nasal cavity and the eyes. 3  Challenges in breathing. 4  Mild to severe diarrhea.
+
+---
+
+Poultry refers to birds that people keep for their use and generally includes the chicken, turkey, duck, goose, quail, pheasant, pigeon, guinea fowl, pea fowl, ostrich, emu, and rhea. Due to modern systems of management, usually with high poultry densities, these diseases are able to readily spread. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+---
+
+There are many common and important diseases which can affect the respiratory system (air passages, lungs, air sacs) of poultry (see Table 1). In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+---
+
+Common Poultry Diseases 5 to publication PS-23 (Avian Diseases Transmissible to Humans). Clinical signs: Clinical signs in most birds include nasal-ocular discharge, conjunctivitis, sinusitis, diarrhea, weakness, loss of body weight, and a reduction in feed consumption. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.","Based on the provided context documents, the following are common poultry diseases mentioned:
+
+1. Fowl Pox (also known as Avian Diphtheria, Bird Pox, or Sore Head)
+2. Infectious Bronchitis (also known as Bronchitis and a Cold)
+3. Aspergillosis (a disease that occurs in older birds)
+
+Additionally, Document 2 and Document 3 mention that there are many common and important diseases that can affect the respiratory system of poultry, but they do not specify the names of these diseases.
+
+Document 4 mentions that clinical signs in most birds include nasal-ocular discharge, conjunctivitis, sinusitis, diarrhea, weakness, loss of body weight, and a reduction in feed consumption, but it does not specify the names of the diseases that cause these symptoms.
+
+Document 4 also mentions that Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+Document 2 and Document 3 mention that all birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible to Aspergillosis.
+
+Document 1 mentions that Chicken diseases symptoms include many of the following: 
+
+1. Distinguishable smell that is relatively foul based.
+2. Discharge from the nasal cavity and the eyes.
+3. Challenges in breathing.
+4. Mild to severe diarrhea.
+
+Document 0 mentions that Fowl Pox is a disease that affects most poultry, including chickens, turkeys, pheasants, quail, ducks, psittacine, and ratites.","['Fowl Pox. Synonyms: chicken pox (not to be confused with chicken pox in humans; the human disease does not affect poultry and vice versa), sore head, avian diphtheria, bird pox. Species affected: Most poultry—chickens, turkeys, pheasants, quail, ducks, psittacine, and ratites—of all ages are susceptible. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.', 'Infectious Bronchitis. Infectious Bronchitis is a diseases respiratory based in backyard flock chickens that is relatively common. This condition is also known as Bronchitis and a Cold. This disease is specific to chickens in particular when it comes to types of poultry. This is extremely common among backyard flocks of chickens. Chicken diseases symptoms include many of the following: 1  Distinguishable smell that is relatively foul based. 2  Discharge from the nasal cavity and the eyes. 3  Challenges in breathing. 4  Mild to severe diarrhea.', 'Poultry refers to birds that people keep for their use and generally includes the chicken, turkey, duck, goose, quail, pheasant, pigeon, guinea fowl, pea fowl, ostrich, emu, and rhea. Due to modern systems of management, usually with high poultry densities, these diseases are able to readily spread. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.', 'There are many common and important diseases which can affect the respiratory system (air passages, lungs, air sacs) of poultry (see Table 1). In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.', 'Common Poultry Diseases 5 to publication PS-23 (Avian Diseases Transmissible to Humans). Clinical signs: Clinical signs in most birds include nasal-ocular discharge, conjunctivitis, sinusitis, diarrhea, weakness, loss of body weight, and a reduction in feed consumption. In older birds, the disease is called aspergillosis. Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible. Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.']","Some common poultry diseases mentioned in the text include Infectious Bronchitis, Fowl Pox, Mycoplasma, Aspergillosis, and Infectious Coryza.",0.0,0.0,0.0,0.0,,29,"Document 0:
+[0a] Fowl Pox.
+[0b] Synonyms: chicken pox (not to be confused with chicken pox in humans; the human disease does not affect poultry and vice versa), sore head, avian diphtheria, bird pox.
+[0c] Species affected: Most poultry—chickens, turkeys, pheasants, quail, ducks, psittacine, and ratites—of all ages are susceptible.
+[0d] In older birds, the disease is called aspergillosis.
+[0e] Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible.
+[0f] Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+Document 1:
+[1a] Infectious Bronchitis.
+[1b] Infectious Bronchitis is a diseases respiratory based in backyard flock chickens that is relatively common.
+[1c] This condition is also known as Bronchitis and a Cold.
+[1d] This disease is specific to chickens in particular when it comes to types of poultry.
+[1e] This is extremely common among backyard flocks of chickens.
+[1f] Chicken diseases symptoms include many of the following: 1  Distinguishable smell that is relatively foul based.
+[1g] 2  Discharge from the nasal cavity and the eyes.
+[1h] 3  Challenges in breathing.
+[1i] 4  Mild to severe diarrhea.
+
+Document 2:
+[2a] Poultry refers to birds that people keep for their use and generally includes the chicken, turkey, duck, goose, quail, pheasant, pigeon, guinea fowl, pea fowl, ostrich, emu, and rhea.
+[2b] Due to modern systems of management, usually with high poultry densities, these diseases are able to readily spread.
+[2c] In older birds, the disease is called aspergillosis.
+[2d] Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible.
+[2e] Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+Document 3:
+[3a] There are many common and important diseases which can affect the respiratory system (air passages, lungs, air sacs) of poultry (see Table 1).
+[3b] In older birds, the disease is called aspergillosis.
+[3c] Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible.
+[3d] Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+
+Document 4:
+[4a] Common Poultry Diseases 5 to publication PS-23 (Avian Diseases Transmissible to Humans).
+[4b] Clinical signs: Clinical signs in most birds include nasal-ocular discharge, conjunctivitis, sinusitis, diarrhea, weakness, loss of body weight, and a reduction in feed consumption.
+[4c] In older birds, the disease is called aspergillosis.
+[4d] Species affected: All birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible.
+[4e] Clinical signs: Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+",16,"[a.] Based on the provided context documents, the following are common poultry diseases mentioned:
+
+1.
+[b.] Fowl Pox (also known as Avian Diphtheria, Bird Pox, or Sore Head)
+2.
+[c.] Infectious Bronchitis (also known as Bronchitis and a Cold)
+3.
+[d.] Aspergillosis (a disease that occurs in older birds)
+
+Additionally, Document 2 and Document 3 mention that there are many common and important diseases that can affect the respiratory system of poultry, but they do not specify the names of these diseases.
+[e.] Document 4 mentions that clinical signs in most birds include nasal-ocular discharge, conjunctivitis, sinusitis, diarrhea, weakness, loss of body weight, and a reduction in feed consumption, but it does not specify the names of the diseases that cause these symptoms.
+[f.] Document 4 also mentions that Aspergillosis occurs as an acute disease of young birds and a chronic disease in mature birds.
+[g.] Document 2 and Document 3 mention that all birds (domestic poultry, pigeons, canary and zoo bird species), animals, humans, and plants are susceptible to Aspergillosis.
+[h.] Document 1 mentions that Chicken diseases symptoms include many of the following: 
+
+1.
+[i.] Distinguishable smell that is relatively foul based.
+[j.] 2.
+[k.] Discharge from the nasal cavity and the eyes.
+[l.] 3.
+[m.] Challenges in breathing.
+[n.] 4.
+[o.] Mild to severe diarrhea.
+[p.] Document 0 mentions that Fowl Pox is a disease that affects most poultry, including chickens, turkeys, pheasants, quail, ducks, psittacine, and ratites.",attribution_failed,61
+what are vitamin and mineral deficiencies,"1 Dermatitis (inflamed skin): related to deficiency in Vitamins B2, B3, B6, C, E, A, zinc, and biotin. 2  Follicular Hyperkeratosis (plugged pores on the backs of the arms): Vitamin A deficiency. 3  Seborrheic Dermatitis (flaky, oily skin): could be a biotin deficiency. 4  Eczema: potentially Vitamin B2 or Vitamin E deficiency. A nutrient is a catch-all term for any substance that provides the building blocks for replenishment of an organism (so it includes vitamins, minerals, essential fatty acids, essential amino acids, and also macronutrients, such as carbs, protein, and fats).
+
+---
+
+The type of fatigue matters, too, in pinpointing if or how a vitamin or mineral deficiency may contribute. While iron, for example, might cause an overall feeling of tiredness, a lack of potassium and magnesium can contribute to muscle aches and cause a person to feel sore and weak, Stoler says. All of them can be corrected by giving supplements of the missing minerals or the missing vitamins, he says, or through dietary changes. More serious problems than just the fatigue can develop from these vitamin and mineral deficiencies, Komaroff says.
+
+---
+
+Minerals are specific kinds of nutrients that the body needs in order to function properly. A mineral deficiency occurs when the body doesn’t obtain the required amount of a mineral. To stay healthy, the body requires different amounts of each mineral. The symptoms of a mineral deficiency depend upon which nutrient the body lacks. They include: 1  constipation, bloating, or abdominal pain. 2  decreased immune system. 3  diarrhea. 4  irregular heart beat. 5  loss of appetite. 6  muscle cramping. 7  nausea and vomiting. 8  numbness or tingling in the extremities.
+
+---
+
+Home / About Vitamins / Deficiencies. Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems. Skin problems-Vitamins A and B-complex, Biotin and copper. The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.
+
+---
+
+Vitamin & Mineral Deficiencies. Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems. Skin problems-Vitamins A and B-complex, Biotin and copper. The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.","According to Document 2, a mineral deficiency occurs when the body doesn’t obtain the required amount of a mineral. This is also applicable to vitamins, as mentioned in Document 1, where it is stated that a lack of vitamins or minerals can cause fatigue and other problems. 
+
+Document 2 further explains that minerals are specific kinds of nutrients that the body needs to function properly, and that a mineral deficiency can cause various symptoms, including constipation, bloating, diarrhea, irregular heartbeat, loss of appetite, muscle cramping, nausea and vomiting, and numbness or tingling in the extremities.
+
+Document 3 and Document 4 state that marginal vitamin and mineral deficiencies can cause minor symptoms such as headaches, difficulty in sleeping, and skin problems, which are associated with vitamins A and B-complex, biotin, and copper.
+
+Document 0 provides examples of skin problems caused by deficiencies in various vitamins and minerals, including dermatitis, follicular hyperkeratosis, seborrheic dermatitis, and eczema.
+
+Therefore, vitamin and mineral deficiencies occur when the body does not obtain the required amount of these essential nutrients, leading to various symptoms and potentially more serious problems if ignored.","['1 Dermatitis (inflamed skin): related to deficiency in Vitamins B2, B3, B6, C, E, A, zinc, and biotin. 2  Follicular Hyperkeratosis (plugged pores on the backs of the arms): Vitamin A deficiency. 3  Seborrheic Dermatitis (flaky, oily skin): could be a biotin deficiency. 4  Eczema: potentially Vitamin B2 or Vitamin E deficiency. A nutrient is a catch-all term for any substance that provides the building blocks for replenishment of an organism (so it includes vitamins, minerals, essential fatty acids, essential amino acids, and also macronutrients, such as carbs, protein, and fats).', 'The type of fatigue matters, too, in pinpointing if or how a vitamin or mineral deficiency may contribute. While iron, for example, might cause an overall feeling of tiredness, a lack of potassium and magnesium can contribute to muscle aches and cause a person to feel sore and weak, Stoler says. All of them can be corrected by giving supplements of the missing minerals or the missing vitamins, he says, or through dietary changes. More serious problems than just the fatigue can develop from these vitamin and mineral deficiencies, Komaroff says.', 'Minerals are specific kinds of nutrients that the body needs in order to function properly. A mineral deficiency occurs when the body doesn’t obtain the required amount of a mineral. To stay healthy, the body requires different amounts of each mineral. The symptoms of a mineral deficiency depend upon which nutrient the body lacks. They include: 1  constipation, bloating, or abdominal pain. 2  decreased immune system. 3  diarrhea. 4  irregular heart beat. 5  loss of appetite. 6  muscle cramping. 7  nausea and vomiting. 8  numbness or tingling in the extremities.', 'Home / About Vitamins / Deficiencies. Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems. Skin problems-Vitamins A and B-complex, Biotin and copper. The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.', 'Vitamin & Mineral Deficiencies. Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems. Skin problems-Vitamins A and B-complex, Biotin and copper. The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.']","Vitamin and mineral deficiencies are conditions in which a person's body does not have enough of the essential vitamins and minerals required for proper bodily functions. This can lead to a range of symptoms, including skin problems, fatigue, muscle cramping, irregular heartbeats, and other health issues. These deficiencies can be caused by a lack of these nutrients in the diet or an impaired ability to absorb them from food.",0.0,0.0,0.0,0.0,,29,"Document 0:
+[0a] 1 Dermatitis (inflamed skin): related to deficiency in Vitamins B2, B3, B6, C, E, A, zinc, and biotin.
+[0b] 2  Follicular Hyperkeratosis (plugged pores on the backs of the arms): Vitamin A deficiency.
+[0c] 3  Seborrheic Dermatitis (flaky, oily skin): could be a biotin deficiency.
+[0d] 4  Eczema: potentially Vitamin B2 or Vitamin E deficiency.
+[0e] A nutrient is a catch-all term for any substance that provides the building blocks for replenishment of an organism (so it includes vitamins, minerals, essential fatty acids, essential amino acids, and also macronutrients, such as carbs, protein, and fats).
+
+Document 1:
+[1a] The type of fatigue matters, too, in pinpointing if or how a vitamin or mineral deficiency may contribute.
+[1b] While iron, for example, might cause an overall feeling of tiredness, a lack of potassium and magnesium can contribute to muscle aches and cause a person to feel sore and weak, Stoler says.
+[1c] All of them can be corrected by giving supplements of the missing minerals or the missing vitamins, he says, or through dietary changes.
+[1d] More serious problems than just the fatigue can develop from these vitamin and mineral deficiencies, Komaroff says.
+
+Document 2:
+[2a] Minerals are specific kinds of nutrients that the body needs in order to function properly.
+[2b] A mineral deficiency occurs when the body doesn’t obtain the required amount of a mineral.
+[2c] To stay healthy, the body requires different amounts of each mineral.
+[2d] The symptoms of a mineral deficiency depend upon which nutrient the body lacks.
+[2e] They include: 1  constipation, bloating, or abdominal pain.
+[2f] 2  decreased immune system.
+[2g] 3  diarrhea.
+[2h] 4  irregular heart beat.
+[2i] 5  loss of appetite.
+[2j] 6  muscle cramping.
+[2k] 7  nausea and vomiting.
+[2l] 8  numbness or tingling in the extremities.
+
+Document 3:
+[3a] Home / About Vitamins / Deficiencies.
+[3b] Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems.
+[3c] Skin problems-Vitamins A and B-complex, Biotin and copper.
+[3d] The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.
+
+Document 4:
+[4a] Vitamin & Mineral Deficiencies.
+[4b] Marginal vitamin and mineral deficiencies are likely to be the cause for minor symptoms such as headaches, difficulty in sleeping or skin problems.
+[4c] Skin problems-Vitamins A and B-complex, Biotin and copper.
+[4d] The vitamin and mineral deficiencies may only lead to minor problems initially but they can lead to dangerous problems over time if ignored.
+",6,"[a.] According to Document 2, a mineral deficiency occurs when the body doesn’t obtain the required amount of a mineral.
+[b.] This is also applicable to vitamins, as mentioned in Document 1, where it is stated that a lack of vitamins or minerals can cause fatigue and other problems.
+[c.] Document 2 further explains that minerals are specific kinds of nutrients that the body needs to function properly, and that a mineral deficiency can cause various symptoms, including constipation, bloating, diarrhea, irregular heartbeat, loss of appetite, muscle cramping, nausea and vomiting, and numbness or tingling in the extremities.
+[d.] Document 3 and Document 4 state that marginal vitamin and mineral deficiencies can cause minor symptoms such as headaches, difficulty in sleeping, and skin problems, which are associated with vitamins A and B-complex, biotin, and copper.
+[e.] Document 0 provides examples of skin problems caused by deficiencies in various vitamins and minerals, including dermatitis, follicular hyperkeratosis, seborrheic dermatitis, and eczema.
+[f.] Therefore, vitamin and mineral deficiencies occur when the body does not obtain the required amount of these essential nutrients, leading to various symptoms and potentially more serious problems if ignored.",attribution_failed,80
+how to make a word in a cell as hyperlink,"ST. ST. I want to create a hyperlink in a cell that contains several lines of text. I want to create the hyperlink on a single word. For example, if the cell contents were to read, Please click here to go to the graphic, I want ONLY the word here to contain my hyperlink.
+
+---
+
+1 Select the text or object in which you want to create a hyperlink or click the location on the page where you want to insert the hyperlink. 2  On the Insert menu, click Hyperlink. 3  Under Link to in the Insert Hyperlink dialog box that appears, click Existing File or Web Page. 1 If you want to modify the ScreenTip for your hyperlink, click ScreenTip, type the text that you want the ScreenTip to display, and then click OK. 2  By default, Word uses the path to the file, including the bookmark name, as the ScreenTip. 3  Click OK. 4 Click Save on the File menu to save your Web page.
+
+---
+
+On the Insert tab, in the Links group, click Hyperlink. Tip You can also right-click the cell or object and then click Hyperlink, or you can press CTRL+K. Under Link to, do one of the following: To link to a location in your current workbook, click Place in This Document. Create a hyperlink to an existing file or Web page. On a worksheet, click the cell where you want to create a hyperlink. Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the
+
+---
+
+HYPERLINK (link_location ,friendly_name). Link_location The path and file name to the document to be opened as text. Link_location can refer to a place in a document — such as a specific cell or named range in an Excel worksheet or workbook, or to a bookmark in a Microsoft Word document. Create a hyperlink to an existing file or Web page. On a worksheet, click the cell where you want to create a hyperlink. Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the
+
+---
+
+Here we will show you how to create a hyperlink to another document. With your Excel document open click on the cell where you want to create the hyperlink and under the Insert tab click on the Hyperlink button. The Insert Hyperlink dialog box will pop up and here is where you want to add the text to display and browse to the location of the file you want to link to.","Based on the context documents, to make a word in a cell a hyperlink, follow these steps:
+
+1. Select the cell where you want to create the hyperlink.
+2. Click on the Hyperlink button under the Insert tab.
+3. In the Insert Hyperlink dialog box, add the text to display (in this case, the word you want to make a hyperlink).
+4. Click on the ""Link to"" dropdown menu and select ""Existing File or Web Page"".
+5. Enter the path and file name to the document you want to link to.
+6. Click OK.
+
+Alternatively, you can use the HYPERLINK function in a formula, as described in Document 3:
+
+=HYPERLINK(link_location, friendly_name)
+
+Where link_location is the path and file name to the document you want to link to, and friendly_name is the text to display as the hyperlink.
+
+Note that the specific steps may vary depending on whether you are using Excel or Word.","['ST. ST. I want to create a hyperlink in a cell that contains several lines of text. I want to create the hyperlink on a single word. For example, if the cell contents were to read, Please click here to go to the graphic, I want ONLY the word here to contain my hyperlink.', '1 Select the text or object in which you want to create a hyperlink or click the location on the page where you want to insert the hyperlink. 2  On the Insert menu, click Hyperlink. 3  Under Link to in the Insert Hyperlink dialog box that appears, click Existing File or Web Page. 1 If you want to modify the ScreenTip for your hyperlink, click ScreenTip, type the text that you want the ScreenTip to display, and then click OK. 2  By default, Word uses the path to the file, including the bookmark name, as the ScreenTip. 3  Click OK. 4 Click Save on the File menu to save your Web page.', 'On the Insert tab, in the Links group, click Hyperlink. Tip You can also right-click the cell or object and then click Hyperlink, or you can press CTRL+K. Under Link to, do one of the following: To link to a location in your current workbook, click Place in This Document. Create a hyperlink to an existing file or Web page. On a worksheet, click the cell where you want to create a hyperlink. Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the', 'HYPERLINK (link_location ,friendly_name). Link_location The path and file name to the document to be opened as text. Link_location can refer to a place in a document — such as a specific cell or named range in an Excel worksheet or workbook, or to a bookmark in a Microsoft Word document. Create a hyperlink to an existing file or Web page. On a worksheet, click the cell where you want to create a hyperlink. Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the', 'Here we will show you how to create a hyperlink to another document. With your Excel document open click on the cell where you want to create the hyperlink and under the Insert tab click on the Hyperlink button. The Insert Hyperlink dialog box will pop up and here is where you want to add the text to display and browse to the location of the file you want to link to.']","To make a word in a cell as a hyperlink, you would first need to select the text or word in which you want to create the hyperlink. Then, on the Insert tab, in the Links group, click on the Hyperlink button. In the Insert Hyperlink dialog box that appears, you can either select an existing file or web page to link to, or create a specific location in an Excel workbook by typing the defined name at the end of the file name in the hyperlink. If you want to modify the ScreenTip for your hyperlink, you can also do so before clicking OK to save the hyperlink.",0.0,0.0,0.0,0.0,,24,"Document 0:
+[0a] ST. ST.
+[0b] I want to create a hyperlink in a cell that contains several lines of text.
+[0c] I want to create the hyperlink on a single word.
+[0d] For example, if the cell contents were to read, Please click here to go to the graphic, I want ONLY the word here to contain my hyperlink.
+
+Document 1:
+[1a] 1 Select the text or object in which you want to create a hyperlink or click the location on the page where you want to insert the hyperlink.
+[1b] 2  On the Insert menu, click Hyperlink.
+[1c] 3  Under Link to in the Insert Hyperlink dialog box that appears, click Existing File or Web Page.
+[1d] 1 If you want to modify the ScreenTip for your hyperlink, click ScreenTip, type the text that you want the ScreenTip to display, and then click OK. 2  By default, Word uses the path to the file, including the bookmark name, as the ScreenTip.
+[1e] 3  Click OK. 4 Click Save on the File menu to save your Web page.
+
+Document 2:
+[2a] On the Insert tab, in the Links group, click Hyperlink.
+[2b] Tip You can also right-click the cell or object and then click Hyperlink, or you can press CTRL+K.
+[2c] Under Link to, do one of the following: To link to a location in your current workbook, click Place in This Document.
+[2d] Create a hyperlink to an existing file or Web page.
+[2e] On a worksheet, click the cell where you want to create a hyperlink.
+[2f] Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the
+
+Document 3:
+[3a] HYPERLINK (link_location ,friendly_name).
+[3b] Link_location The path and file name to the document to be opened as text.
+[3c] Link_location can refer to a place in a document — such as a specific cell or named range in an Excel worksheet or workbook, or to a bookmark in a Microsoft Word document.
+[3d] Create a hyperlink to an existing file or Web page.
+[3e] On a worksheet, click the cell where you want to create a hyperlink.
+[3f] Tip You can also select an object, such as a picture or an element in a chart, that you want to use to represent the
+
+Document 4:
+[4a] Here we will show you how to create a hyperlink to another document.
+[4b] With your Excel document open click on the cell where you want to create the hyperlink and under the Insert tab click on the Hyperlink button.
+[4c] The Insert Hyperlink dialog box will pop up and here is where you want to add the text to display and browse to the location of the file you want to link to.
+",13,"[a.] Based on the context documents, to make a word in a cell a hyperlink, follow these steps:
+
+1.
+[b.] Select the cell where you want to create the hyperlink.
+[c.] 2.
+[d.] Click on the Hyperlink button under the Insert tab.
+[e.] 3.
+[f.] In the Insert Hyperlink dialog box, add the text to display (in this case, the word you want to make a hyperlink).
+[g.] 4.
+[h.] Click on the ""Link to"" dropdown menu and select ""Existing File or Web Page"".
+[i.] 5.
+[j.] Enter the path and file name to the document you want to link to.
+[k.] 6.
+[l.] Click OK.
+
+Alternatively, you can use the HYPERLINK function in a formula, as described in Document 3:
+
+=HYPERLINK(link_location, friendly_name)
+
+Where link_location is the path and file name to the document you want to link to, and friendly_name is the text to display as the hyperlink.
+[m.] Note that the specific steps may vary depending on whether you are using Excel or Word.",attribution_failed,84
+how to remove cat allergens from house,"Cat dander can find its way onto almost everything, from your furniture to the cabinetry and, of course, the floors. Even if the naturally sloughed skin and fur don't trigger allergies in the occupants of your home, dander is a feast for dust mites, so you should remove it from your living quarters. Furry Furniture. Vacuuming dander and fur from upholstered furniture -- at least once a week -- can reduce its accumulation. On the days in between, use a tape or sticky-rubber lint roller designed to remove pet hair.
+
+---
+
+Allergy-proof your home. If you have hay fever or allergic asthma, take a few steps to reduce allergens in your home. Some steps to reduce indoor allergens are complicated and time-consuming — but there are some easy things you can do that may help. 1 Store children's toys, games and stuffed animals in plastic bins. 2  Pets. 3 If you can't find a new home for your dog or cat, at least keep animals out of the bedroom. 4  Bathing pets at least once a week may reduce the amount of allergen in the dander they shed.
+
+---
+
+How to Remove Dander if Allergic to Cats. Cat dander sticks to walls, floors, furniture and other items. If you're allergic to cats, dander exposure may cause symptoms ranging from itching and sneezing to breathing problems or death. If you're moving into a home where a kitty once lived, or if you have a cat but recently developed allergic symptoms, you'll need to remove dander from your environment. Step 2. Remove dander from your clothing by washing in the hottest water possible for the fabric type and with an anti-allergen laundry detergent. These products are available at most retail stores.
+
+---
+
+1 Use hypo-allergenic pet wipes in between baths. 2 These wipes help remove the allergen contained in dander. 3  Use a vacuum hose on your cat's fur. 4  Some cats like this, some cats don't. 5  If yours does, you can remove a lot of loose fur and dander before it makes its way into the atmosphere. 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets. 2  Use anti-mite covers on your bed. 3  Change/clean your furnace filters every three months. 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace.
+
+---
+
+Remove pet dander by bathing your cat. If you currently live with a cat but suffer from allergies, you'll want to take special care to remove the dander from your furniture, the carpet, and walls. Obviously, the more you clean, the more you reduce allergens in your home. 1  Wash your walls and ceiling with hot soapy water. 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets. 2  Use anti-mite covers on your bed. 3  Change/clean your furnace filters every three months. 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace.","Based on the provided context documents, here are some steps to remove cat allergens from your house:
+
+1. Vacuum dander and fur from upholstered furniture at least once a week (Document 0).
+2. Use a tape or sticky-rubber lint roller to remove pet hair on non-vacuuming days (Document 0).
+3. Store children's toys, games, and stuffed animals in plastic bins to reduce exposure to cat allergens (Document 1).
+4. Keep pets out of the bedroom, especially if you have allergies (Document 1).
+5. Bathe pets at least once a week to reduce the amount of allergen in the dander they shed (Document 1).
+6. Remove dander from your clothing by washing in the hottest water possible for the fabric type and with an anti-allergen laundry detergent (Document 2).
+7. Use hypo-allergenic pet wipes in between baths to remove allergen contained in dander (Document 3).
+8. Use a vacuum hose on your cat's fur to remove loose fur and dander (Document 3).
+9. Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets (Document 3 and Document 4).
+10. Use anti-mite covers on your bed to reduce exposure to cat allergens (Document 3 and Document 4).
+11. Change/clean your furnace filters every three months to reduce the amount of dander in the air (Document 3 and Document 4).
+12. Add a layer of cheesecloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace (Document 3 and Document 4).
+13. Wash your walls and ceiling with hot soapy water to remove cat allergens (Document 4).","[""Cat dander can find its way onto almost everything, from your furniture to the cabinetry and, of course, the floors. Even if the naturally sloughed skin and fur don't trigger allergies in the occupants of your home, dander is a feast for dust mites, so you should remove it from your living quarters. Furry Furniture. Vacuuming dander and fur from upholstered furniture -- at least once a week -- can reduce its accumulation. On the days in between, use a tape or sticky-rubber lint roller designed to remove pet hair."", ""Allergy-proof your home. If you have hay fever or allergic asthma, take a few steps to reduce allergens in your home. Some steps to reduce indoor allergens are complicated and time-consuming — but there are some easy things you can do that may help. 1 Store children's toys, games and stuffed animals in plastic bins. 2  Pets. 3 If you can't find a new home for your dog or cat, at least keep animals out of the bedroom. 4  Bathing pets at least once a week may reduce the amount of allergen in the dander they shed."", ""How to Remove Dander if Allergic to Cats. Cat dander sticks to walls, floors, furniture and other items. If you're allergic to cats, dander exposure may cause symptoms ranging from itching and sneezing to breathing problems or death. If you're moving into a home where a kitty once lived, or if you have a cat but recently developed allergic symptoms, you'll need to remove dander from your environment. Step 2. Remove dander from your clothing by washing in the hottest water possible for the fabric type and with an anti-allergen laundry detergent. These products are available at most retail stores."", ""1 Use hypo-allergenic pet wipes in between baths. 2 These wipes help remove the allergen contained in dander. 3  Use a vacuum hose on your cat's fur. 4  Some cats like this, some cats don't. 5  If yours does, you can remove a lot of loose fur and dander before it makes its way into the atmosphere. 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets. 2  Use anti-mite covers on your bed. 3  Change/clean your furnace filters every three months. 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace."", ""Remove pet dander by bathing your cat. If you currently live with a cat but suffer from allergies, you'll want to take special care to remove the dander from your furniture, the carpet, and walls. Obviously, the more you clean, the more you reduce allergens in your home. 1  Wash your walls and ceiling with hot soapy water. 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets. 2  Use anti-mite covers on your bed. 3  Change/clean your furnace filters every three months. 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace.""]","To remove cat allergens from your house, you can take several steps. This includes washing your walls and ceiling with hot soapy water, using an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets, using anti-mite covers on your bed, and changing/cleaning your furnace filters every three months. Additionally, using hypo-allergenic pet wipes on your cat, using a vacuum hose on your cat's fur, and bathing your pets at least once a week can also help to reduce the amount of allergens present in the dander they shed. Regularly vacuuming furniture and upholstered items, using adhesive lint rollers to remove pet hair, and washing your clothing in hot water with an anti-allergen laundry detergent can also help remove cat allergens from your house.",0.0,0.0,0.0,0.0,,36,"Document 0:
+[0a] Cat dander can find its way onto almost everything, from your furniture to the cabinetry and, of course, the floors.
+[0b] Even if the naturally sloughed skin and fur don't trigger allergies in the occupants of your home, dander is a feast for dust mites, so you should remove it from your living quarters.
+[0c] Furry Furniture.
+[0d] Vacuuming dander and fur from upholstered furniture -- at least once a week -- can reduce its accumulation.
+[0e] On the days in between, use a tape or sticky-rubber lint roller designed to remove pet hair.
+
+Document 1:
+[1a] Allergy-proof your home.
+[1b] If you have hay fever or allergic asthma, take a few steps to reduce allergens in your home.
+[1c] Some steps to reduce indoor allergens are complicated and time-consuming — but there are some easy things you can do that may help.
+[1d] 1 Store children's toys, games and stuffed animals in plastic bins.
+[1e] 2  Pets.
+[1f] 3 If you can't find a new home for your dog or cat, at least keep animals out of the bedroom.
+[1g] 4  Bathing pets at least once a week may reduce the amount of allergen in the dander they shed.
+
+Document 2:
+[2a] How to Remove Dander if Allergic to Cats.
+[2b] Cat dander sticks to walls, floors, furniture and other items.
+[2c] If you're allergic to cats, dander exposure may cause symptoms ranging from itching and sneezing to breathing problems or death.
+[2d] If you're moving into a home where a kitty once lived, or if you have a cat but recently developed allergic symptoms, you'll need to remove dander from your environment.
+[2e] Step 2.
+[2f] Remove dander from your clothing by washing in the hottest water possible for the fabric type and with an anti-allergen laundry detergent.
+[2g] These products are available at most retail stores.
+
+Document 3:
+[3a] 1 Use hypo-allergenic pet wipes in between baths.
+[3b] 2 These wipes help remove the allergen contained in dander.
+[3c] 3  Use a vacuum hose on your cat's fur.
+[3d] 4  Some cats like this, some cats don't.
+[3e] 5  If yours does, you can remove a lot of loose fur and dander before it makes its way into the atmosphere.
+[3f] 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets.
+[3g] 2  Use anti-mite covers on your bed.
+[3h] 3  Change/clean your furnace filters every three months.
+[3i] 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace.
+
+Document 4:
+[4a] Remove pet dander by bathing your cat.
+[4b] If you currently live with a cat but suffer from allergies, you'll want to take special care to remove the dander from your furniture, the carpet, and walls.
+[4c] Obviously, the more you clean, the more you reduce allergens in your home.
+[4d] 1  Wash your walls and ceiling with hot soapy water.
+[4e] 1 Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets.
+[4f] 2  Use anti-mite covers on your bed.
+[4g] 3  Change/clean your furnace filters every three months.
+[4h] 4  Add a layer of cheese cloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace.
+",26,"[a.] Based on the provided context documents, here are some steps to remove cat allergens from your house:
+
+1.
+[b.] Vacuum dander and fur from upholstered furniture at least once a week (Document 0).
+[c.] 2.
+[d.] Use a tape or sticky-rubber lint roller to remove pet hair on non-vacuuming days (Document 0).
+[e.] 3.
+[f.] Store children's toys, games, and stuffed animals in plastic bins to reduce exposure to cat allergens (Document 1).
+[g.] 4.
+[h.] Keep pets out of the bedroom, especially if you have allergies (Document 1).
+[i.] 5.
+[j.] Bathe pets at least once a week to reduce the amount of allergen in the dander they shed (Document 1).
+[k.] 6.
+[l.] Remove dander from your clothing by washing in the hottest water possible for the fabric type and with an anti-allergen laundry detergent (Document 2).
+[m.] 7.
+[n.] Use hypo-allergenic pet wipes in between baths to remove allergen contained in dander (Document 3).
+[o.] 8.
+[p.] Use a vacuum hose on your cat's fur to remove loose fur and dander (Document 3).
+[q.] 9.
+[r.] Use an anti-mite product such as X-Mite to remove mites and dander from upholstery and carpets (Document 3 and Document 4).
+[s.] 10.
+[t.] Use anti-mite covers on your bed to reduce exposure to cat allergens (Document 3 and Document 4).
+[u.] 11.
+[v.] Change/clean your furnace filters every three months to reduce the amount of dander in the air (Document 3 and Document 4).
+[w.] 12.
+[x.] Add a layer of cheesecloth over the furnace vent in your bedroom to provide additional filtering of dander from your furnace (Document 3 and Document 4).
+[y.] 13.
+[z.] Wash your walls and ceiling with hot soapy water to remove cat allergens (Document 4).",attribution_failed,91

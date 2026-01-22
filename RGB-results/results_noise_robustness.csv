@@ -1,0 +1,6 @@
+Model,Noise Ratio 0.0,Noise Ratio 0.2,Noise Ratio 0.4,Noise Ratio 0.6,Noise Ratio 0.8
+llama-3.1-8b-instant,99.00,99.00,100.00,99.00,91.00
+openai/gpt-oss-20b,84.00,84.00,82.00,82.00,62.00
+qwen/qwen3-32b,100.00,100.00,99.00,99.00,93.00
+llama-3.3-70b-versatile,100.00,100.00,100.00,99.00,94.00
+openai/gpt-oss-120b,97.00,93.00,85.00,95.00,81.00

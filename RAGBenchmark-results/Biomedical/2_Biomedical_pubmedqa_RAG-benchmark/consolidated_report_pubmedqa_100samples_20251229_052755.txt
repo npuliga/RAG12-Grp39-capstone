@@ -1,0 +1,97 @@
+================================================================================
+               RAG EVALUATION PIPELINE - CONSOLIDATED REPORT
+================================================================================
+Generated: 2025-12-29 05:27:55
+Domain: pubmedqa
+Configuration Category: biomedical
+================================================================================
+
+================================================================================
+  1. PIPELINE CONFIGURATION SUMMARY
+================================================================================
+
+Domain & Category:            
+  RAGBench Domain:             pubmedqa
+  Configuration Category:      biomedical
+  Evaluation Samples:          100
+
+Chunking Strategy:             Sliding Window
+  Method:                      Fixed-stride sliding window
+  Window Size:                 256 tokens
+  Stride:                      206 tokens
+  Overlap:                     50 tokens (~20%)
+
+Retrieval Strategy:            Hybrid (Dense + Sparse)
+  Retriever K:                 50 candidates
+  Hybrid Alpha:                0.8 (80% dense, 20% sparse)
+  Final Context Docs:          5 documents
+
+Generation Strategy:          
+  Model (Groq API):            llama-3.1-8b-instant
+  Prompt Template:             short
+  Temperature:                 0.2
+  Max Tokens:                  512
+
+================================================================================
+  2. MODEL CONFIGURATION
+================================================================================
+
+Embedding Model:               NeuML/pubmedbert-base-embeddings
+Reranker Model:                cross-encoder/ms-marco-MiniLM-L-6-v2
+Generator (Groq):              llama-3.1-8b-instant
+Judge (Groq):                  llama-3.3-70b-versatile
+
+================================================================================
+  3. EVALUATION RESULTS
+================================================================================
+
+Total Samples Processed:       100
+Clean Samples:                 100
+Error Samples:                 0
+
+TRACe Metrics (Mean ± Std):   
+--------------------------------------------------------------------------------
+  Relevance                  0.4121 ± 0.3362
+  Utilization                0.2614 ± 0.2889
+  Completeness               0.3608 ± 0.3050
+  Adherence                  0.3000 ± 0.4606
+  Composite TRACe Score:     0.3336
+
+================================================================================
+  4. VALIDATION METRICS (Ground Truth Alignment)
+================================================================================
+
+RMSE Scores (Lower = Better):
+--------------------------------------------------------------------------------
+  Relevance:    █████████████████████████████            0.3632
+  Utilization:  ███████████████████████                  0.2886
+  Completeness: ████████████████████████████████████████ 0.5074
+
+Binary Classification Metrics (Adherence):
+--------------------------------------------------------------------------------
+  F1-Score:     ████████████████████                     0.5049
+  AUC-ROC:      ████████████████████████                 0.6040
+
+================================================================================
+  5. PERFORMANCE INTERPRETATION
+================================================================================
+
+Best Performing:               Relevance (0.4121)
+Needs Improvement:             Utilization (0.2614)
+
+Overall Assessment:           
+  ✗ NEEDS WORK - Significant improvements needed (composite=0.3336)
+
+================================================================================
+  6. OUTPUT FILES GENERATED
+================================================================================
+
+  Results CSV:     /content/rag_cache_single_domain/results_pubmedqa.csv
+  Intermediate:    /content/rag_cache_single_domain/intermediate_data/intermediate_pubmedqa_100samples.csv
+  Original Sample: /content/rag_cache_single_domain/intermediate_data/original_ragbench_pubmedqa_100samples.csv
+  This Report:     /content/rag_cache_single_domain/consolidated_report_pubmedqa_100samples_20251229_052755.txt
+
+================================================================================
+                         END OF CONSOLIDATED REPORT
+================================================================================
+
